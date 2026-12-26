@@ -1,660 +1,813 @@
 location_key,station_name,address,suburb,region
 1,53 Mile Roadhouse,31 South Western Hwy,PINJARRA,Murray
-2,7-Eleven Alkimos,10 Carlsbad Prom,ALKIMOS,North of River
-3,7-Eleven Ascot,194 Great Eastern Hwy,ASCOT,South of River
-4,7-Eleven Balcatta,174 Balcatta Rd,BALCATTA,North of River
-5,7-Eleven Baldivis,370 Baldivis Rd,BALDIVIS,South of River
-6,7-Eleven Balga,102 Princess Rd,BALGA,North of River
-7,7-Eleven Banksia Grove,1/300 Joseph Banks Bvd,BANKSIA GROVE,North of River
-8,7-Eleven Bassendean,302-318 Collier Rd,BASSENDEAN,North of River
-9,7-Eleven Bentley,1133-1135 Albany Hwy,BENTLEY,South of River
-10,7-Eleven Bibra Lake,35 Port Kembla Dr,BIBRA LAKE,South of River
-11,7-Eleven Booragoon,492 Marmion St,BOORAGOON,South of River
-12,7-Eleven Brabham,3 Marvel Ent,BRABHAM,East/Hills
-13,7-Eleven Bunbury East,8D Picton Rd,EAST BUNBURY,Bunbury
-14,7-Eleven Busselton,81-93 West St,BUSSELTON,Busselton-Shire
-15,7-Eleven Butler,270 Butler Bvd,BUTLER,North of River
-16,7-Eleven Byford South,25 Abernethy Rd,BYFORD,South of River
-17,7-Eleven Canning Vale,Lot 322 Ranford Rd,CANNING VALE,South of River
-18,7-Eleven Carlisle,232 Orrong Rd,CARLISLE,South of River
-19,7-Eleven Caversham,2131 West Swan Rd,CAVERSHAM,North of River
-20,7-Eleven Clarkson,19 Neerabup Dr,CLARKSON,North of River
-21,7-Eleven Cockburn Central,814 North Lake Rd,COCKBURN CENTRAL,South of River
-22,7-Eleven Dalyellup,51 Tiffany Ctr,DALYELLUP,Capel
-23,7-Eleven Dunsborough,100 Commonage Rd,DUNSBOROUGH,Busselton-Shire
-24,7-Eleven Eaton,15 Albatross Cres,EATON,Dardanup
-25,7-Eleven Forrestdale,2 Haydock St,FORRESTDALE,South of River
-26,7-Eleven Golden Bay,52 Thundelarra Dr,GOLDEN BAY,South of River
-27,7-Eleven Gosnells,303 Corfield St,GOSNELLS,South of River
-28,7-Eleven Greenfields,1 Eaglemont St,GREENFIELDS,Mandurah
-29,7-Eleven Greenfields South,13 Lakes Rd,GREENFIELDS,Mandurah
-30,7-Eleven Harrisdale,120 Yellowwood Ave,HARRISDALE,South of River
-31,7-Eleven Haynes,1256 Armadale Rd,ARMADALE,South of River
-32,7-Eleven Joondalup,8 Buick Way,JOONDALUP,North of River
-33,7-Eleven Kardinya,1 South St,KARDINYA,South of River
-34,7-Eleven Kelmscott,105 Champion Dr,KELMSCOTT,South of River
-35,7-Eleven Kelmscott Central,4 Church St,KELMSCOTT,South of River
-36,7-Eleven Landsdale,8 Mullingar Way,LANDSDALE,North of River
-37,7-Eleven Maddington South,1969 Albany Hwy,MADDINGTON,South of River
-38,7-Eleven Malaga,650 Marshall Rd,MALAGA,North of River
-39,7-Eleven Malvern Springs,324 The Broadway,ELLENBROOK,North of River
-40,7-Eleven Mandurah,296 Pinjarra Rd,MANDURAH,Mandurah
-41,7-Eleven Middle Swan,40-42 Great Northern Hwy,MIDDLE SWAN,East/Hills
-42,7-Eleven Midland,8 Clayton St,MIDLAND,East/Hills
-43,7-Eleven Midvale,83 Farrall Rd,MIDVALE,East/Hills
-44,7-Eleven Morley,162 Russell St,MORLEY,North of River
-45,7-Eleven Queens Park,235 Welshpool Rd,QUEENS PARK,South of River
-46,7-Eleven Ridgewood,35 Kilrush Turn,RIDGEWOOD,North of River
-47,7-Eleven Rockingham,129 Dixon Rd,EAST ROCKINGHAM,South of River
-48,7-Eleven Rockingham Central,2 Sepia Ct,ROCKINGHAM,South of River
-49,7-Eleven Southern River,481 Balfour St,SOUTHERN RIVER,South of River
-50,7-Eleven Stirling,377 Wanneroo Rd,BALCATTA,North of River
-51,7-Eleven Success,660 Beeliar Dr,SUCCESS,South of River
-52,7-Eleven Thornlie,125 Murdoch Rd,THORNLIE,South of River
-53,7-Eleven Treendale,147-149 Grand Ent,AUSTRALIND,Harvey
-54,7-Eleven Wangara,79 Gnangara Rd,WANGARA,North of River
-55,7-Eleven Wanneroo,990 Wanneroo Rd,WANNEROO,North of River
-56,7-Eleven Wanneroo South,929-931 Wanneroo Rd,WANNEROO,North of River
-57,7-Eleven Wattle Grove,332 Hale Rd,WATTLE GROVE,East/Hills
-58,7-Eleven Withers,1 Island Queen St,WITHERS,Bunbury
-59,7-Eleven Yanchep,2 Tamala Lane,YANCHEP,North of River
-60,Ampol Albany Diesel Stop,634 Menang Dr,WILLYUNG,Albany
-61,Ampol Bibra Lake Diesel Stop,5 Cocos Dr,BIBRA LAKE,South of River
-62,Ampol Bridgetown Diesel Stop,1 Spencer St,BRIDGETOWN,B-Town/G-Bushes
-63,Ampol Collie,124 Throssell St,COLLIE,Collie
-64,Ampol Foodary Albany York St,269 York St,ALBANY,Albany
-65,Ampol Foodary Altone Road,159 Altone Rd,BEECHBORO,North of River
-66,Ampol Foodary Applecross,918 Canning Hwy,APPLECROSS,South of River
-67,Ampol Foodary Ascot,204 Great Eastern Hwy,ASCOT,South of River
-68,Ampol Foodary Ashby,2 Hollosy Way,ASHBY,North of River
-69,Ampol Foodary Baldivis,614 Baldivis Rd,BALDIVIS,South of River
-70,Ampol Foodary Bannister Road,60 Bannister Rd,CANNING VALE,South of River
-71,Ampol Foodary Belmont,303 Great Eastern Hwy,BELMONT,South of River
-72,Ampol Foodary Bentley,91-93 Manning Rd,BENTLEY,South of River
-73,Ampol Foodary Broome,50 Mavis Rd,BILINGURR,Broome
-74,Ampol Foodary Bunbury,1 Forrest Ave,BUNBURY,Bunbury
-75,Ampol Foodary Busselton,115 Strelly St,BUSSELTON,Busselton-Shire
-76,Ampol Foodary Butler,11 Headingly Cr,BUTLER,North of River
-77,Ampol Foodary Byford,Lot 22 South Western Hwy,BYFORD,South of River
-78,Ampol Foodary Cannington,1346 Albany Hwy,CANNINGTON,South of River
-79,Ampol Foodary Carine,510 Beach Rd,CARINE,North of River
-80,Ampol Foodary Carnarvon,595 Robinson St,KINGSFORD,Carnarvon
-81,Ampol Foodary Clarkson,7 Ocean Keys Bvd,CLARKSON,North of River
-82,Ampol Foodary Cockburn Central,875 Beeliar Dr,JANDAKOT,South of River
-83,Ampol Foodary Coolgardie,110-114 Bayley St,COOLGARDIE,Coolgardie
-84,Ampol Foodary Dawesville,191 Bailey Bvd,DAWESVILLE,Mandurah
-85,Ampol Foodary Doubleview,365 Scarborough Beach Rd,DOUBLEVIEW,North of River
-86,Ampol Foodary East Fremantle,176 Canning Hwy,EAST FREMANTLE,South of River
-87,Ampol Foodary East Perth,157 Lord St,PERTH,North of River
-88,Ampol Foodary Eaton,1 Pratt Rd,EATON,Dardanup
-89,Ampol Foodary Erskine,112 Oakleigh Dr,ERSKINE,Mandurah
-90,Ampol Foodary Esperance,59 Dempster St,ESPERANCE,Esperance
-91,Ampol Foodary Exmouth,77 Maidstone Cr,EXMOUTH,Exmouth
-92,Ampol Foodary Falcon (Miami Beach),2 Baroy St,FALCON,Mandurah
-93,Ampol Foodary Forrest Highway North,Lot 602 Forrest Hwy,WEST PINJARRA,Murray
-94,Ampol Foodary Forrest Highway South,Lot 601 Forrest Hwy,WEST PINJARRA,Murray
-95,Ampol Foodary Forrestdale,63 Alex Wood Dr,FORRESTDALE,South of River
-96,Ampol Foodary Gelorup,39 Bussell Hwy,GELORUP,Capel
-97,Ampol Foodary Glendalough,2 Jon Sanders Dr,GLENDALOUGH,North of River
-98,Ampol Foodary Gosnells,158 Corfield St,GOSNELLS,South of River
-99,Ampol Foodary Gosnells North,2100 Albany Hwy,GOSNELLS,South of River
-100,Ampol Foodary Greenfields,35 Minilya Pkwy,GREENFIELDS,Mandurah
-101,Ampol Foodary High Wycombe,967-969 Abernethy Rd,HIGH WYCOMBE,East/Hills
-102,Ampol Foodary Joondalup,420 Joondalup Dr,JOONDALUP,North of River
-103,Ampol Foodary Kalgoorlie,581 Hannan St,SOMERVILLE,Kalgoorlie
-104,Ampol Foodary Kalgoorlie South,146 Boulder Rd,SOUTH KALGOORLIE,Kalgoorlie
-105,Ampol Foodary Karratha,Lot 3861 Bathgate Rd,NICKOL,Karratha
-106,Ampol Foodary Karrinyup,490 Karrinyup Rd,GWELUP,North of River
-107,Ampol Foodary Kelmscott,2877 Albany Hwy,KELMSCOTT,South of River
-108,Ampol Foodary Kewdale,2 Fenton St,KEWDALE,South of River
-109,Ampol Foodary Kingsley,86 Kingsley Dr,KINGSLEY,North of River
-110,Ampol Foodary Kwinana,Cnr Mandurah Rd & Wellard Rd,KWINANA BEACH,South of River
-111,Ampol Foodary Lakelands,Lot 50 Mandurah Rd,MEADOW SPRINGS,Mandurah
-112,Ampol Foodary Leederville,319 Vincent St,LEEDERVILLE,North of River
-113,Ampol Foodary Livingston,110 Ranford Rd,CANNING VALE,South of River
-114,Ampol Foodary Malaga,1 Capital Rd,MALAGA,North of River
-115,Ampol Foodary Malaga Drive,76 Malaga Dr,MALAGA,North of River
-116,Ampol Foodary Melville,585 Canning Hwy,ALFRED COVE,South of River
-117,Ampol Foodary Midvale,371 Great Eastern Hwy,MIDVALE,East/Hills
-118,Ampol Foodary Morley,298 Benara Rd,MORLEY,North of River
-119,Ampol Foodary Mosman Park,676 Stirling Hwy,MOSMAN PARK,North of River
-120,Ampol Foodary Mt Lawley,810 Beaufort St,MOUNT LAWLEY,North of River
-121,Ampol Foodary Mundaring,5895 Great Eastern Hwy,MUNDARING,East/Hills
-122,Ampol Foodary Murdoch,10 Robson Way,MURDOCH,South of River
-123,Ampol Foodary Nedlands,7 Broadway,NEDLANDS,North of River
-124,Ampol Foodary Newman,Lot 1328 Newman Dr,NEWMAN,Newman
-125,Ampol Foodary Norseman,1 Princep St,NORSEMAN,Norseman
-126,Ampol Foodary North Road,204 North Rd,YAKAMIA,Albany
-127,Ampol Foodary North Wanneroo,2624 Wanneroo Rd,NOWERGUP,North of River
-128,Ampol Foodary North Yunderup,868 Pinjarra Rd,FURNISSDALE,Murray
-129,Ampol Foodary Northlands,391 Wanneroo Rd,BALCATTA,North of River
-130,Ampol Foodary O'Connor,309 Stock Rd,O'CONNOR,South of River
-131,Ampol Foodary Riverton,268 High Rd,RIVERTON,South of River
-132,Ampol Foodary Rivervale,111 Great Eastern Hwy,RIVERVALE,South of River
-133,Ampol Foodary Rockingham,29 Dixon Rd,ROCKINGHAM,South of River
-134,Ampol Foodary Scarborough,74 Scarborough Beach Rd,SCARBOROUGH,North of River
-135,Ampol Foodary Secret Harbour,420 Secret Harbour Bvd,SECRET HARBOUR,South of River
-136,Ampol Foodary South Hedland,67 Hamilton Rd,SOUTH HEDLAND,Port Hedland
-137,Ampol Foodary South Lake,2 Omeo St,SOUTH LAKE,South of River
-138,Ampol Foodary Stratton,240 Toodyay Rd,STRATTON,East/Hills
-139,Ampol Foodary Subiaco,194 Rokeby Rd,SUBIACO,North of River
-140,Ampol Foodary Thornlie,223 Yale Rd,THORNLIE,South of River
-141,Ampol Foodary Thornlie Square,316 Spencer Rd,THORNLIE,South of River
-142,Ampol Foodary Wangara,79 Buckingham Dr,WANGARA,North of River
-143,Ampol Foodary Warnbro,2 Bristol St,WARNBRO,South of River
-144,Ampol Foodary Westminster,436 Wanneroo Rd,WESTMINSTER,North of River
-145,Ampol Foodary Willetton,169 High Rd,WILLETTON,South of River
-146,Ampol Foodary Williams,56 Albany Hwy,WILLIAMS,Williams
-147,Ampol Foodary Wonthella,40 North West Coastal Hwy,WONTHELLA,Geraldton
-148,Ampol Foodary Yanchep,1 Morwell St,YANCHEP,North of River
-149,Ampol Foodary Yangebup,289 Beeliar Dr,YANGEBUP,South of River
-150,Ampol Jurien Bay,22 Bashford St,JURIEN BAY,Jurien
-151,Ampol Kalgoorlie Diesel Stop,2 Cunningham Rd,WEST KALGOORLIE,Boulder
-152,Ampol Maddington Truck Stop,18 Orchard Rd,MADDINGTON,South of River
-153,Ampol Meckering,31 Dreyer St,MECKERING,Meckering
-154,Ampol Meckering Roadhouse,31 Dreyer St,MECKERING,Meckering
-155,Ampol Narrogin,12 Clayton Rd,NARROGIN,Narrogin
-156,Ampol Picton Depot With Front,1 Wimbridge Rd,PICTON,Bunbury
-157,Ampol Rous Head,Cnr North Mole Dr & Rous Head Rd,NORTH FREMANTLE,North of River
-158,Ampol StarMart Exmouth,77 Maidstone Cr,EXMOUTH,Exmouth
-159,Ampol Wedgefield Diesel Stop,12-14 Cajarina Rd,WEDGEFIELD,Port Hedland
-160,Ampol Welshpool Diesel Stop,119 Kurnall Rd,WELSHPOOL,South of River
-161,Ampol West Busselton,259 Bussell Hwy,WEST BUSSELTON,Busselton-Shire
-162,BP 2go Armadale,3249 Albany Hwy,ARMADALE,South of River
-163,BP 2go Australind,80 Old Coast Rd,AUSTRALIND,Harvey
-164,BP 2go Bellevue,59 Great Eastern Hwy,BELLEVUE,East/Hills
-165,BP 2go Burrendah,69 Pinetree Gully Rd,WILLETTON,South of River
-166,BP 2go Cannington,1443 Albany Hwy,CANNINGTON,South of River
-167,BP 2go Collins Road,121 Collins Rd,WILLETTON,South of River
-168,BP 2go Morrison Road,228 Morrison Rd,MIDVALE,East/Hills
-169,BP 2go Noranda,40 Benara Rd,NORANDA,North of River
-170,BP 2go Silver Sands,183-187 Mandurah Tce,MANDURAH,Mandurah
-171,BP 2go Woodvale,941 Whitfords Ave,WOODVALE,North of River
-172,BP Allway,35 Albany Hwy,ALBANY,Albany
-173,BP Applecross,848 Canning Hwy,APPLECROSS,South of River
-174,BP Attadale,530 Canning Hwy,ATTADALE,South of River
-175,BP Augusta,64-66 Blackwood Ave,AUGUSTA,Augusta-M River
-176,BP Balcatta,53 Erindale Rd,BALCATTA,North of River
-177,BP Baldivis Northbound Travel Centre,Lot 191 Paparone Rd,BALDIVIS,South of River
-178,BP Baldivis Southbound Travel Centre,Lot 192 Leary Rd,BALDIVIS,South of River
-179,BP Baldivis West,909 Mandurah Rd,BALDIVIS,South of River
-180,BP Ballajura,2 Illawarra Cres North,BALLAJURA,North of River
-181,BP Baskerville,1084 Great Northern Hwy,BASKERVILLE,East/Hills
-182,BP Beeliar,701 Beeliar Dr,COCKBURN CENTRAL,South of River
-183,BP Beldon,261 Eddystone Ave,BELDON,North of River
-184,BP Bibra Lake,2 Wellard St,BIBRA LAKE,South of River
-185,BP Broome Central Service Centre,2 Coghlan St,DJUGUN,Broome
-186,BP Bull Creek,83 Wheatley Dr,BULL CREEK,South of River
-187,BP Busselton,26 Albert St,BUSSELTON,Busselton-Shire
-188,BP Canning Vale,1 Wilfred Rd,CANNING VALE,South of River
-189,BP Canning Vale OPT,13 Bannister Rd,CANNING VALE,South of River
-190,BP Carnarvon,1134 North West Coastal Hwy,BROWN RANGE,Carnarvon
-191,BP Caversham,40 Bennett St,CAVERSHAM,North of River
-192,BP Clarkson,28K Caloundra Rd,CLARKSON,North of River
-193,BP Connect Ascot (WA),210 Great Eastern Hwy,ASCOT,South of River
-194,BP Connect Beaumauris,2 Prendiville Ave,OCEAN REEF,North of River
-195,BP Connect Carlisle,44 Archer St,CARLISLE,South of River
-196,BP Connect Currambine,2 Sunlander Dr,CURRAMBINE,North of River
-197,BP Connect East Perth,68-70 Brown St,EAST PERTH,North of River
-198,BP Connect Karrinyup,190 Karrinyup Rd,KARRINYUP,North of River
-199,BP Connect Kwinana Hub,4 Chisham Ave,KWINANA TOWN CENTRE,South of River
-200,BP Connect Main Street,218 Main St,OSBORNE PARK,North of River
-201,BP Connect Merriwa,2 Ridgewood Bvd,RIDGEWOOD,North of River
-202,BP Connect Myaree,246 Leach Hwy,MYAREE,South of River
-203,BP Connect North Perth,349 Charles St,NORTH PERTH,North of River
-204,BP Connect Padbury,2 Warburton Ave,PADBURY,North of River
-205,BP Connect Palm Springs,214 Warnbro Sound Ave,WARNBRO,South of River
-206,BP Connect Phoenix,222 Rockingham Rd,SPEARWOOD,South of River
-207,BP Connect Riverton,339 High Rd,RIVERTON,South of River
-208,BP Connect Rockingham Park,2 Chalgrove Ave,ROCKINGHAM,South of River
-209,BP Connect South Perth,9 Mends St,SOUTH PERTH,South of River
-210,BP Connect Thomsons Lake,810 Beeliar Dr,SUCCESS,South of River
-211,BP Connect Wellington Rd,261 Walter Rd West,MORLEY,North of River
-212,BP Connect Wembley,240 Cambridge St,WEMBLEY,North of River
-213,BP Connect West Coast,11 Scarborough Beach Rd,SCARBOROUGH,North of River
-214,BP Cowaramup,1 Roy Earl Dr,COWARAMUP,Augusta-M River
-215,BP Crystal Brook (Lesmurdie),7 Welshpool Rd East,LESMURDIE,East/Hills
-216,BP Cunderdin Roadhouse,Lot 6 Great Eastern Hwy,CUNDERDIN,Cunderdin
-217,BP Denmark,44 South Coast Hwy,DENMARK,Denmark
-218,BP Derby,138 Loch St,DERBY,Derby
-219,BP Dog Swamp,4 Wanneroo Rd,YOKINE,North of River
-220,BP Donnybrook,15 South Western Hwy,DONNYBROOK,D-Brook/Bal-Up
-221,BP Dunsborough,238 Naturaliste Tce,DUNSBOROUGH,Busselton-Shire
-222,BP East Rockingham,137 Dixon Rd,EAST ROCKINGHAM,South of River
-223,BP Edgewater,2 The Gateway,EDGEWATER,North of River
-224,BP Ellenbrook,180 The Promenade,ELLENBROOK,North of River
-225,BP Embleton,484 Walter Rd East,EMBLETON,North of River
-226,BP Fitzroy Crossing,Lot 315 Great Northern Hwy,FITZROY CROSSING,Fitzroy Cross
-227,BP Forrestdale,2 Alex Wood Dr,FORRESTDALE,South of River
-228,BP Forrestfield,155 Hale Rd,FORRESTFIELD,East/Hills
-229,BP Golden Gate,438 Hannan St,KALGOORLIE,Kalgoorlie
-230,BP Greenwood,11 Coolibah Dr,GREENWOOD,North of River
-231,BP Greenwood North,1 Canham Way,GREENWOOD,North of River
-232,BP Halls Head,2 Guava Way,HALLS HEAD,Mandurah
-233,BP Henley Brook,1520 Gnangara Rd,HENLEY BROOK,North of River
-234,BP Highgate,342 Beaufort St,PERTH,North of River
-235,BP Huntingdale,68 Warton Rd,HUNTINGDALE,South of River
-236,BP Jindalee,2 Abello Bvd,JINDALEE,North of River
-237,BP Jurien Bay,110 Bashford St,JURIEN BAY,Jurien
-238,BP Kalgoorlie-Boulder Truckstop,248 Celebration Rd,YILKARI,Boulder
-239,BP Kambalda,Lot 35 Goldfields Hwy,KAMBALDA EAST,Kambalda
-240,BP Kardinya,88 Gilbertson Rd,KARDINYA,South of River
-241,BP Karratha Service Station,30 Balmoral Rd,KARRATHA,Karratha
-242,BP Karratha West,Lot 9 Resource Rd,GAP RIDGE,Karratha
-243,BP Kelmscott,2907 Albany Hwy,KELMSCOTT,South of River
-244,BP Kenwick,48 Courtney Pl,WATTLE GROVE,East/Hills
-245,BP Kewdale,549 Abernethy Rd,KEWDALE,South of River
-246,BP Koondoola,28 Koondoola Ave,KOONDOOLA,North of River
-247,BP Langford,230-234 Nicholson Rd,LANGFORD,South of River
-248,BP Maida Vale,269 Kalamunda Rd,MAIDA VALE,East/Hills
-249,BP Malaga,370 Victoria Rd,MALAGA,North of River
-250,BP Mandurah,304 Pinjarra Rd,MANDURAH,Mandurah
-251,BP Manjimup,96 Giblett St,MANJIMUP,Manjimup
-252,BP Manning,73 Manning Rd,COMO,South of River
-253,BP Mindarie,360 Anchorage Dr North,MINDARIE,North of River
-254,BP Moora Depot,153 Gardiner St,MOORA,Moora
-255,BP Morley,335 Walter Rd West,MORLEY,North of River
-256,BP Mount Barker,25 Mitchell Rd,MOUNT BARKER,Mt Barker
-257,BP Mullaloo,101 Dampier Av,MULLALOO,North of River
-258,BP Munglinup,16 Tubada St,MUNGLINUP,Munglinup
-259,BP Narrogin,37 Federal St,NARROGIN,Narrogin
-260,BP Naval Base,1351 Rockingham Rd,NAVAL BASE,South of River
-261,BP Newman South,101 Great Northern Hwy,NEWMAN,Newman
-262,BP Nookenburra,386 Scarborough Beach Rd,INNALOO,North of River
-263,BP Norseman,Lot 2 Eyre Hwy,NORSEMAN,Norseman
-264,BP Northam OPT,78 Old York Rd,NORTHAM,Northam-Shire
-265,BP Parklands,85 Forrest Ave,SOUTH BUNBURY,Bunbury
-266,BP Pemberton Garage & Service Station,84 Brockman St,PEMBERTON,Manjimup
-267,BP Piara Waters,12 Erade Dr,PIARA WATERS,South of River
-268,BP Picton Wetherley Dr,24 Wetherly Dr,PICTON,Bunbury
-269,BP Port Hedland,90 Anderson St,PORT HEDLAND,Port Hedland
-270,BP Port Hedland Boulevard,150 Anderson St,PORT HEDLAND,Port Hedland
-271,BP Port Kennedy,46 Bakewell Dr,PORT KENNEDY,South of River
-272,BP Ravensthorpe,47 Morgans St,RAVENSTHORPE,Ravensthorpe
-273,BP Redcliffe,419 Great Eastern Hwy,REDCLIFFE,South of River
-274,BP Roadhouse Bridgetown,43 Hampton St,BRIDGETOWN,B-Town/G-Bushes
-275,BP Roadhouse Dongara,30373 Brand Hwy,DONGARA,Dongara
-276,BP Roadhouse Fitzroy Crossing,Lot 315 Great Northern Hwy,FITZROY CROSSING,Fitzroy Cross
-277,BP Roadhouse Harvey,18 South Western Hwy,HARVEY,Harvey
-278,BP Rosegarden,129 Stirling Hwy,NEDLANDS,North of River
-279,BP Sawyers Valley,10895 Great Eastern Hwy,SAWYERS VALLEY,East/Hills
-280,BP Shinju Broome,101 Guy St,BROOME,Broome
-281,BP Singleton,2514 Mandurah Rd,SINGLETON,South of River
-282,BP Sorrento,128 West Coast Dr,SORRENTO,North of River
-283,BP South Bunbury,188 Spencer St,SOUTH BUNBURY,Bunbury
-284,BP South Fremantle,229B Hampton Rd,SOUTH FREMANTLE,South of River
-285,BP South Hedland,2 Throssell Rd,SOUTH HEDLAND,Port Hedland
-286,BP Spencer Park Service Station,30 Angove Rd,SPENCER PARK,Albany
-287,BP The Lakes Roadhouse,13724 Great Eastern Hwy,THE LAKES,East/Hills
-288,BP Thornlie,459 Nicholson Rd,CANNING VALE,South of River
-289,BP Waikiki,430 Safety Bay Rd,SAFETY BAY,South of River
-290,BP Walpole,18 Nockolds St,WALPOLE,Manjimup
-291,BP Welshpool,1 Ballantyne Rd,KEWDALE,South of River
-292,BP Westgate,85 Queen Victoria St,FREMANTLE,South of River
-293,BP Williams Roadhouse,16 Albany Hwy,WILLIAMS,Williams
-294,BP Wonthella Service Station,190 North West Coastal Hwy,WEBBERTON,Geraldton
-295,BP Woodbridge,380 Great Eastern Hwy,WOODBRIDGE,South of River
-296,BP Wubin,80-82 Great Northern Hwy,WUBIN,Wubin
-297,Binningup General Store,21 Coronation Dr,BINNINGUP,Harvey
-298,Caltex Woolworths Alkimos,11 Shorehaven Bvd,ALKIMOS,North of River
-299,Caltex Woolworths Australind,Cnr Grand Ent & The Promenade,AUSTRALIND,Harvey
-300,Caltex Woolworths Aveley,317 Millhouse Rd,AVELEY,North of River
-301,Caltex Woolworths Ballajura,5 Hamelin Dr,BALLAJURA,North of River
-302,Caltex Woolworths Brooks Garden,162 Chester Pass Rd,LANGE,Albany
-303,Caltex Woolworths Bunbury,Lot 68 Pennant Rd,EAST BUNBURY,Bunbury
-304,Caltex Woolworths Busselton,36 Duchess St,BUSSELTON,Busselton-Shire
-305,Caltex Woolworths Canning Vale,15 Sarah Cl,CANNING VALE,South of River
-306,Caltex Woolworths Cannington,25 Cecil Ave,CANNINGTON,South of River
-307,Caltex Woolworths Carnarvon,90 Robinson St,CARNARVON,Carnarvon
-308,Caltex Woolworths Currambine Marketplace,1244 Marmion Ave,CURRAMBINE,North of River
-309,Caltex Woolworths Dianella,372 Grand Prom,DIANELLA,North of River
-310,Caltex Woolworths Djugun,106 Frederick St,DJUGUN,Broome
-311,Caltex Woolworths Eaton,2 Recreation Dr,EATON,Dardanup
-312,Caltex Woolworths Ellenbrook,11 Main St,ELLENBROOK,North of River
-313,Caltex Woolworths Falcon,651 Old Coast Rd,FALCON,Mandurah
-314,Caltex Woolworths Floreat,5 Howtree Pl,FLOREAT,North of River
-315,Caltex Woolworths Forrestfield,78C Hale Rd,FORRESTFIELD,East/Hills
-316,Caltex Woolworths Geraldton,59 Cathedral Ave,GERALDTON,Geraldton
-317,Caltex Woolworths Greenwood,37 Canham Way,GREENWOOD,North of River
-318,Caltex Woolworths Joondalup Winton Road,189 Winton Rd,JOONDALUP,North of River
-319,Caltex Woolworths Kalgoorlie,104 Brookman St,KALGOORLIE,Kalgoorlie
-320,Caltex Woolworths Karratha,Lot 1437 Warambie Rd,KARRATHA,Karratha
-321,Caltex Woolworths Maddington Centro Shopping Centre,77 Attfield St,MADDINGTON,South of River
-322,Caltex Woolworths Maddington West,207 Burslem Dr,MADDINGTON,South of River
-323,Caltex Woolworths Mandurah,10-12 Magenta Tce,MANDURAH,Mandurah
-324,Caltex Woolworths Mandurah Forum,330 Pinjarra Rd,MANDURAH,Mandurah
-325,Caltex Woolworths Manjimup,89 Mottram St,MANJIMUP,Manjimup
-326,Caltex Woolworths Mirrabooka,53 Yirrigan Dr,MIRRABOOKA,North of River
-327,Caltex Woolworths Morley Galleria,60 Russell St,MORLEY,North of River
-328,Caltex Woolworths Northam,86 Wellington St,NORTHAM,Northam-Shire
-329,Caltex Woolworths Osborne Park,401 Scarborough Beach Rd,OSBORNE PARK,North of River
-330,Caltex Woolworths Port Hedland,150 Anderson St,PORT HEDLAND,Port Hedland
-331,Caltex Woolworths Port Kennedy,12 Saltaire Way,PORT KENNEDY,South of River
-332,Caltex Woolworths South Fremantle,219 Hampton Rd,SOUTH FREMANTLE,South of River
-333,Caltex Woolworths South Lake,752 North Lake Rd,SOUTH LAKE,South of River
-334,Caltex Woolworths Southern River,466 Warton Rd,SOUTHERN RIVER,South of River
-335,Caltex Woolworths Warnbro,202 Warnbro Sound Ave,WARNBRO,South of River
-336,Caltex Woolworths Whitfords,470 Whitfords Ave,HILLARYS,North of River
-337,Cape Agencies,20 Windsor Rd,WELLSTEAD,Albany
-338,Castletown Service Station,57 Goldfields Rd,CASTLETOWN,Esperance
-339,Coles Express Albany Orana,342 Albany Hwy,ORANA,Albany
-340,Colroy Country Kitchen,93 Capel Dr,CAPEL,Capel
-341,Crudeli's Auto Repairs,24 Maitland Rd,MULLEWA,Geraldton
-342,Del Park Roadhouse,4267 South Western Hwy,NORTH DANDALUP,Murray
-343,Derby Fuels,46 Clarendon St,DERBY,Derby
-344,Dunning's Broome,7 Clementson St,BROOME,Broome
-345,Dunning's Carnarvon,125 Robinson St,MORGANTOWN,Carnarvon
-346,Dunning's Newman,21 Willis St,NEWMAN,Newman
-347,Dunning's Northam,38 Peel Tce,NORTHAM,Northam-Shire
-348,Dunning's Thompsons Garage,127 Giblett St,MANJIMUP,Manjimup
-349,Dwellingup BP,48 McLarty St,DWELLINGUP,Murray
-350,EG Ampol Alkimos,11 Shorehaven Bvd,ALKIMOS,North of River
-351,EG Ampol Australind,Cnr Grand Ent & The Promenade,AUSTRALIND,Harvey
-352,EG Ampol Aveley,317 Millhouse Rd,AVELEY,North of River
-353,EG Ampol Ballajura,5 Hamelin Dr,BALLAJURA,North of River
-354,EG Ampol Banksia Grove,133 Ghost Gum Bvd,BANKSIA GROVE,North of River
-355,EG Ampol Brabham,3 Marvel Ent,BRABHAM,East/Hills
-356,EG Ampol Brooks Garden,162 Chester Pass Rd,LANGE,Albany
-357,EG Ampol Bunbury,Lot 68 Pennant Rd,EAST BUNBURY,Bunbury
-358,EG Ampol Busselton,36 Duchess St,BUSSELTON,Busselton-Shire
-359,EG Ampol Canning Vale,15 Sarah Cl,CANNING VALE,South of River
-360,EG Ampol Cannington,25 Cecil Ave,CANNINGTON,South of River
-361,EG Ampol Carnarvon,90 Robinson St,CARNARVON,Carnarvon
-362,EG Ampol Currambine Marketplace,1244 Marmion Ave,CURRAMBINE,North of River
-363,EG Ampol Dianella,372 Grand Prom,DIANELLA,North of River
-364,EG Ampol Djugun,106 Frederick St,DJUGUN,Broome
-365,EG Ampol Eaton,2 Recreation Dr,EATON,Dardanup
-366,EG Ampol Ellenbrook,11 Main St,ELLENBROOK,North of River
-367,EG Ampol Falcon,651 Old Coast Rd,FALCON,Mandurah
-368,EG Ampol Floreat,5 Howtree Pl,FLOREAT,North of River
-369,EG Ampol Forrestfield,78C Hale Rd,FORRESTFIELD,East/Hills
-370,EG Ampol Geraldton,59 Cathedral Ave,GERALDTON,Geraldton
-371,EG Ampol Greenwood,37 Canham Way,GREENWOOD,North of River
-372,EG Ampol Joondalup Winton Road,189 Winton Rd,JOONDALUP,North of River
-373,EG Ampol Kalgoorlie,104 Brookman St,KALGOORLIE,Kalgoorlie
-374,EG Ampol Karratha,Lot 1437 Warambie Rd,KARRATHA,Karratha
-375,EG Ampol Maddington Centro Shopping Centre,77 Attfield St,MADDINGTON,South of River
-376,EG Ampol Maddington West,207 Burslem Dr,MADDINGTON,South of River
-377,EG Ampol Mandurah,10-12 Magenta Tce,MANDURAH,Mandurah
-378,EG Ampol Mandurah Forum,330 Pinjarra Rd,MANDURAH,Mandurah
-379,EG Ampol Manjimup,89 Mottram St,MANJIMUP,Manjimup
-380,EG Ampol Mirrabooka,53 Yirrigan Dr,MIRRABOOKA,North of River
-381,EG Ampol Morley Galleria,60 Russell St,MORLEY,North of River
-382,EG Ampol Northam,86 Wellington St,NORTHAM,Northam-Shire
-383,EG Ampol Osborne Park,401 Scarborough Beach Rd,OSBORNE PARK,North of River
-384,EG Ampol Port Kennedy,12 Saltaire Way,PORT KENNEDY,South of River
-385,EG Ampol South Fremantle,219 Hampton Rd,SOUTH FREMANTLE,South of River
-386,EG Ampol South Lake,752 North Lake Rd,SOUTH LAKE,South of River
-387,EG Ampol Southern River,466 Warton Rd,SOUTHERN RIVER,South of River
-388,EG Ampol Warnbro,202 Warnbro Sound Ave,WARNBRO,South of River
-389,EG Ampol Whitfords,470 Whitfords Ave,HILLARYS,North of River
-390,Elleker General Store,1309 Lower Denmark Rd,ELLEKER,Albany
-391,GD's Brunswick Roadhouse,94 Ommaney Rd,BRUNSWICK,Harvey
-392,GSG WA Pty Ltd,111 Morgans St,RAVENSTHORPE,Ravensthorpe
-393,Geographe Petroleum,84 Strelly St,BUSSELTON,Busselton-Shire
-394,Geographe Petroleum Margaret River,12 Auger Way,MARGARET RIVER,Augusta-M River
-395,Harbour Rd Truckstop,213 Harbour Rd,CHADWICK,Esperance
-396,Herne Hill General Store,777 Great Northern Hwy,HERNE HILL,East/Hills
-397,Hi-Way Sales & Service 1982,154 Albany Hwy,KOJONUP,Kojonup
-398,Hillview Roadhouse and Motel,47 Albany Hwy,KOJONUP,Kojonup
-399,Jurien Bay Service Station & Roadhouse,22 Bashford St,JURIEN BAY,Jurien
-400,Karnup Roadhouse,2263 Mandurah Rd,KARNUP,South of River
-401,Karridale Crossroads General Store,12425 Bussell Hwy,KARRIDALE,Augusta-M River
-402,Little Grove General Store,639 Frenchmans Bay Rd,LITTLE GROVE,Albany
-403,Manypeaks Store,43738 South Coast Hwy,MANYPEAKS,Albany
-404,Meekatharra Corner Store,16 Main St,MEEKATHARRA,Meekatharra
-405,Metro Albany,269 York St,ALBANY,Albany
-406,Metro Bassendean,335 Collier Rd,BASSENDEAN,North of River
-407,Metro Canning Vale,Lot 322 Ranford Rd,CANNING VALE,South of River
-408,Metro Geraldton,1 Fortyn Ct,MAHOMETS FLATS,Geraldton
-409,Metro Jurien Bay,74 Bashford St,JURIEN BAY,Jurien
-410,Metro Malaga,1 Harlond Ave,MALAGA,North of River
-411,Metro Wangara,79 Gnangara Rd,WANGARA,North of River
-412,Metro Wanneroo,994 Wanneroo Rd,WANNEROO,North of River
-413,Moonyoonooka Store,753 Geraldton-Mt Magnet Rd,MOONYOONOOKA,Geraldton
-414,Ngiyali Roadhouse,Lot 315 Great Northern Hwy,FITZROY CROSSING,Fitzroy Cross
-415,NightOwl BP Armadale,3249 Albany Hwy,ARMADALE,South of River
-416,NightOwl BP Mandurah,304 Pinjarra Rd,MANDURAH,Mandurah
-417,NightOwl Shell Bellevue,49 Great Eastern Hwy,BELLEVUE,East/Hills
-418,NightOwl Shell Highgate,3 Guildford Rd,MOUNT LAWLEY,North of River
-419,NightOwl Shell Kalamunda,7 Mead St,KALAMUNDA,East/Hills
-420,NightOwl Shell Maddington,1 Davison St,MADDINGTON,South of River
-421,NightOwl Shell Ravenswood,6 Beacham Rd,RAVENSWOOD,Murray
-422,NightOwl Shell Redcliffe,443 Great Eastern Hwy,REDCLIFFE,South of River
-423,OTR Bunbury,92 Blair St,BUNBURY,Bunbury
-424,OTR Como,73 Manning Rd,COMO,South of River
-425,OTR Maddington,1-3 Sampson St,MADDINGTON,South of River
-426,OTR Perth Pier Street,17 Brisbane St,PERTH,North of River
-427,Petro Fuels Cataby,10513 Brand Hwy,CATABY,Cataby
-428,Petro Fuels Denmark,69 South Coast Hwy,DENMARK,Denmark
-429,Petro Fuels Karragullen,1287 Brookton Hwy,KARRAGULLEN,East/Hills
-430,Petro Fuels Mount Barker,25 Mitchell Rd,MOUNT BARKER,Mt Barker
-431,Puma Alexander Heights,200 Mirrabooka Ave,ALEXANDER HEIGHTS,North of River
-432,Puma Armadale Central,10 Orchard Ave,ARMADALE,South of River
-433,Puma Balcatta,229 Balcatta Rd,BALCATTA,North of River
-434,Puma Baldivis,67 Ridge Bvd,BALDIVIS,South of River
-435,Puma Bayswater,502 Guildford Rd,BAYSWATER,North of River
-436,Puma Bedfordale,681 Albany Hwy,BEDFORDALE,East/Hills
-437,Puma Bellevue,16-20 Clayton St,BELLEVUE,East/Hills
-438,Puma Belmont,33 Belvidere St,BELMONT,South of River
-439,Puma Binningup,7080 Forrest Hwy,BINNINGUP,Harvey
-440,Puma Bunbury South,1 Brittain Rd,CAREY PARK,Bunbury
-441,Puma Burswood,265 Great Eastern Hwy,BURSWOOD,South of River
-442,Puma Busselton,99 Causeway Rd,BUSSELTON,Busselton-Shire
-443,Puma Byford,8 Kardan Bvd,BYFORD,South of River
-444,Puma Castletown,49 Norseman Rd,CASTLETOWN,Esperance
-445,Puma Como,393 Canning Hwy,COMO,South of River
-446,Puma Dalwallinu,4 Johnston St,DALWALLINU,Dalwallinu
-447,Puma Dayton,8 Repton St,DAYTON,North of River
-448,Puma Dianella,63 Walter Rd West,DIANELLA,North of River
-449,Puma Esperance OPT,Lot 6 Beckwith Rd,CHADWICK,Esperance
-450,Puma Glen Forrest,1400 Great Eastern Hwy,GLEN FORREST,East/Hills
-451,Puma Glenfield,1182 Chapman Rd,GLENFIELD,Geraldton
-452,Puma Guildford,22 Johnson St,GUILDFORD,South of River
-453,Puma Gwelup,1 Wishart St,GWELUP,North of River
-454,Puma Hamilton Hill,224 Clontarf Rd,HAMILTON HILL,South of River
-455,Puma Hamilton Hill South,216 Rockingham Rd,HAMILTON HILL,South of River
-456,Puma Harvey,77 Uduc Rd,HARVEY,Harvey
-457,Puma Henderson OPT,81 Quill Way,HENDERSON,South of River
-458,Puma High Wycombe,494 Kalamunda Rd,HIGH WYCOMBE,East/Hills
-459,Puma Joondalup,49 Candlewood Bvd,JOONDALUP,North of River
-460,Puma Kalamunda,26 Kalamunda Rd,KALAMUNDA,East/Hills
-461,Puma Kalgoorlie,77 Egan St,KALGOORLIE,Kalgoorlie
-462,Puma Karragullen Motors,164 Brookton Hwy,KARRAGULLEN,East/Hills
-463,Puma Kiara,157 Morley Dr,KIARA,North of River
-464,Puma Kununurra,32 Bandicoot Dr,KUNUNURRA,Kununurra
-465,Puma Kununurra Depot,2257 Victoria Hwy,KUNUNURRA,Kununurra
-466,Puma Landsdale,220 Gnangara Rd,LANDSDALE,North of River
-467,Puma Lesmurdie,194 Canning Rd,LESMURDIE,East/Hills
-468,Puma Lynwood,2 Lynwood Ave,LYNWOOD,South of River
-469,Puma Maddington,137 Kelvin Rd,MADDINGTON,South of River
-470,Puma Madeley,182 Wanneroo Rd,MADELEY,North of River
-471,Puma Malaga,1896 Beach Rd,MALAGA,North of River
-472,Puma Mandurah,715 Pinjarra Rd,BARRAGUP,Murray
-473,Puma Manjimup Roadhouse,1182 South Western Hwy,MANJIMUP,Manjimup
-474,Puma Meadow Springs,25 Meadow Springs Dr,MEADOW SPRINGS,Mandurah
-475,Puma Merriwa,4 Hughie Edwards Dr,MERRIWA,North of River
-476,Puma Midvale,232 Morrison Rd,MIDVALE,East/Hills
-477,Puma Mindarie,22 Anchorage Dr,MINDARIE,North of River
-478,Puma Mount Lawley,81 Guildford Rd,MOUNT LAWLEY,North of River
-479,Puma Mt Melville,317 Albany Hwy,MOUNT MELVILLE,Albany
-480,Puma Mundaring,7060 Great Eastern Hwy,MUNDARING,East/Hills
-481,Puma Munster,512 Rockingham Rd,MUNSTER,South of River
-482,Puma Murdoch,170 Murdoch Dr,MURDOCH,South of River
-483,Puma Myalup,6043 Forrest Hwy,MYALUP,Harvey
-484,Puma Neerabup,2056 Wanneroo Rd,NEERABUP,North of River
-485,Puma North Perth,311 Fitzgerald St,WEST PERTH,North of River
-486,Puma Ord River Roadhouse,5 Messmate Way,KUNUNURRA,Kununurra
-487,Puma Osborne Park,8 Main St,OSBORNE PARK,North of River
-488,Puma Parmelia,60 Meares Ave,KWINANA TOWN CENTRE,South of River
-489,Puma Pearsall,204 Shiraz Bvd,PEARSALL,North of River
-490,Puma Piccadilly,7 Maritana St,PICCADILLY,Kalgoorlie
-491,Puma Ranford,4 Remisko Dr,FORRESTDALE,South of River
-492,Puma Sawyers Valley,96 Great Eastern Hwy,SAWYERS VALLEY,East/Hills
-493,Puma South Hedland,1 Altitude Ave,PORT HEDLAND,Port Hedland
-494,Puma Stratham Downs Roadhouse,1540 Bussell Hwy,STRATHAM,Capel
-495,Puma Tammin Roadhouse,15323 Great Eastern Hwy,TAMMIN,Tammin
-496,Puma Tarcoola,156 Brand Hwy,TARCOOLA BEACH,Geraldton
-497,Puma Upper Swan,1383 Great Northern Hwy,UPPER SWAN,East/Hills
-498,Puma Victoria Park,162-170 Albany Hwy,VICTORIA PARK,South of River
-499,Puma Wangara,1 Brady St,WANGARA,North of River
-500,Puma Wanneroo,951 Wanneroo Rd,WANNEROO,North of River
-501,Puma Warnbro,649-651 Safety Bay Rd,WARNBRO,South of River
-502,Puma Wattle Grove,604 Welshpool Rd East,WATTLE GROVE,East/Hills
-503,Puma Welshpool,23 Kewdale Rd,WELSHPOOL,South of River
-504,Puma Wooroloo,3381 Great Eastern Hwy,WUNDOWIE,Northam-Shire
-505,Puma Yanchep,1 Ikara Lane,YANCHEP,North of River
-506,Puma Yokine,398 Hector St,YOKINE,North of River
-507,Refuel Australia - Cataby,10513 Brand Hwy,CATABY,Cataby
-508,Refuel Australia - DMW Supplies,39 Moreton Tce,DONGARA,Dongara
-509,Refuel Australia - Dalwallinu,2 Clinch Rd,DALWALLINU,Dalwallinu
-510,Refuel Australia - Geraldton Flores Road,120 Flores Rd,WEBBERTON,Geraldton
-511,Refuel Australia - Geraldton Willcock Drive,Cnr John Willcock Link & Portway,WEST END,Geraldton
-512,Refuel Australia - Port Hedland,Lot 3 Great Northern Hwy,PORT HEDLAND,Port Hedland
-513,Refuel Australia - Sunset Geraldton,620 Chapman Rd,GLENFIELD,Geraldton
-514,Route 94 Bakers Hill,4641 Great Eastern Hwy,BAKERS HILL,Northam-Shire
-515,S24 Bull Creek,83 Wheatley Dr,BULL CREEK,South of River
-516,S24 Crystal Brook (Lesmurdie),7 Welshpool Rd East,LESMURDIE,East/Hills
-517,S24 Forrestfield,155 Hale Rd,FORRESTFIELD,East/Hills
-518,S24 Kununurra,5 Messmate Way,KUNUNURRA,Kununurra
-519,S24 Redcliffe,419 Great Eastern Hwy,REDCLIFFE,South of River
-520,Shell Alkimos,12 Longstaff Ave,ALKIMOS,North of River
-521,Shell Bullsbrook,2539 Great Northern Hwy,BULLSBROOK,East/Hills
-522,Shell Coles Express Armadale,269 South Western Hwy,ARMADALE,South of River
-523,Shell Coles Express Banksia Grove,1001 Joondalup Dr,BANKSIA GROVE,North of River
-524,Shell Coles Express Bayswater,34 Jackson St,BAYSWATER,North of River
-525,Shell Coles Express Beeliar,8 Durnin Ave,BEELIAR,South of River
-526,Shell Coles Express Bentley,1128 Albany Hwy,BENTLEY,South of River
-527,Shell Coles Express Bibra Lake,1 Timberyard Way,BIBRA LAKE,South of River
-528,Shell Coles Express Bicton,394 Canning Hwy,BICTON,South of River
-529,Shell Coles Express Boulder,35 Frank St,BOULDER,Boulder
-530,Shell Coles Express Brentwood,71 Cranford Ave,BRENTWOOD,South of River
-531,Shell Coles Express Brookdale,1256 Armadale Rd,ARMADALE,South of River
-532,Shell Coles Express Broome,19 Napier Tce,BROOME,Broome
-533,Shell Coles Express Bull Creek,44 Benningfield Rd,BULL CREEK,South of River
-534,Shell Coles Express Bunbury,70 Forrest Ave,SOUTH BUNBURY,Bunbury
-535,Shell Coles Express Bunbury Gateway,9805 Forrest Hwy,GLEN IRIS,Bunbury
-536,Shell Coles Express Bunbury Outbound,9850 Forrest Hwy,VITTORIA,Bunbury
-537,Shell Coles Express Busselton,88 Causeway Rd,BUSSELTON,Busselton-Shire
-538,Shell Coles Express Butler,61 Butler Bvd,BUTLER,North of River
-539,Shell Coles Express Canning Vale,280 Bannister Rd,CANNING VALE,South of River
-540,Shell Coles Express Casuarina (WA),1 Johnson Rd,BERTRAM,South of River
-541,Shell Coles Express Claremont,269 Stirling Hwy,CLAREMONT,North of River
-542,Shell Coles Express Clarkson,36 Ocean Keys Bvd,CLARKSON,North of River
-543,Shell Coles Express Cloverdale,223 Belmont Ave,CLOVERDALE,South of River
-544,Shell Coles Express Collie,57 Johnston St,COLLIE,Collie
-545,Shell Coles Express Dampier,47 Church Rd,DAMPIER,Dampier
-546,Shell Coles Express Dianella,67 Walter Rd West,DIANELLA,North of River
-547,Shell Coles Express Duncraig,193 Warwick Rd,DUNCRAIG,North of River
-548,Shell Coles Express Dunsborough,64 Dunn Bay Rd,DUNSBOROUGH,Busselton-Shire
-549,Shell Coles Express Edgewater,57 Joondalup Dr,EDGEWATER,North of River
-550,Shell Coles Express Ellenbrook,3 Goodwood Cres,ELLENBROOK,North of River
-551,Shell Coles Express Esperance,25 Andrew St,ESPERANCE,Esperance
-552,Shell Coles Express Fitzroy Crossing Roadhouse,87 Great Northern Hwy,FITZROY CROSSING,Fitzroy Cross
-553,Shell Coles Express Forrestfield,2 Strelitzia Ave,FORRESTFIELD,East/Hills
-554,Shell Coles Express Fremantle,101 Hampton Rd,FREMANTLE,South of River
-555,Shell Coles Express Girrawheen,60 Marangaroo Dr,GIRRAWHEEN,North of River
-556,Shell Coles Express Halls Head,14 Guava Way,HALLS HEAD,Mandurah
-557,Shell Coles Express Jolimont,6 Jersey St,JOLIMONT,North of River
-558,Shell Coles Express Karawara,222 Manning Rd,KARAWARA,South of River
-559,Shell Coles Express Karratha,13 Searipple Rd,KARRATHA,Karratha
-560,Shell Coles Express Karratha Travel & Truck,6 Madigan Rd,STOVE HILL,Karratha
-561,Shell Coles Express Kewdale,518 Abernethy Rd,KEWDALE,South of River
-562,Shell Coles Express Kingsley,47 Renegade Way,KINGSLEY,North of River
-563,Shell Coles Express Kununurra Roadhouse,17 Poinciana St,KUNUNURRA,Kununurra
-564,Shell Coles Express Kwinana Beach,4 Beach St,KWINANA BEACH,South of River
-565,Shell Coles Express Lakelands,49 Banksiadale Gte,LAKELANDS,Mandurah
-566,Shell Coles Express Langford,70 Nicholson Rd,LANGFORD,South of River
-567,Shell Coles Express Leeming,51 Farrington St,LEEMING,South of River
-568,Shell Coles Express Maddington,117 Burslem Dr,MADDINGTON,South of River
-569,Shell Coles Express Malaga,492 Alexander Dr,MALAGA,North of River
-570,Shell Coles Express Mandurah,Cnr Pinjarra Rd & Watson Dr,BARRAGUP,Murray
-571,Shell Coles Express Margaret River,77 Bussell Hwy,MARGARET RIVER,Augusta-M River
-572,Shell Coles Express Meekatharra Roadhouse,Lot 821 Main St,MEEKATHARRA,Meekatharra
-573,Shell Coles Express Middle Swan,Lot 46 Great Northern Hwy,MIDDLE SWAN,East/Hills
-574,Shell Coles Express Mosman Park,582 Stirling Hwy,MOSMAN PARK,North of River
-575,Shell Coles Express Mount Lawley,253 Walcott St,NORTH PERTH,North of River
-576,Shell Coles Express Mount Pleasant,1 The Esplanade,MOUNT PLEASANT,South of River
-577,Shell Coles Express Myaree,69 North Lake Rd,MYAREE,South of River
-578,Shell Coles Express Northam,10 Beamish Ave,NORTHAM,Northam-Shire
-579,Shell Coles Express Ocean Reef,6 Marina Bvd,OCEAN REEF,North of River
-580,Shell Coles Express Osborne Park,11 Roberts St West,OSBORNE PARK,North of River
-581,Shell Coles Express Palmyra,80 Carrington St,PALMYRA,South of River
-582,Shell Coles Express Perth,480 William St,PERTH,North of River
-583,Shell Coles Express Port Hedland,Lot 2065 Wilson St,PORT HEDLAND,Port Hedland
-584,Shell Coles Express Scarborough,205 West Coast Hwy,SCARBOROUGH,North of River
-585,Shell Coles Express Singleton,492 Mandurah Rd,SINGLETON,South of River
-586,Shell Coles Express South Hedland Roadhouse,Lot 5553 Great Northern Hwy,WEDGEFIELD,Port Hedland
-587,Shell Coles Express South Perth,3 Canning Hwy,SOUTH PERTH,South of River
-588,Shell Coles Express Southern River,216 Lakey St,SOUTHERN RIVER,South of River
-589,Shell Coles Express Tarcoola,2 Fortyn Ct,MAHOMETS FLATS,Geraldton
-590,Shell Coles Express Upper Swan Roadhouse,1333 Great Northern Hwy,UPPER SWAN,East/Hills
-591,Shell Coles Express Vasse,2 Napoleon Prom,VASSE,Busselton-Shire
-592,Shell Coles Express Victoria Park,66 Kent St,EAST VICTORIA PARK,South of River
-593,Shell Coles Express Waikiki,1-9 Gnangara Dr,WAIKIKI,South of River
-594,Shell Coles Express Wangara,1 Niche Pde,WANGARA,North of River
-595,Shell Coles Express Wanneroo Pearsall,621 Wanneroo Rd,WANNEROO,North of River
-596,Shell Coles Express Warwick (WA),274 Erindale Rd,WARWICK,North of River
-597,Shell Coles Express Wembley,337 Cambridge St,WEMBLEY,North of River
-598,Shell Coles Express West Perth,30 Thomas St,WEST PERTH,North of River
-599,Shell Coles Express Westfield,88 Champion Dr,SEVILLE GROVE,South of River
-600,Shell Coles Express Willetton,239-247 High Rd,WILLETTON,South of River
-601,Shell Coles Express Wonthella,115 North West Coastal Hwy,WONTHELLA,Geraldton
-602,Shell Denmark,69 South Coast Hwy,DENMARK,Denmark
-603,Shell Fresh Trading Co Ascot,472 Great Eastern Hwy,ASCOT,South of River
-604,Shell Fresh Trading Co Welshpool,36 Welshpool Rd,WELSHPOOL,South of River
-605,Shell Gidgegannup,2095 Toodyay Rd,GIDGEGANNUP,East/Hills
-606,Shell High Wycombe,1100 Abernethy Rd,HIGH WYCOMBE,East/Hills
-607,Shell Jarrahdale,2 Jarrahdale Rd,JARRAHDALE,South of River
-608,Shell Lower King Liquor & General,629 Lower King Rd,LOWER KING,Albany
-609,Shell Narrogin,44 Egerton St,NARROGIN,Narrogin
-610,Shell Williams,24 Albany Hwy,WILLIAMS,Williams
-611,Shinju BP,101 Guy St,BROOME,Broome
-612,Smart Mart Newman,Lot 1 Newman Dr,NEWMAN,Newman
-613,Smart Mart Pure Convenience - Flores Rd,280 Fourth St,WONTHELLA,Geraldton
-614,Smiths Shell Service,86 Avon Tce,YORK,York
-615,Tomeo's Service Station,1287 Brookton Hwy,KARRAGULLEN,East/Hills
-616,United Albany Central,309 Albany Hwy,MOUNT MELVILLE,Albany
-617,United Anketell,5 Albina Ave,ANKETELL,South of River
-618,United Anketell South,805 Thomas Rd,ANKETELL,South of River
-619,United Armadale,178 South Western Hwy,ARMADALE,South of River
-620,United Bassendean,335 Collier Rd,BASSENDEAN,North of River
-621,United Bibra Lake,13 Whyalla Ct,BIBRA LAKE,South of River
-622,United Boulder Kalgoorlie,26 Davis St,BOULDER,Boulder
-623,United Broome,49 Reid Rd,CABLE BEACH,Broome
-624,United Byford,801-803 South Western Hwy,BYFORD,South of River
-625,United Denmark,45 South Coast Hwy,DENMARK,Denmark
-626,United East Victoria Park,916 Albany Hwy,EAST VICTORIA PARK,South of River
-627,United Ellenbrook,3 Locke Lane,ELLENBROOK,North of River
-628,United Hamilton Hill,9 Winterfold Rd,HAMILTON HILL,South of River
-629,United Hepburn Heights,4 Walter Padbury Bvd,PADBURY,North of River
-630,United Kellerberrin Truck Stop,150 Massingham St,KELLERBERRIN,Kellerberrin
-631,United Kewdale Truck Stop,410-412 Orrong Rd,KEWDALE,South of River
-632,United Kojonup,138 Albany Hwy,KOJONUP,Kojonup
-633,United Leda,2 Feilman Dr,LEDA,South of River
-634,United Lexia Truck Stop,779 Gnangara Rd,LEXIA,North of River
-635,United Maddington Truck Stop,13 Stebbing Rd,MADDINGTON,South of River
-636,United Manjimup,1 Rose St,MANJIMUP,Manjimup
-637,United Mount Barker Roadhouse Truck Stop,31763 Albany Hwy,MOUNT BARKER,Mt Barker
-638,United Mt Lawley,791 Beaufort St,MOUNT LAWLEY,North of River
-639,United Myaree,182 Leach Hwy,MYAREE,South of River
-640,United Naval Base Truck Stop,13 Lionel St,NAVAL BASE,South of River
-641,United Neerabup Truck Stop,2038 Wanneroo Rd,NEERABUP,North of River
-642,United Northbridge,31 Fitzgerald St,NORTHBRIDGE,North of River
-643,United Osborne Park,479 Scarborough Beach Rd,OSBORNE PARK,North of River
-644,United Perth Airport Truck Stop,8 Paltridge Rd,PERTH AIRPORT,South of River
-645,United Pinjarra Truck Stop,1602 Pinjarra Rd,PINJARRA,Murray
-646,United Quinns Rocks,121 Quinns Rd,QUINNS ROCKS,North of River
-647,United Rangeway Truck Stop,50 Rifle Range Rd,RANGEWAY,Geraldton
-648,United Roleystone,11 Wygonda Rd,ROLEYSTONE,East/Hills
-649,United South Lake,49 Berrigan Dr,SOUTH LAKE,South of River
-650,United Southern River,Lot 101 Terrier Pl,SOUTHERN RIVER,South of River
-651,United Swanbourne,2 Servetus St,SWANBOURNE,North of River
-652,United Tapping,1369 Wanneroo Rd,WANNEROO,North of River
-653,United Vasse Truck Stop,210 Northerly St,VASSE,Busselton-Shire
-654,Walpole IGA Pioneer Store,10 Nockolds St,WALPOLE,Manjimup
-655,Waroona Roadhouse,32 South Western Hwy,WAROONA,Waroona
-656,Whalley's United Beachway,260 Middleton Rd,MIRA MAR,Albany
-657,Whalley's United Uberwash,225-227 Albany Hwy,MOUNT MELVILLE,Albany
-658,X Convenience Alkimos,58 Montana Cres,ALKIMOS,North of River
-659,Youngs Siding General Store,19 Station St,YOUNGS SIDING,Albany
+2,53 Mile Roadhouse,5713 South Western Hwy,PINJARRA,Murray
+3,7-Eleven Alkimos,10 Carlsbad Prom,ALKIMOS,North of River
+4,7-Eleven Ascot,194 Great Eastern Hwy,ASCOT,South of River
+5,7-Eleven Balcatta,174 Balcatta Rd,BALCATTA,North of River
+6,7-Eleven Baldivis,370 Baldivis Rd,BALDIVIS,South of River
+7,7-Eleven Balga,102 Princess Rd,BALGA,North of River
+8,7-Eleven Banksia Grove,1/300 Joseph Banks Bvd,BANKSIA GROVE,North of River
+9,7-Eleven Bassendean,302-318 Collier Rd,BASSENDEAN,North of River
+10,7-Eleven Bentley,1133-1135 Albany Hwy,BENTLEY,South of River
+11,7-Eleven Bibra Lake,35 Port Kembla Dr,BIBRA LAKE,South of River
+12,7-Eleven Booragoon,492 Marmion St,BOORAGOON,South of River
+13,7-Eleven Brabham,3 Marvel Ent,BRABHAM,East/Hills
+14,7-Eleven Bunbury East,8D Picton Rd,EAST BUNBURY,Bunbury
+15,7-Eleven Busselton,81-93 West St,BUSSELTON,Busselton-Shire
+16,7-Eleven Butler,270 Butler Bvd,BUTLER,North of River
+17,7-Eleven Byford South,25 Abernethy Rd,BYFORD,South of River
+18,7-Eleven Canning Vale,Lot 322 Ranford Rd,CANNING VALE,South of River
+19,7-Eleven Carlisle,232 Orrong Rd,CARLISLE,South of River
+20,7-Eleven Caversham,2131 West Swan Rd,CAVERSHAM,North of River
+21,7-Eleven Clarkson,19 Neerabup Dr,CLARKSON,North of River
+22,7-Eleven Cockburn Central,814 North Lake Rd,COCKBURN CENTRAL,South of River
+23,7-Eleven Dalyellup,51 Tiffany Ctr,DALYELLUP,Capel
+24,7-Eleven Dayton,10 Swaisdale Ent,DAYTON,North of River
+25,7-Eleven Dunsborough,100 Commonage Rd,DUNSBOROUGH,Busselton-Shire
+26,7-Eleven Eaton,15 Albatross Cres,EATON,Dardanup
+27,7-Eleven Ellenbrook Central,Cnr Main St & Pinaster Pde,ELLENBROOK,North of River
+28,7-Eleven Forrestdale,2 Haydock St,FORRESTDALE,South of River
+29,7-Eleven Geraldton Central,193 Durlacher St,GERALDTON,Geraldton
+30,7-Eleven Geraldton North,215 Flores Rd,SPALDING,Geraldton
+31,7-Eleven Golden Bay,52 Thundelarra Dr,GOLDEN BAY,South of River
+32,7-Eleven Gosnells,303 Corfield St,GOSNELLS,South of River
+33,7-Eleven Greenfields,1 Eaglemont St,GREENFIELDS,Mandurah
+34,7-Eleven Greenfields South,13 Lakes Rd,GREENFIELDS,Mandurah
+35,7-Eleven Harrisdale,120 Yellowwood Ave,HARRISDALE,South of River
+36,7-Eleven Haynes,1256 Armadale Rd,ARMADALE,South of River
+37,7-Eleven Haynes West,8 Daintree St,HILBERT,WA Live RSS
+38,7-Eleven Joondalup,8 Buick Way,JOONDALUP,North of River
+39,7-Eleven Kardinya,1 South St,KARDINYA,South of River
+40,7-Eleven Kelmscott,105 Champion Dr,KELMSCOTT,South of River
+41,7-Eleven Kelmscott Central,4 Church St,KELMSCOTT,South of River
+42,7-Eleven Landsdale,8 Mullingar Way,LANDSDALE,North of River
+43,7-Eleven Maddington South,1969 Albany Hwy,MADDINGTON,South of River
+44,7-Eleven Malaga,650 Marshall Rd,MALAGA,North of River
+45,7-Eleven Malvern Springs,324 The Broadway,ELLENBROOK,North of River
+46,7-Eleven Mandurah,296 Pinjarra Rd,MANDURAH,Mandurah
+47,7-Eleven Middle Swan,40-42 Great Northern Hwy,MIDDLE SWAN,East/Hills
+48,7-Eleven Midland,8 Clayton St,MIDLAND,East/Hills
+49,7-Eleven Midvale,83 Farrall Rd,MIDVALE,East/Hills
+50,7-Eleven Morley,162 Russell St,MORLEY,North of River
+51,7-Eleven Queens Park,235 Welshpool Rd,QUEENS PARK,South of River
+52,7-Eleven Ridgewood,35 Kilrush Turn,RIDGEWOOD,North of River
+53,7-Eleven Rockingham,129 Dixon Rd,EAST ROCKINGHAM,South of River
+54,7-Eleven Rockingham Central,2 Sepia Ct,ROCKINGHAM,South of River
+55,7-Eleven Southern River,481 Balfour St,SOUTHERN RIVER,South of River
+56,7-Eleven Stirling,377 Wanneroo Rd,BALCATTA,North of River
+57,7-Eleven Success,660 Beeliar Dr,SUCCESS,South of River
+58,7-Eleven Thornlie,125 Murdoch Rd,THORNLIE,South of River
+59,7-Eleven Treendale,147-149 Grand Ent,AUSTRALIND,Harvey
+60,7-Eleven Two Rocks,2 Dunraven Rd,TWO ROCKS,North of River
+61,7-Eleven Wangara,79 Gnangara Rd,WANGARA,North of River
+62,7-Eleven Wanneroo,990 Wanneroo Rd,WANNEROO,North of River
+63,7-Eleven Wanneroo South,929-931 Wanneroo Rd,WANNEROO,North of River
+64,7-Eleven Wattle Grove,332 Hale Rd,WATTLE GROVE,East/Hills
+65,7-Eleven Withers,1 Island Queen St,WITHERS,Bunbury
+66,7-Eleven Yanchep,2 Tamala Lane,YANCHEP,North of River
+67,AMPM Beachway,260 Middleton Rd,MIRA MAR,Albany
+68,AMPM Highway,225-227 Albany Hwy,MOUNT MELVILLE,Albany
+69,Amelup Service Station,9522 Chester Pass Rd,AMELUP,Amelup
+70,Ampol Albany Diesel Stop,634 Menang Dr,WILLYUNG,Albany
+71,Ampol Bibra Lake Diesel Stop,5 Cocos Dr,BIBRA LAKE,South of River
+72,Ampol Binningup,21 Coronation Dr,BINNINGUP,Harvey
+73,Ampol Bridgetown Diesel Stop,1 Spencer St,BRIDGETOWN,B-Town/G-Bushes
+74,Ampol Collie,124 Throssell St,COLLIE,Collie
+75,Ampol Cue Roadhouse,10 Austin St,CUE,Cue
+76,Ampol Foodary Albany York St,269 York St,ALBANY,Albany
+77,Ampol Foodary Altone Road,159 Altone Rd,BEECHBORO,North of River
+78,Ampol Foodary Applecross,918 Canning Hwy,APPLECROSS,South of River
+79,Ampol Foodary Ascot,204 Great Eastern Hwy,ASCOT,South of River
+80,Ampol Foodary Ashby,2 Hollosy Way,ASHBY,North of River
+81,Ampol Foodary Baldivis,614 Baldivis Rd,BALDIVIS,South of River
+82,Ampol Foodary Bannister Road,60 Bannister Rd,CANNING VALE,South of River
+83,Ampol Foodary Belmont,303 Great Eastern Hwy,BELMONT,South of River
+84,Ampol Foodary Bentley,91-93 Manning Rd,BENTLEY,South of River
+85,Ampol Foodary Broome,50 Mavis Rd,BILINGURR,Broome
+86,Ampol Foodary Bunbury,1 Forrest Ave,BUNBURY,Bunbury
+87,Ampol Foodary Busselton,115 Strelly St,BUSSELTON,Busselton-Shire
+88,Ampol Foodary Butler,11 Headingly Cr,BUTLER,North of River
+89,Ampol Foodary Byford,Lot 22 South Western Hwy,BYFORD,South of River
+90,Ampol Foodary Cannington,1346 Albany Hwy,CANNINGTON,South of River
+91,Ampol Foodary Carine,510 Beach Rd,CARINE,North of River
+92,Ampol Foodary Carnarvon,595 Robinson St,KINGSFORD,Carnarvon
+93,Ampol Foodary Clarkson,7 Ocean Keys Bvd,CLARKSON,North of River
+94,Ampol Foodary Cockburn Central,875 Beeliar Dr,JANDAKOT,South of River
+95,Ampol Foodary Coolgardie,110-114 Bayley St,COOLGARDIE,Coolgardie
+96,Ampol Foodary Dawesville,191 Bailey Bvd,DAWESVILLE,Mandurah
+97,Ampol Foodary Doubleview,365 Scarborough Beach Rd,DOUBLEVIEW,North of River
+98,Ampol Foodary East Fremantle,176 Canning Hwy,EAST FREMANTLE,South of River
+99,Ampol Foodary East Perth,157 Lord St,PERTH,North of River
+100,Ampol Foodary Eaton,1 Pratt Rd,EATON,Dardanup
+101,Ampol Foodary Erskine,112 Oakleigh Dr,ERSKINE,Mandurah
+102,Ampol Foodary Esperance,59 Dempster St,ESPERANCE,Esperance
+103,Ampol Foodary Exmouth,77 Maidstone Cr,EXMOUTH,Exmouth
+104,Ampol Foodary Falcon (Miami Beach),2 Baroy St,FALCON,Mandurah
+105,Ampol Foodary Forrest Highway North,Lot 602 Forrest Hwy,WEST PINJARRA,Murray
+106,Ampol Foodary Forrest Highway South,Lot 601 Forrest Hwy,WEST PINJARRA,Murray
+107,Ampol Foodary Forrestdale,63 Alex Wood Dr,FORRESTDALE,South of River
+108,Ampol Foodary Gelorup,39 Bussell Hwy,GELORUP,Capel
+109,Ampol Foodary Glendalough,2 Jon Sanders Dr,GLENDALOUGH,North of River
+110,Ampol Foodary Gosnells,158 Corfield St,GOSNELLS,South of River
+111,Ampol Foodary Gosnells North,2100 Albany Hwy,GOSNELLS,South of River
+112,Ampol Foodary Greenfields,35 Minilya Pkwy,GREENFIELDS,Mandurah
+113,Ampol Foodary High Wycombe,967-969 Abernethy Rd,HIGH WYCOMBE,East/Hills
+114,Ampol Foodary Joondalup,420 Joondalup Dr,JOONDALUP,North of River
+115,Ampol Foodary Kalgoorlie,581 Hannan St,SOMERVILLE,Kalgoorlie
+116,Ampol Foodary Kalgoorlie South,146 Boulder Rd,SOUTH KALGOORLIE,Kalgoorlie
+117,Ampol Foodary Karratha,Lot 3861 Bathgate Rd,NICKOL,Karratha
+118,Ampol Foodary Karrinyup,490 Karrinyup Rd,GWELUP,North of River
+119,Ampol Foodary Kelmscott,2877 Albany Hwy,KELMSCOTT,South of River
+120,Ampol Foodary Kewdale,2 Fenton St,KEWDALE,South of River
+121,Ampol Foodary Kingsley,86 Kingsley Dr,KINGSLEY,North of River
+122,Ampol Foodary Kwinana,Cnr Mandurah Rd & Wellard Rd,KWINANA BEACH,South of River
+123,Ampol Foodary Lakelands,Lot 50 Mandurah Rd,MEADOW SPRINGS,Mandurah
+124,Ampol Foodary Leederville,319 Vincent St,LEEDERVILLE,North of River
+125,Ampol Foodary Livingston,110 Ranford Rd,CANNING VALE,South of River
+126,Ampol Foodary Malaga,1 Capital Rd,MALAGA,North of River
+127,Ampol Foodary Malaga Drive,76 Malaga Dr,MALAGA,North of River
+128,Ampol Foodary Melville,585 Canning Hwy,ALFRED COVE,South of River
+129,Ampol Foodary Midvale,371 Great Eastern Hwy,MIDVALE,East/Hills
+130,Ampol Foodary Morley,298 Benara Rd,MORLEY,North of River
+131,Ampol Foodary Mosman Park,676 Stirling Hwy,MOSMAN PARK,North of River
+132,Ampol Foodary Mt Lawley,810 Beaufort St,MOUNT LAWLEY,North of River
+133,Ampol Foodary Mundaring,5895 Great Eastern Hwy,MUNDARING,East/Hills
+134,Ampol Foodary Murdoch,10 Robson Way,MURDOCH,South of River
+135,Ampol Foodary Nedlands,7 Broadway,NEDLANDS,North of River
+136,Ampol Foodary Newman,Lot 1328 Newman Dr,NEWMAN,Newman
+137,Ampol Foodary Norseman,1 Princep St,NORSEMAN,Norseman
+138,Ampol Foodary North Road,204 North Rd,YAKAMIA,Albany
+139,Ampol Foodary North Wanneroo,2624 Wanneroo Rd,NOWERGUP,North of River
+140,Ampol Foodary North Yunderup,868 Pinjarra Rd,FURNISSDALE,Murray
+141,Ampol Foodary Northlands,391 Wanneroo Rd,BALCATTA,North of River
+142,Ampol Foodary O'Connor,309 Stock Rd,O'CONNOR,South of River
+143,Ampol Foodary Riverton,268 High Rd,RIVERTON,South of River
+144,Ampol Foodary Rivervale,111 Great Eastern Hwy,RIVERVALE,South of River
+145,Ampol Foodary Rockingham,29 Dixon Rd,ROCKINGHAM,South of River
+146,Ampol Foodary Scarborough,74 Scarborough Beach Rd,SCARBOROUGH,North of River
+147,Ampol Foodary Secret Harbour,420 Secret Harbour Bvd,SECRET HARBOUR,South of River
+148,Ampol Foodary South Hedland,67 Hamilton Rd,SOUTH HEDLAND,Port Hedland
+149,Ampol Foodary South Lake,2 Omeo St,SOUTH LAKE,South of River
+150,Ampol Foodary Stratton,240 Toodyay Rd,STRATTON,East/Hills
+151,Ampol Foodary Subiaco,194 Rokeby Rd,SUBIACO,North of River
+152,Ampol Foodary Thornlie,223 Yale Rd,THORNLIE,South of River
+153,Ampol Foodary Thornlie Square,316 Spencer Rd,THORNLIE,South of River
+154,Ampol Foodary Wangara,79 Buckingham Dr,WANGARA,North of River
+155,Ampol Foodary Warnbro,2 Bristol St,WARNBRO,South of River
+156,Ampol Foodary Westminster,436 Wanneroo Rd,WESTMINSTER,North of River
+157,Ampol Foodary Willetton,169 High Rd,WILLETTON,South of River
+158,Ampol Foodary Williams,56 Albany Hwy,WILLIAMS,Williams
+159,Ampol Foodary Wonthella,40 North West Coastal Hwy,WONTHELLA,Geraldton
+160,Ampol Foodary Yanchep,1 Morwell St,YANCHEP,North of River
+161,Ampol Foodary Yangebup,289 Beeliar Dr,YANGEBUP,South of River
+162,Ampol Jurien Bay,22 Bashford St,JURIEN BAY,Jurien
+163,Ampol Kalgoorlie Diesel Stop,2 Cunningham Rd,WEST KALGOORLIE,Boulder
+164,Ampol Maddington Truck Stop,18 Orchard Rd,MADDINGTON,South of River
+165,Ampol Meckering,31 Dreyer St,MECKERING,Meckering
+166,Ampol Meckering Roadhouse,31 Dreyer St,MECKERING,Meckering
+167,Ampol Nannup,59 Warren Rd,NANNUP,Nannup
+168,Ampol Narrogin,12 Clayton Rd,NARROGIN,Narrogin
+169,Ampol Picton Depot With Front,1 Wimbridge Rd,PICTON,Bunbury
+170,Ampol Rous Head,Cnr North Mole Dr & Rous Head Rd,NORTH FREMANTLE,North of River
+171,Ampol StarMart Exmouth,77 Maidstone Cr,EXMOUTH,Exmouth
+172,Ampol Wedgefield Diesel Stop,12-14 Cajarina Rd,WEDGEFIELD,Port Hedland
+173,Ampol Welshpool Diesel Stop,119 Kurnall Rd,WELSHPOOL,South of River
+174,Ampol West Busselton,259 Bussell Hwy,WEST BUSSELTON,Busselton-Shire
+175,Auski Roadhouse,Lot 84 Great Northern Hwy,KARIJINI,Karijini
+176,BP 2go Armadale,3249 Albany Hwy,ARMADALE,South of River
+177,BP 2go Australind,80 Old Coast Rd,AUSTRALIND,Harvey
+178,BP 2go Bellevue,59 Great Eastern Hwy,BELLEVUE,East/Hills
+179,BP 2go Burrendah,69 Pinetree Gully Rd,WILLETTON,South of River
+180,BP 2go Cannington,1443 Albany Hwy,CANNINGTON,South of River
+181,BP 2go Collins Road,121 Collins Rd,WILLETTON,South of River
+182,BP 2go Morrison Road,228 Morrison Rd,MIDVALE,East/Hills
+183,BP 2go Noranda,40 Benara Rd,NORANDA,North of River
+184,BP 2go Silver Sands,183-187 Mandurah Tce,MANDURAH,Mandurah
+185,BP 2go Woodvale,941 Whitfords Ave,WOODVALE,North of River
+186,BP Allway,35 Albany Hwy,ALBANY,Albany
+187,BP Applecross,848 Canning Hwy,APPLECROSS,South of River
+188,BP Attadale,530 Canning Hwy,ATTADALE,South of River
+189,BP Augusta,64-66 Blackwood Ave,AUGUSTA,Augusta-M River
+190,BP Balcatta,53 Erindale Rd,BALCATTA,North of River
+191,BP Baldivis Northbound Travel Centre,Lot 191 Paparone Rd,BALDIVIS,South of River
+192,BP Baldivis Southbound Travel Centre,Lot 192 Leary Rd,BALDIVIS,South of River
+193,BP Baldivis West,909 Mandurah Rd,BALDIVIS,South of River
+194,BP Balladonia,Lot 21 Eyre Hwy,FRASER RANGE,Fraser Range
+195,BP Ballajura,2 Illawarra Cres North,BALLAJURA,North of River
+196,BP Baskerville,1084 Great Northern Hwy,BASKERVILLE,East/Hills
+197,BP Beacon OPT,52 Lucas St,BEACON,Beacon
+198,BP Beeliar,701 Beeliar Dr,COCKBURN CENTRAL,South of River
+199,BP Beldon,261 Eddystone Ave,BELDON,North of River
+200,BP Bencubbin OPT,38 Brown St,BENCUBBIN,Bencubbin
+201,BP Bibra Lake,2 Wellard St,BIBRA LAKE,South of River
+202,BP Broome Central Service Centre,2 Coghlan St,DJUGUN,Broome
+203,BP Bruce Rock OPT,1 Johnson St,BRUCE ROCK,Bruce Rock
+204,BP Bull Creek,83 Wheatley Dr,BULL CREEK,South of River
+205,BP Bullsbrook,2539 Great Northern Hwy,BULLSBROOK,East/Hills
+206,BP Busselton,26 Albert St,BUSSELTON,Busselton-Shire
+207,BP Canning Vale,1 Wilfred Rd,CANNING VALE,South of River
+208,BP Canning Vale OPT,13 Bannister Rd,CANNING VALE,South of River
+209,BP Carnamah,Midlands Rd,CARNAMAH,Carnamah
+210,BP Carnarvon,1134 North West Coastal Hwy,BROWN RANGE,Carnarvon
+211,BP Caversham,40 Bennett St,CAVERSHAM,North of River
+212,BP Clarkson,28K Caloundra Rd,CLARKSON,North of River
+213,BP Connect Ascot (WA),210 Great Eastern Hwy,ASCOT,South of River
+214,BP Connect Beaumauris,2 Prendiville Ave,OCEAN REEF,North of River
+215,BP Connect Carlisle,44 Archer St,CARLISLE,South of River
+216,BP Connect Currambine,2 Sunlander Dr,CURRAMBINE,North of River
+217,BP Connect East Perth,68-70 Brown St,EAST PERTH,North of River
+218,BP Connect Karrinyup,190 Karrinyup Rd,KARRINYUP,North of River
+219,BP Connect Kwinana Hub,4 Chisham Ave,KWINANA TOWN CENTRE,South of River
+220,BP Connect Main Street,218 Main St,OSBORNE PARK,North of River
+221,BP Connect Merriwa,2 Ridgewood Bvd,RIDGEWOOD,North of River
+222,BP Connect Myaree,246 Leach Hwy,MYAREE,South of River
+223,BP Connect North Perth,349 Charles St,NORTH PERTH,North of River
+224,BP Connect Padbury,2 Warburton Ave,PADBURY,North of River
+225,BP Connect Palm Springs,214 Warnbro Sound Ave,WARNBRO,South of River
+226,BP Connect Phoenix,222 Rockingham Rd,SPEARWOOD,South of River
+227,BP Connect Riverton,339 High Rd,RIVERTON,South of River
+228,BP Connect Rockingham Park,2 Chalgrove Ave,ROCKINGHAM,South of River
+229,BP Connect South Perth,9 Mends St,SOUTH PERTH,South of River
+230,BP Connect Thomsons Lake,810 Beeliar Dr,SUCCESS,South of River
+231,BP Connect Wellington Rd,261 Walter Rd West,MORLEY,North of River
+232,BP Connect Wembley,240 Cambridge St,WEMBLEY,North of River
+233,BP Connect West Coast,11 Scarborough Beach Rd,SCARBOROUGH,North of River
+234,BP Corrigin OPT,1 Walton St,CORRIGIN,Corrigin
+235,BP Cowaramup,1 Roy Earl Dr,COWARAMUP,Augusta-M River
+236,BP Crystal Brook (Lesmurdie),7 Welshpool Rd East,LESMURDIE,East/Hills
+237,BP Cunderdin Roadhouse,Lot 6 Great Eastern Hwy,CUNDERDIN,Cunderdin
+238,BP Darkan OPT,29 Growden Pl,DARKAN,Darkan
+239,BP Denmark,44 South Coast Hwy,DENMARK,Denmark
+240,BP Derby,138 Loch St,DERBY,Derby
+241,BP Dog Swamp,4 Wanneroo Rd,YOKINE,North of River
+242,BP Donnybrook,15 South Western Hwy,DONNYBROOK,D-Brook/Bal-Up
+243,BP Dunsborough,238 Naturaliste Tce,DUNSBOROUGH,Busselton-Shire
+244,BP East Rockingham,137 Dixon Rd,EAST ROCKINGHAM,South of River
+245,BP Edgewater,2 The Gateway,EDGEWATER,North of River
+246,BP Ellenbrook,180 The Promenade,ELLENBROOK,North of River
+247,BP Embleton,484 Walter Rd East,EMBLETON,North of River
+248,BP Fitzroy Crossing,Lot 315 Great Northern Hwy,FITZROY CROSSING,Fitzroy Cross
+249,BP Forrestdale,2 Alex Wood Dr,FORRESTDALE,South of River
+250,BP Forrestfield,155 Hale Rd,FORRESTFIELD,East/Hills
+251,BP Golden Gate,438 Hannan St,KALGOORLIE,Kalgoorlie
+252,BP Greenwood,11 Coolibah Dr,GREENWOOD,North of River
+253,BP Greenwood North,1 Canham Way,GREENWOOD,North of River
+254,BP Halls Head,2 Guava Way,HALLS HEAD,Mandurah
+255,BP Henley Brook,1520 Gnangara Rd,HENLEY BROOK,North of River
+256,BP Highgate,342 Beaufort St,PERTH,North of River
+257,BP Huntingdale,68 Warton Rd,HUNTINGDALE,South of River
+258,BP Hyden OPT,7 Marshall St,HYDEN,Hyden
+259,BP Jerramungup OPT,5 Memorial Rd,JERRAMUNGUP,Jerramungup
+260,BP Jindalee,2 Abello Bvd,JINDALEE,North of River
+261,BP Jurien Bay,110 Bashford St,JURIEN BAY,Jurien
+262,BP Jurien Bay,38 Bashford St,JURIEN BAY,Jurien
+263,BP Kalannie OPT,1 Rolinson Dr,KALANNIE,Kalannie
+264,BP Kalbarri,22 Ajana-Kalbarri Rd,KALBARRI,Kalbarri
+265,BP Kalgoorlie-Boulder Truckstop,248 Celebration Rd,YILKARI,Boulder
+266,BP Kambalda,Lot 35 Goldfields Hwy,KAMBALDA EAST,Kambalda
+267,BP Kardinya,88 Gilbertson Rd,KARDINYA,South of River
+268,BP Karratha Service Station,30 Balmoral Rd,KARRATHA,Karratha
+269,BP Karratha West,Lot 9 Resource Rd,GAP RIDGE,Karratha
+270,BP Katanning OPT,76 Dore St,KATANNING,Katanning
+271,BP Kelmscott,2907 Albany Hwy,KELMSCOTT,South of River
+272,BP Kenwick,48 Courtney Pl,WATTLE GROVE,East/Hills
+273,BP Kewdale,549 Abernethy Rd,KEWDALE,South of River
+274,BP Kondinin Roadhouse,64-66 Graham st,KONDININ,Kondinin
+275,BP Koondoola,28 Koondoola Ave,KOONDOOLA,North of River
+276,BP Koorda OPT,1 Railway St,KOORDA,Koorda
+277,BP Kukerin OPT,27 Scaddan St,KUKERIN,Kukerin
+278,BP Kulin OPT,CBH Access Rd,KULIN,Kulin
+279,BP Lake Grace OPT,Dewar St,LAKE GRACE,Lake Grace
+280,BP Lake King OPT,164 Hyden-Lake King Rd,LAKE KING,Lake King
+281,BP Langford,230-234 Nicholson Rd,LANGFORD,South of River
+282,BP Maida Vale,269 Kalamunda Rd,MAIDA VALE,East/Hills
+283,BP Malaga,370 Victoria Rd,MALAGA,North of River
+284,BP Mandurah,304 Pinjarra Rd,MANDURAH,Mandurah
+285,BP Manjimup,96 Giblett St,MANJIMUP,Manjimup
+286,BP Manning,73 Manning Rd,COMO,South of River
+287,BP Merredin Roadhouse,47-49 Todd St,MERREDIN,Merredin
+288,BP Miling,61-63 Dookling Dr,MILING,Miling
+289,BP Mindarie,360 Anchorage Dr North,MINDARIE,North of River
+290,BP Mingenew OPT,6 Ealenor St,MINGENEW,Mingenew
+291,BP Moora Depot,153 Gardiner St,MOORA,Moora
+292,BP Morawa OPT,Mullewa-Wubin Rd,MORAWA,Morawa
+293,BP Morley,335 Walter Rd West,MORLEY,North of River
+294,BP Mount Barker,25 Mitchell Rd,MOUNT BARKER,Mt Barker
+295,BP Muchea,2 Mercury Rise,MUCHEA,Muchea
+296,BP Mukinbudin OPT,Lot 161 Strugnell St,MUKINBUDIN,Mukinbudin
+297,BP Mullaloo,101 Dampier Av,MULLALOO,North of River
+298,BP Munglinup,16 Tubada St,MUNGLINUP,Munglinup
+299,BP Nannup,70 Warren Rd,NANNUP,Nannup
+300,BP Narrogin,37 Federal St,NARROGIN,Narrogin
+301,BP Naval Base,1351 Rockingham Rd,NAVAL BASE,South of River
+302,BP Newman South,101 Great Northern Hwy,NEWMAN,Newman
+303,BP Nookenburra,386 Scarborough Beach Rd,INNALOO,North of River
+304,BP Norseman,Lot 2 Eyre Hwy,NORSEMAN,Norseman
+305,BP Northam OPT,78 Old York Rd,NORTHAM,Northam-Shire
+306,BP Nungarin OPT,34 Railway Ave,NUNGARIN,Nungarin
+307,BP Nyabing OPT,15 Richmond St,NYABING,Nyabing
+308,BP Parklands,85 Forrest Ave,SOUTH BUNBURY,Bunbury
+309,BP Pemberton Garage & Service Station,84 Brockman St,PEMBERTON,Manjimup
+310,BP Piara Waters,12 Erade Dr,PIARA WATERS,South of River
+311,BP Picton Wetherley Dr,24 Wetherly Dr,PICTON,Bunbury
+312,BP Pingelly OPT,43 Brown St,PINGELLY,Pingelly
+313,BP Port Hedland,90 Anderson St,PORT HEDLAND,Port Hedland
+314,BP Port Hedland Boulevard,150 Anderson St,PORT HEDLAND,Port Hedland
+315,BP Port Kennedy,46 Bakewell Dr,PORT KENNEDY,South of River
+316,BP Ravensthorpe,47 Morgans St,RAVENSTHORPE,Ravensthorpe
+317,BP Redcliffe,419 Great Eastern Hwy,REDCLIFFE,South of River
+318,BP Roadhouse Bridgetown,43 Hampton St,BRIDGETOWN,B-Town/G-Bushes
+319,BP Roadhouse Dongara,30373 Brand Hwy,DONGARA,Dongara
+320,BP Roadhouse Fitzroy Crossing,Lot 315 Great Northern Hwy,FITZROY CROSSING,Fitzroy Cross
+321,BP Roadhouse Harvey,18 South Western Hwy,HARVEY,Harvey
+322,BP Roebourne,2 Roe St,ROEBOURNE,Roebourne
+323,BP Rosegarden,129 Stirling Hwy,NEDLANDS,North of River
+324,BP Salmon Gums Roadhouse,Lot 31 Coolgardie-Esperance Hwy,SALMON GUMS,Salmon Gums
+325,BP Sawyers Valley,10895 Great Eastern Hwy,SAWYERS VALLEY,East/Hills
+326,BP Shinju Broome,101 Guy St,BROOME,Broome
+327,BP Singleton,2514 Mandurah Rd,SINGLETON,South of River
+328,BP Sorrento,128 West Coast Dr,SORRENTO,North of River
+329,BP South Bunbury,188 Spencer St,SOUTH BUNBURY,Bunbury
+330,BP South Fremantle,229B Hampton Rd,SOUTH FREMANTLE,South of River
+331,BP South Hedland,2 Throssell Rd,SOUTH HEDLAND,Port Hedland
+332,BP Southern Cross,8 Sirius St,SOUTHERN CROSS,Southern Cross
+333,BP Spencer Park Service Station,30 Angove Rd,SPENCER PARK,Albany
+334,BP The Lakes Roadhouse,13724 Great Eastern Hwy,THE LAKES,East/Hills
+335,BP Thornlie,459 Nicholson Rd,CANNING VALE,South of River
+336,BP Trayning OPT,Lot 173 Sutherland St,TRAYNING,Trayning
+337,BP Wagin OPT,20 Tudhoe St,WAGIN,Wagin
+338,BP Waikiki,430 Safety Bay Rd,SAFETY BAY,South of River
+339,BP Walpole,18 Nockolds St,WALPOLE,Manjimup
+340,BP Welshpool,1 Ballantyne Rd,KEWDALE,South of River
+341,BP Westgate,85 Queen Victoria St,FREMANTLE,South of River
+342,BP Wickepin OPT,66 Wogolin Rd,WICKEPIN,Wickepin
+343,BP Williams Roadhouse,16 Albany Hwy,WILLIAMS,Williams
+344,BP Wongan Hills OPT,160 Wongan Rd,WONGAN HILLS,Wongan Hills
+345,BP Wonthella Service Station,190 North West Coastal Hwy,WEBBERTON,Geraldton
+346,BP Woodbridge,380 Great Eastern Hwy,WOODBRIDGE,South of River
+347,BP Wubin,80-82 Great Northern Hwy,WUBIN,Wubin
+348,Binningup General Store,21 Coronation Dr,BINNINGUP,Harvey
+349,Blackstone Store,First St,PAPULANKUTJA,Papulankutja
+350,Boddington Service Station,38 Bannister Rd,BODDINGTON,Boddington
+351,Boyup Brook Tyre Service,33 Abel St,BOYUP BROOK,Boyup Brook
+352,Caltex Woolworths Alkimos,11 Shorehaven Bvd,ALKIMOS,North of River
+353,Caltex Woolworths Australind,Cnr Grand Ent & The Promenade,AUSTRALIND,Harvey
+354,Caltex Woolworths Aveley,317 Millhouse Rd,AVELEY,North of River
+355,Caltex Woolworths Ballajura,5 Hamelin Dr,BALLAJURA,North of River
+356,Caltex Woolworths Brooks Garden,162 Chester Pass Rd,LANGE,Albany
+357,Caltex Woolworths Bunbury,Lot 68 Pennant Rd,EAST BUNBURY,Bunbury
+358,Caltex Woolworths Busselton,36 Duchess St,BUSSELTON,Busselton-Shire
+359,Caltex Woolworths Canning Vale,15 Sarah Cl,CANNING VALE,South of River
+360,Caltex Woolworths Cannington,25 Cecil Ave,CANNINGTON,South of River
+361,Caltex Woolworths Carnarvon,90 Robinson St,CARNARVON,Carnarvon
+362,Caltex Woolworths Currambine Marketplace,1244 Marmion Ave,CURRAMBINE,North of River
+363,Caltex Woolworths Dianella,372 Grand Prom,DIANELLA,North of River
+364,Caltex Woolworths Djugun,106 Frederick St,DJUGUN,Broome
+365,Caltex Woolworths Eaton,2 Recreation Dr,EATON,Dardanup
+366,Caltex Woolworths Ellenbrook,11 Main St,ELLENBROOK,North of River
+367,Caltex Woolworths Falcon,651 Old Coast Rd,FALCON,Mandurah
+368,Caltex Woolworths Floreat,5 Howtree Pl,FLOREAT,North of River
+369,Caltex Woolworths Forrestfield,78C Hale Rd,FORRESTFIELD,East/Hills
+370,Caltex Woolworths Geraldton,59 Cathedral Ave,GERALDTON,Geraldton
+371,Caltex Woolworths Greenwood,37 Canham Way,GREENWOOD,North of River
+372,Caltex Woolworths Joondalup Winton Road,189 Winton Rd,JOONDALUP,North of River
+373,Caltex Woolworths Kalgoorlie,104 Brookman St,KALGOORLIE,Kalgoorlie
+374,Caltex Woolworths Karratha,Lot 1437 Warambie Rd,KARRATHA,Karratha
+375,Caltex Woolworths Maddington Centro Shopping Centre,77 Attfield St,MADDINGTON,South of River
+376,Caltex Woolworths Maddington West,207 Burslem Dr,MADDINGTON,South of River
+377,Caltex Woolworths Mandurah,10-12 Magenta Tce,MANDURAH,Mandurah
+378,Caltex Woolworths Mandurah Forum,330 Pinjarra Rd,MANDURAH,Mandurah
+379,Caltex Woolworths Manjimup,89 Mottram St,MANJIMUP,Manjimup
+380,Caltex Woolworths Mirrabooka,53 Yirrigan Dr,MIRRABOOKA,North of River
+381,Caltex Woolworths Morley Galleria,60 Russell St,MORLEY,North of River
+382,Caltex Woolworths Northam,86 Wellington St,NORTHAM,Northam-Shire
+383,Caltex Woolworths Osborne Park,401 Scarborough Beach Rd,OSBORNE PARK,North of River
+384,Caltex Woolworths Port Hedland,150 Anderson St,PORT HEDLAND,Port Hedland
+385,Caltex Woolworths Port Kennedy,12 Saltaire Way,PORT KENNEDY,South of River
+386,Caltex Woolworths South Fremantle,219 Hampton Rd,SOUTH FREMANTLE,South of River
+387,Caltex Woolworths South Lake,752 North Lake Rd,SOUTH LAKE,South of River
+388,Caltex Woolworths Southern River,466 Warton Rd,SOUTHERN RIVER,South of River
+389,Caltex Woolworths Warnbro,202 Warnbro Sound Ave,WARNBRO,South of River
+390,Caltex Woolworths Whitfords,470 Whitfords Ave,HILLARYS,North of River
+391,Cape Agencies,20 Windsor Rd,WELLSTEAD,Albany
+392,Castletown Service Station,57 Goldfields Rd,CASTLETOWN,Esperance
+393,Coles Express Albany Orana,342 Albany Hwy,ORANA,Albany
+394,Colroy Country Kitchen,93 Capel Dr,CAPEL,Capel
+395,Coral Bay Fuel,45 Banksia Dr,CORAL BAY,Coral Bay
+396,Crudeli's Auto Repairs,24 Maitland Rd,MULLEWA,Geraldton
+397,Del Park Roadhouse,4267 South Western Hwy,NORTH DANDALUP,Murray
+398,Derby Fuels,46 Clarendon St,DERBY,Derby
+399,Drysdale River Station,Lot 578 Gibb River-Kalumburu Rd,KUNUNURRA,Kununurra
+400,Dunning's Broome,7 Clementson St,BROOME,Broome
+401,Dunning's Carnarvon,125 Robinson St,MORGANTOWN,Carnarvon
+402,Dunning's Chittering,5066 Great Northern Hwy,CHITTERING,Chittering
+403,Dunning's Goomalling,17 Throssell St,GOOMALLING,Goomalling
+404,Dunning's Goomalling,2-4 Forward St,GOOMALLING,Goomalling
+405,Dunning's Newman,21 Willis St,NEWMAN,Newman
+406,Dunning's Northam,38 Peel Tce,NORTHAM,Northam-Shire
+407,Dunning's Picton,254 South Western Hwy,PICTON,Bunbury
+408,Dunning's Southern Cross,22 Orion St,SOUTHERN CROSS,Southern Cross
+409,Dunning's Southern Cross,Lot 847 Great Eastern Hwy,SOUTHERN CROSS,Southern Cross
+410,Dunning's Thompsons Garage,127 Giblett St,MANJIMUP,Manjimup
+411,Dunning's Toodyay Junction,28 Stirling Tce,TOODYAY,Toodyay
+412,Dunning's Toodyay Junction,28-30 Stirling Tce,TOODYAY,Toodyay
+413,Dunning's Toodyay Roadhouse,135 Stirling Tce,TOODYAY,Toodyay
+414,Dunning's Toodyay Roadhouse,143 Stirling Tce,TOODYAY,Toodyay
+415,Dunning's Wongan Hills,244 Wongan Rd,WONGAN HILLS,Wongan Hills
+416,Dunning's Wyalkatchem,329 Hands Dr,WYALKATCHEM,Wyalkatchem
+417,Dunning's Wyalkatchem,Lot 329 Hands Dr,WYALKATCHEM,Wyalkatchem
+418,Dwellingup BP,48 McLarty St,DWELLINGUP,Murray
+419,EG Ampol Alkimos,11 Shorehaven Bvd,ALKIMOS,North of River
+420,EG Ampol Australind,Cnr Grand Ent & The Promenade,AUSTRALIND,Harvey
+421,EG Ampol Aveley,317 Millhouse Rd,AVELEY,North of River
+422,EG Ampol Ballajura,5 Hamelin Dr,BALLAJURA,North of River
+423,EG Ampol Banksia Grove,133 Ghost Gum Bvd,BANKSIA GROVE,North of River
+424,EG Ampol Brabham,3 Marvel Ent,BRABHAM,East/Hills
+425,EG Ampol Brooks Garden,162 Chester Pass Rd,LANGE,Albany
+426,EG Ampol Bunbury,Lot 68 Pennant Rd,EAST BUNBURY,Bunbury
+427,EG Ampol Busselton,36 Duchess St,BUSSELTON,Busselton-Shire
+428,EG Ampol Canning Vale,15 Sarah Cl,CANNING VALE,South of River
+429,EG Ampol Cannington,25 Cecil Ave,CANNINGTON,South of River
+430,EG Ampol Carnarvon,90 Robinson St,CARNARVON,Carnarvon
+431,EG Ampol Currambine Marketplace,1244 Marmion Ave,CURRAMBINE,North of River
+432,EG Ampol Dianella,372 Grand Prom,DIANELLA,North of River
+433,EG Ampol Djugun,106 Frederick St,DJUGUN,Broome
+434,EG Ampol Eaton,2 Recreation Dr,EATON,Dardanup
+435,EG Ampol Ellenbrook,11 Main St,ELLENBROOK,North of River
+436,EG Ampol Falcon,651 Old Coast Rd,FALCON,Mandurah
+437,EG Ampol Floreat,5 Howtree Pl,FLOREAT,North of River
+438,EG Ampol Forrestfield,78C Hale Rd,FORRESTFIELD,East/Hills
+439,EG Ampol Geraldton,59 Cathedral Ave,GERALDTON,Geraldton
+440,EG Ampol Greenwood,37 Canham Way,GREENWOOD,North of River
+441,EG Ampol Joondalup Winton Road,189 Winton Rd,JOONDALUP,North of River
+442,EG Ampol Kalgoorlie,104 Brookman St,KALGOORLIE,Kalgoorlie
+443,EG Ampol Karratha,Lot 1437 Warambie Rd,KARRATHA,Karratha
+444,EG Ampol Katanning,139-141 Clive St,KATANNING,Katanning
+445,EG Ampol Maddington Centro Shopping Centre,77 Attfield St,MADDINGTON,South of River
+446,EG Ampol Maddington West,207 Burslem Dr,MADDINGTON,South of River
+447,EG Ampol Mandurah,10-12 Magenta Tce,MANDURAH,Mandurah
+448,EG Ampol Mandurah Forum,330 Pinjarra Rd,MANDURAH,Mandurah
+449,EG Ampol Manjimup,89 Mottram St,MANJIMUP,Manjimup
+450,EG Ampol Mirrabooka,53 Yirrigan Dr,MIRRABOOKA,North of River
+451,EG Ampol Morley Galleria,60 Russell St,MORLEY,North of River
+452,EG Ampol Northam,86 Wellington St,NORTHAM,Northam-Shire
+453,EG Ampol Osborne Park,401 Scarborough Beach Rd,OSBORNE PARK,North of River
+454,EG Ampol Port Kennedy,12 Saltaire Way,PORT KENNEDY,South of River
+455,EG Ampol South Fremantle,219 Hampton Rd,SOUTH FREMANTLE,South of River
+456,EG Ampol South Lake,752 North Lake Rd,SOUTH LAKE,South of River
+457,EG Ampol Southern River,466 Warton Rd,SOUTHERN RIVER,South of River
+458,EG Ampol Warnbro,202 Warnbro Sound Ave,WARNBRO,South of River
+459,EG Ampol Whitfords,470 Whitfords Ave,HILLARYS,North of River
+460,Elleker General Store,1309 Lower Denmark Rd,ELLEKER,Albany
+461,Eneabba Roadhouse,1 Johnson St,ENEABBA,Eneabba
+462,Frankland River General Store,6 Frankland-Cranbrook Rd,FRANKLAND RIVER,Frankland River
+463,GD's Brunswick Roadhouse,94 Ommaney Rd,BRUNSWICK,Harvey
+464,GSG WA Pty Ltd,111 Morgans St,RAVENSTHORPE,Ravensthorpe
+465,Geographe Petroleum,84 Strelly St,BUSSELTON,Busselton-Shire
+466,Geographe Petroleum Margaret River,12 Auger Way,MARGARET RIVER,Augusta-M River
+467,Gingin Roadhouse,55 Dewar Rd,GRANVILLE,Gingin
+468,Golden Outback Caiguna,Lot 3 Eyre Hwy,CAIGUNA,Caiguna
+469,Golden Outback Cocklebiddy,Lot 100 Eyre Hwy,COCKLEBIDDY,Cocklebiddy
+470,Golden Outback Madura,Lot 11 Eyre Hwy,MADURA,Madura
+471,Halfway Mill Roadhouse,24 Falconer Dr,WARRADARGE,Warradarge
+472,Harbour Rd Truckstop,213 Harbour Rd,CHADWICK,Esperance
+473,Herne Hill General Store,777 Great Northern Hwy,HERNE HILL,East/Hills
+474,Hi-Way Sales & Service 1982,154 Albany Hwy,KOJONUP,Kojonup
+475,Hillview Roadhouse and Motel,47 Albany Hwy,KOJONUP,Kojonup
+476,IGA Denham-Ampol,97 Knight Tce,DENHAM,Denham
+477,Jameson Store,Store Rd,NGAANYATJARRA-GILES,Ngaanyatjarra-Giles
+478,Jurien Bay Service Station & Roadhouse,22 Bashford St,JURIEN BAY,Jurien
+479,Kalbarri IGA,128 Grey St,KALBARRI,Kalbarri
+480,Karnup Roadhouse,2263 Mandurah Rd,KARNUP,South of River
+481,Karridale Crossroads General Store,12425 Bussell Hwy,KARRIDALE,Augusta-M River
+482,Kiwirrkurra Roadhouse & Community Store,Kiwirrkurra Roadhouse,GIBSON DESERT NORTH,Gibson Desert North
+483,Kiwirrkurra Roadhouse & Community Store,Kiwirrkurra Roadhouse Kiwirrkurra Community,GIBSON DESERT NORTH,Gibson Desert North
+484,Little Grove General Store,639 Frenchmans Bay Rd,LITTLE GROVE,Albany
+485,Mantjiljarra Community Store,51-55 Wotton St,WILUNA,Wiluna
+486,Manypeaks Store,43738 South Coast Hwy,MANYPEAKS,Albany
+487,Marble Bar Roadhouse & Travellers Rest,40 Halse Rd,MARBLE BAR,Marble Bar
+488,Meekatharra Corner Store,16 Main St,MEEKATHARRA,Meekatharra
+489,Metro Albany,269 York St,ALBANY,Albany
+490,Metro Bassendean,335 Collier Rd,BASSENDEAN,North of River
+491,Metro Canning Vale,Lot 322 Ranford Rd,CANNING VALE,South of River
+492,Metro Geraldton,1 Fortyn Ct,MAHOMETS FLATS,Geraldton
+493,Metro Jurien Bay,72 Bashford St,JURIEN BAY,Jurien
+494,Metro Jurien Bay,74 Bashford St,JURIEN BAY,Jurien
+495,Metro Malaga,1 Harlond Ave,MALAGA,North of River
+496,Metro Midvale,83 Farrall Rd,MIDVALE,East/Hills
+497,Metro Wangara,79 Gnangara Rd,WANGARA,North of River
+498,Metro Wanneroo,994 Wanneroo Rd,WANNEROO,North of River
+499,Moonyoonooka Store,753 Geraldton-Mt Magnet Rd,MOONYOONOOKA,Geraldton
+500,Morawa Roadhouse,Lot 437 Winfield St,MORAWA,Morawa
+501,Mt Augustus Tourist Park,1 Potts Rd,EAST LYONS RIVER,East Lyons River
+502,Mt Barker Fuel Services Cranbrook,10 Hordacre Way,CRANBROOK,Cranbrook
+503,Mt Barnett Roadhouse,Derby-Gibb River Rd,BULARL DI WUNAMI,Bularl Di Wunami
+504,Mt Barnett Roadhouse,Gibb River Rd,BULARL DI WUNAMI,Bularl Di Wunami
+505,Nanutarra Roadhouse,Lot 1 North West Coastal Hwy,NANUTARRA,Nanutarra
+506,Ngiyali Roadhouse,Lot 315 Great Northern Hwy,FITZROY CROSSING,Fitzroy Cross
+507,NightOwl BP Armadale,3249 Albany Hwy,ARMADALE,South of River
+508,NightOwl BP Mandurah,304 Pinjarra Rd,MANDURAH,Mandurah
+509,NightOwl BP Morley,261 Walter Rd West,MORLEY,North of River
+510,NightOwl Shell Bellevue,49 Great Eastern Hwy,BELLEVUE,East/Hills
+511,NightOwl Shell Highgate,3 Guildford Rd,MOUNT LAWLEY,North of River
+512,NightOwl Shell Kalamunda,7 Mead St,KALAMUNDA,East/Hills
+513,NightOwl Shell Maddington,1 Davison St,MADDINGTON,South of River
+514,NightOwl Shell Ravenswood,6 Beacham Rd,RAVENSWOOD,Murray
+515,NightOwl Shell Redcliffe,443 Great Eastern Hwy,REDCLIFFE,South of River
+516,Northcliffe General Store,55 Zamia St,NORTHCLIFFE,Manjimup
+517,OMG Metro Albany,269 York St,ALBANY,Albany
+518,OMG Metro Dianella,63 Walter Rd West,DIANELLA,North of River
+519,OMG Metro Falcon,651 Old Coast Rd,FALCON,WA Live RSS
+520,OMG Metro Maddington,134 Westfield St,MADDINGTON,South of River
+521,OMG Metro Ocean Reef,82 Marina Bvd,OCEAN REEF,North of River
+522,OMG Metro Port Kennedy,12 Saltaire Way,PORT KENNEDY,WA Live RSS
+523,OMG Metro Yangebup,109 Barrington St,YANGEBUP,South of River
+524,OMG Metro Yangebup,109 Barrington Street,YANGEBUP,South of River
+525,OTR Bunbury,92 Blair St,BUNBURY,Bunbury
+526,OTR Como,73 Manning Rd,COMO,South of River
+527,OTR Maddington,1-3 Sampson St,MADDINGTON,South of River
+528,OTR Perth Pier Street,17 Brisbane St,PERTH,North of River
+529,Overlander Roadhouse,Lot 174 North West Coastal Hwy,HAMELIN POOL,Hamelin Pool
+530,Petro Fuels Boyup Brook,30 Abel St,BOYUP BROOK,Boyup Brook
+531,Petro Fuels Cataby,10513 Brand Hwy,CATABY,Cataby
+532,Petro Fuels Denmark,69 South Coast Hwy,DENMARK,Denmark
+533,Petro Fuels Karragullen,1287 Brookton Hwy,KARRAGULLEN,East/Hills
+534,Petro Fuels Laverton,8 Cox St,LAVERTON,Laverton
+535,Petro Fuels Mount Barker,25 Mitchell Rd,MOUNT BARKER,Mt Barker
+536,Petro Fuels Quairading,Lot 4 Quairading-York Rd,QUAIRADING,Quairading
+537,Pingaring Agsolutions,Luke Price St,PINGARING,Kulin
+538,Port Smith Caravan Park,2185 Port Smith Rd,LAGRANGE,Lagrange
+539,Port Smith Caravan Park,Lot 242 Port Smith Rd,LAGRANGE,Lagrange
+540,Preston Beach One Stop Shop,1 PANORAMA DR,PRESTON BEACH,Waroona
+541,Preston Beach One Stop Shop,1 Panorama Dr,PRESTON BEACH,Waroona
+542,Puma Alexander Heights,200 Mirrabooka Ave,ALEXANDER HEIGHTS,North of River
+543,Puma Armadale Central,10 Orchard Ave,ARMADALE,South of River
+544,Puma Balcatta,229 Balcatta Rd,BALCATTA,North of River
+545,Puma Baldivis,67 Ridge Bvd,BALDIVIS,South of River
+546,Puma Bayswater,502 Guildford Rd,BAYSWATER,North of River
+547,Puma Bedfordale,681 Albany Hwy,BEDFORDALE,East/Hills
+548,Puma Bellevue,16-20 Clayton St,BELLEVUE,East/Hills
+549,Puma Belmont,33 Belvidere St,BELMONT,South of River
+550,Puma Binningup,7080 Forrest Hwy,BINNINGUP,Harvey
+551,Puma Bunbury South,1 Brittain Rd,CAREY PARK,Bunbury
+552,Puma Burswood,265 Great Eastern Hwy,BURSWOOD,South of River
+553,Puma Busselton,99 Causeway Rd,BUSSELTON,Busselton-Shire
+554,Puma Byford,8 Kardan Bvd,BYFORD,South of River
+555,Puma Castletown,49 Norseman Rd,CASTLETOWN,Esperance
+556,Puma Como,393 Canning Hwy,COMO,South of River
+557,Puma Dalwallinu,4 Johnston St,DALWALLINU,Dalwallinu
+558,Puma Dayton,8 Repton St,DAYTON,North of River
+559,Puma Dianella,63 Walter Rd West,DIANELLA,North of River
+560,Puma Esperance OPT,Lot 6 Beckwith Rd,CHADWICK,Esperance
+561,Puma Glen Forrest,1400 Great Eastern Hwy,GLEN FORREST,East/Hills
+562,Puma Glenfield,1182 Chapman Rd,GLENFIELD,Geraldton
+563,Puma Guildford,22 Johnson St,GUILDFORD,South of River
+564,Puma Gwelup,1 Wishart St,GWELUP,North of River
+565,Puma Hamilton Hill,224 Clontarf Rd,HAMILTON HILL,South of River
+566,Puma Hamilton Hill South,216 Rockingham Rd,HAMILTON HILL,South of River
+567,Puma Harvey,77 Uduc Rd,HARVEY,Harvey
+568,Puma Henderson OPT,81 Quill Way,HENDERSON,South of River
+569,Puma High Wycombe,494 Kalamunda Rd,HIGH WYCOMBE,East/Hills
+570,Puma Joondalup,49 Candlewood Bvd,JOONDALUP,North of River
+571,Puma Kalamunda,26 Kalamunda Rd,KALAMUNDA,East/Hills
+572,Puma Kalgoorlie,77 Egan St,KALGOORLIE,Kalgoorlie
+573,Puma Karragullen Motors,164 Brookton Hwy,KARRAGULLEN,East/Hills
+574,Puma Kiara,157 Morley Dr,KIARA,North of River
+575,Puma Kununurra,32 Bandicoot Dr,KUNUNURRA,Kununurra
+576,Puma Kununurra Depot,2257 Victoria Hwy,KUNUNURRA,Kununurra
+577,Puma Landsdale,220 Gnangara Rd,LANDSDALE,North of River
+578,Puma Lesmurdie,194 Canning Rd,LESMURDIE,East/Hills
+579,Puma Lynwood,2 Lynwood Ave,LYNWOOD,South of River
+580,Puma Maddington,137 Kelvin Rd,MADDINGTON,South of River
+581,Puma Madeley,182 Wanneroo Rd,MADELEY,North of River
+582,Puma Malaga,1896 Beach Rd,MALAGA,North of River
+583,Puma Mandurah,715 Pinjarra Rd,BARRAGUP,Murray
+584,Puma Manjimup Roadhouse,1182 South Western Hwy,MANJIMUP,Manjimup
+585,Puma Meadow Springs,25 Meadow Springs Dr,MEADOW SPRINGS,Mandurah
+586,Puma Merriwa,4 Hughie Edwards Dr,MERRIWA,North of River
+587,Puma Midvale,232 Morrison Rd,MIDVALE,East/Hills
+588,Puma Mindarie,22 Anchorage Dr,MINDARIE,North of River
+589,Puma Mount Lawley,81 Guildford Rd,MOUNT LAWLEY,North of River
+590,Puma Mt Melville,317 Albany Hwy,MOUNT MELVILLE,Albany
+591,Puma Mundaring,7060 Great Eastern Hwy,MUNDARING,East/Hills
+592,Puma Munster,512 Rockingham Rd,MUNSTER,South of River
+593,Puma Murdoch,170 Murdoch Dr,MURDOCH,South of River
+594,Puma Myalup,6043 Forrest Hwy,MYALUP,Harvey
+595,Puma Neerabup,2056 Wanneroo Rd,NEERABUP,North of River
+596,Puma North Perth,311 Fitzgerald St,WEST PERTH,North of River
+597,Puma Ord River Roadhouse,5 Messmate Way,KUNUNURRA,Kununurra
+598,Puma Osborne Park,8 Main St,OSBORNE PARK,North of River
+599,Puma Parmelia,60 Meares Ave,KWINANA TOWN CENTRE,South of River
+600,Puma Pearsall,204 Shiraz Bvd,PEARSALL,North of River
+601,Puma Piccadilly,7 Maritana St,PICCADILLY,Kalgoorlie
+602,Puma Ranford,4 Remisko Dr,FORRESTDALE,South of River
+603,Puma Sawyers Valley,96 Great Eastern Hwy,SAWYERS VALLEY,East/Hills
+604,Puma South Hedland,1 Altitude Ave,PORT HEDLAND,Port Hedland
+605,Puma Stratham Downs Roadhouse,1540 Bussell Hwy,STRATHAM,Capel
+606,Puma Tammin Roadhouse,15323 Great Eastern Hwy,TAMMIN,Tammin
+607,Puma Tarcoola,156 Brand Hwy,TARCOOLA BEACH,Geraldton
+608,Puma Upper Swan,1383 Great Northern Hwy,UPPER SWAN,East/Hills
+609,Puma Victoria Park,162-170 Albany Hwy,VICTORIA PARK,South of River
+610,Puma Wangara,1 Brady St,WANGARA,North of River
+611,Puma Wanneroo,951 Wanneroo Rd,WANNEROO,North of River
+612,Puma Warnbro,649-651 Safety Bay Rd,WARNBRO,South of River
+613,Puma Wattle Grove,604 Welshpool Rd East,WATTLE GROVE,East/Hills
+614,Puma Welshpool,23 Kewdale Rd,WELSHPOOL,South of River
+615,Puma Wooroloo,3381 Great Eastern Hwy,WUNDOWIE,Northam-Shire
+616,Puma Yanchep,1 Ikara Lane,YANCHEP,North of River
+617,Puma Yokine,398 Hector St,YOKINE,North of River
+618,Punmu Community,Great Sandy Desert,TELFER,Telfer
+619,Refuel Australia - Airport,504 Geraldton-Mount Magnet Rd,MOONYOONOOKA,Geraldton
+620,Refuel Australia - Airport,Lot 363 Gordon Garratt Dr,GERALDTON,Geraldton
+621,Refuel Australia - Burringurrah,Store St,GASCOYNE RIVER,Gascoyne River
+622,Refuel Australia - Cataby,10513 Brand Hwy,CATABY,Cataby
+623,Refuel Australia - DMW Supplies,39 Moreton Tce,DONGARA,Dongara
+624,Refuel Australia - Dalwallinu,2 Clinch Rd,DALWALLINU,Dalwallinu
+625,Refuel Australia - Denham,Lot 1 Shark Bay Rd,DENHAM,Denham
+626,Refuel Australia - Gascoyne,Cnr Viveash Way & Pimbee Rd,GASCOYNE JUNCTION,Gascoyne Junction
+627,Refuel Australia - Geraldton Flores Road,120 Flores Rd,WEBBERTON,Geraldton
+628,Refuel Australia - Geraldton Willcock Drive,Cnr John Willcock Link & Portway,WEST END,Geraldton
+629,Refuel Australia - Kalbarri,166 Grey St,KALBARRI,Kalbarri
+630,Refuel Australia - Kumarina,Lot 1 Great Northern Hwy,KUMARINA,Kumarina
+631,Refuel Australia - Morawa,76 Winfield St,MORAWA,Morawa
+632,Refuel Australia - Nabawa,Lot 1 Yuna Rd,NABAWA,Nabawa
+633,Refuel Australia - Northampton,144 Hampton Rd,NORTHAMPTON,Northampton
+634,Refuel Australia - Perenjori,Fowler St,PERENJORI,Perenjori
+635,Refuel Australia - Port Hedland,Lot 3 Great Northern Hwy,PORT HEDLAND,Port Hedland
+636,Refuel Australia - Sunset Geraldton,620 Chapman Rd,GLENFIELD,Geraldton
+637,Refuel Australia - Swagman,Lot 599 Hepburn St,MOUNT MAGNET,Mount Magnet
+638,Refuel Australia - Three Springs,Lot 3 Water St,THREE SPRINGS,Three Springs
+639,Refuel Australia - Wiluna,37 Wotton St,WILUNA,Wiluna
+640,Refuel Australia - Yalgoo,34 Piesse St,YALGOO,Yalgoo
+641,Roebuck Plains Roadhouse,Lot 136 Broome Rd,ROEBUCK,Roebuck
+642,Route 94 Bakers Hill,4641 Great Eastern Hwy,BAKERS HILL,Northam-Shire
+643,S24 Bull Creek,83 Wheatley Dr,BULL CREEK,South of River
+644,S24 Crystal Brook (Lesmurdie),7 Welshpool Rd East,LESMURDIE,East/Hills
+645,S24 Forrestfield,155 Hale Rd,FORRESTFIELD,East/Hills
+646,S24 Kununurra,5 Messmate Way,KUNUNURRA,Kununurra
+647,S24 Redcliffe,419 Great Eastern Hwy,REDCLIFFE,South of River
+648,Sandfire Roadhouse,Lot 6 Great Northern Hwy,EIGHTY MILE BEACH,Eighty Mile Beach
+649,Shell Alkimos,12 Longstaff Ave,ALKIMOS,North of River
+650,Shell Bullsbrook,2539 Great Northern Hwy,BULLSBROOK,East/Hills
+651,Shell Coles Express Armadale,269 South Western Hwy,ARMADALE,South of River
+652,Shell Coles Express Banksia Grove,1001 Joondalup Dr,BANKSIA GROVE,North of River
+653,Shell Coles Express Bayswater,34 Jackson St,BAYSWATER,North of River
+654,Shell Coles Express Beeliar,8 Durnin Ave,BEELIAR,South of River
+655,Shell Coles Express Bentley,1128 Albany Hwy,BENTLEY,South of River
+656,Shell Coles Express Bibra Lake,1 Timberyard Way,BIBRA LAKE,South of River
+657,Shell Coles Express Bicton,394 Canning Hwy,BICTON,South of River
+658,Shell Coles Express Boulder,35 Frank St,BOULDER,Boulder
+659,Shell Coles Express Brentwood,71 Cranford Ave,BRENTWOOD,South of River
+660,Shell Coles Express Brookdale,1256 Armadale Rd,ARMADALE,South of River
+661,Shell Coles Express Broome,19 Napier Tce,BROOME,Broome
+662,Shell Coles Express Bull Creek,44 Benningfield Rd,BULL CREEK,South of River
+663,Shell Coles Express Bunbury,70 Forrest Ave,SOUTH BUNBURY,Bunbury
+664,Shell Coles Express Bunbury Gateway,9805 Forrest Hwy,GLEN IRIS,Bunbury
+665,Shell Coles Express Bunbury Outbound,9850 Forrest Hwy,VITTORIA,Bunbury
+666,Shell Coles Express Busselton,88 Causeway Rd,BUSSELTON,Busselton-Shire
+667,Shell Coles Express Butler,61 Butler Bvd,BUTLER,North of River
+668,Shell Coles Express Canning Vale,280 Bannister Rd,CANNING VALE,South of River
+669,Shell Coles Express Casuarina (WA),1 Johnson Rd,BERTRAM,South of River
+670,Shell Coles Express Claremont,269 Stirling Hwy,CLAREMONT,North of River
+671,Shell Coles Express Clarkson,36 Ocean Keys Bvd,CLARKSON,North of River
+672,Shell Coles Express Cloverdale,223 Belmont Ave,CLOVERDALE,South of River
+673,Shell Coles Express Collie,57 Johnston St,COLLIE,Collie
+674,Shell Coles Express Dampier,47 Church Rd,DAMPIER,Dampier
+675,Shell Coles Express Dianella,67 Walter Rd West,DIANELLA,North of River
+676,Shell Coles Express Duncraig,193 Warwick Rd,DUNCRAIG,North of River
+677,Shell Coles Express Dunsborough,64 Dunn Bay Rd,DUNSBOROUGH,Busselton-Shire
+678,Shell Coles Express Edgewater,57 Joondalup Dr,EDGEWATER,North of River
+679,Shell Coles Express Ellenbrook,3 Goodwood Cres,ELLENBROOK,North of River
+680,Shell Coles Express Esperance,25 Andrew St,ESPERANCE,Esperance
+681,Shell Coles Express Fitzroy Crossing Roadhouse,87 Great Northern Hwy,FITZROY CROSSING,Fitzroy Cross
+682,Shell Coles Express Forrestfield,2 Strelitzia Ave,FORRESTFIELD,East/Hills
+683,Shell Coles Express Fremantle,101 Hampton Rd,FREMANTLE,South of River
+684,Shell Coles Express Girrawheen,60 Marangaroo Dr,GIRRAWHEEN,North of River
+685,Shell Coles Express Halls Head,14 Guava Way,HALLS HEAD,Mandurah
+686,Shell Coles Express Jolimont,6 Jersey St,JOLIMONT,North of River
+687,Shell Coles Express Karawara,222 Manning Rd,KARAWARA,South of River
+688,Shell Coles Express Karratha,13 Searipple Rd,KARRATHA,Karratha
+689,Shell Coles Express Karratha Travel & Truck,6 Madigan Rd,STOVE HILL,Karratha
+690,Shell Coles Express Kewdale,518 Abernethy Rd,KEWDALE,South of River
+691,Shell Coles Express Kingsley,47 Renegade Way,KINGSLEY,North of River
+692,Shell Coles Express Kununurra Roadhouse,17 Poinciana St,KUNUNURRA,Kununurra
+693,Shell Coles Express Kwinana Beach,4 Beach St,KWINANA BEACH,South of River
+694,Shell Coles Express Lakelands,49 Banksiadale Gte,LAKELANDS,Mandurah
+695,Shell Coles Express Langford,70 Nicholson Rd,LANGFORD,South of River
+696,Shell Coles Express Leeming,51 Farrington St,LEEMING,South of River
+697,Shell Coles Express Maddington,117 Burslem Dr,MADDINGTON,South of River
+698,Shell Coles Express Malaga,492 Alexander Dr,MALAGA,North of River
+699,Shell Coles Express Mandurah,Cnr Pinjarra Rd & Watson Dr,BARRAGUP,Murray
+700,Shell Coles Express Margaret River,77 Bussell Hwy,MARGARET RIVER,Augusta-M River
+701,Shell Coles Express Meekatharra Roadhouse,Lot 821 Main St,MEEKATHARRA,Meekatharra
+702,Shell Coles Express Middle Swan,Lot 46 Great Northern Hwy,MIDDLE SWAN,East/Hills
+703,Shell Coles Express Mosman Park,582 Stirling Hwy,MOSMAN PARK,North of River
+704,Shell Coles Express Mount Lawley,253 Walcott St,NORTH PERTH,North of River
+705,Shell Coles Express Mount Pleasant,1 The Esplanade,MOUNT PLEASANT,South of River
+706,Shell Coles Express Myaree,69 North Lake Rd,MYAREE,South of River
+707,Shell Coles Express Northam,10 Beamish Ave,NORTHAM,Northam-Shire
+708,Shell Coles Express Ocean Reef,6 Marina Bvd,OCEAN REEF,North of River
+709,Shell Coles Express Osborne Park,11 Roberts St West,OSBORNE PARK,North of River
+710,Shell Coles Express Palmyra,80 Carrington St,PALMYRA,South of River
+711,Shell Coles Express Perth,480 William St,PERTH,North of River
+712,Shell Coles Express Port Hedland,Lot 2065 Wilson St,PORT HEDLAND,Port Hedland
+713,Shell Coles Express Scarborough,205 West Coast Hwy,SCARBOROUGH,North of River
+714,Shell Coles Express Singleton,492 Mandurah Rd,SINGLETON,South of River
+715,Shell Coles Express South Hedland Roadhouse,Lot 5553 Great Northern Hwy,WEDGEFIELD,Port Hedland
+716,Shell Coles Express South Perth,3 Canning Hwy,SOUTH PERTH,South of River
+717,Shell Coles Express Southern River,216 Lakey St,SOUTHERN RIVER,South of River
+718,Shell Coles Express Tarcoola,2 Fortyn Ct,MAHOMETS FLATS,Geraldton
+719,Shell Coles Express Upper Swan Roadhouse,1333 Great Northern Hwy,UPPER SWAN,East/Hills
+720,Shell Coles Express Vasse,2 Napoleon Prom,VASSE,Busselton-Shire
+721,Shell Coles Express Victoria Park,66 Kent St,EAST VICTORIA PARK,South of River
+722,Shell Coles Express Waikiki,1-9 Gnangara Dr,WAIKIKI,South of River
+723,Shell Coles Express Wangara,1 Niche Pde,WANGARA,North of River
+724,Shell Coles Express Wanneroo Pearsall,621 Wanneroo Rd,WANNEROO,North of River
+725,Shell Coles Express Warwick (WA),274 Erindale Rd,WARWICK,North of River
+726,Shell Coles Express Wembley,337 Cambridge St,WEMBLEY,North of River
+727,Shell Coles Express West Perth,30 Thomas St,WEST PERTH,North of River
+728,Shell Coles Express Westfield,88 Champion Dr,SEVILLE GROVE,South of River
+729,Shell Coles Express Willetton,239-247 High Rd,WILLETTON,South of River
+730,Shell Coles Express Wonthella,115 North West Coastal Hwy,WONTHELLA,Geraldton
+731,Shell Denmark,69 South Coast Hwy,DENMARK,Denmark
+732,Shell Express Brookdale,1256 Armadale Rd,ARMADALE,South of River
+733,Shell Express Dianella,67 Walter Rd West,DIANELLA,North of River
+734,Shell Fresh Trading Co Ascot,472 Great Eastern Hwy,ASCOT,South of River
+735,Shell Fresh Trading Co Welshpool,36 Welshpool Rd,WELSHPOOL,South of River
+736,Shell Gidgegannup,2095 Toodyay Rd,GIDGEGANNUP,East/Hills
+737,Shell High Wycombe,1100 Abernethy Rd,HIGH WYCOMBE,East/Hills
+738,Shell Jarrahdale,2 Jarrahdale Rd,JARRAHDALE,South of River
+739,Shell Katanning,24 Cornwall St,KATANNING,Katanning
+740,Shell Laverton,1 Weld Dr,LAVERTON,Laverton
+741,Shell Lower King Liquor & General,629 Lower King Rd,LOWER KING,Albany
+742,Shell Narrogin,44 Egerton St,NARROGIN,Narrogin
+743,Shell Pardoo Fuels,Great Northern Hwy,PARDOO,Pardoo
+744,Shell Williams,24 Albany Hwy,WILLIAMS,Williams
+745,Shinju BP,101 Guy St,BROOME,Broome
+746,Shire of Sandstone,20 Payne St,SANDSTONE,Sandstone
+747,Smart Mart Newman,Lot 1 Newman Dr,NEWMAN,Newman
+748,Smart Mart Pure Convenience - Flores Rd,280 Fourth St,WONTHELLA,Geraldton
+749,Smiths Shell Service,86 Avon Tce,YORK,York
+750,Stumpys Gateway Roadhouse,4 Corberding Rd,BROOKTON,Brookton
+751,The Roadhouse Hooked and Cooked,5 Gnornbup Tce,BREMER BAY,Bremer Bay
+752,Tjukayirla Roadhouse,Great Central Rd,LAKE WELLS,Lake Wells
+753,Tjukurla Store,Tjukurla Rd,TJUKURLA,Tjukurla
+754,Tjuntjuntjara Community Store,360KM South Warburton Via Connie Sue Hwy,PLUMRIDGE LAKES,Plumridge Lakes
+755,Tjuntjuntjara Community Store,Tjuntjuntjara-Yurrana Rd,PLUMRIDGE LAKES,Plumridge Lakes
+756,Tomeo's Service Station,1287 Brookton Hwy,KARRAGULLEN,East/Hills
+757,United Albany Central,309 Albany Hwy,MOUNT MELVILLE,Albany
+758,United Albany Orana,367 Albany Hwy,ORANA,Albany
+759,United Anketell,5 Albina Ave,ANKETELL,South of River
+760,United Anketell South,805 Thomas Rd,ANKETELL,South of River
+761,United Armadale,178 South Western Hwy,ARMADALE,South of River
+762,United Bassendean,335 Collier Rd,BASSENDEAN,North of River
+763,United Bibra Lake,13 Whyalla Ct,BIBRA LAKE,South of River
+764,United Billabong Roadhouse,Lot 2 North West Coastal Hwy,MEADOW,Meadow
+765,United Boulder Kalgoorlie,26 Davis St,BOULDER,Boulder
+766,United Broome,49 Reid Rd,CABLE BEACH,Broome
+767,United Byford,801-803 South Western Hwy,BYFORD,South of River
+768,United Denmark,45 South Coast Hwy,DENMARK,Denmark
+769,United East Victoria Park,916 Albany Hwy,EAST VICTORIA PARK,South of River
+770,United Ellenbrook,3 Locke Lane,ELLENBROOK,North of River
+771,United Hamilton Hill,9 Winterfold Rd,HAMILTON HILL,South of River
+772,United Hepburn Heights,4 Walter Padbury Bvd,PADBURY,North of River
+773,United Kellerberrin Truck Stop,150 Massingham St,KELLERBERRIN,Kellerberrin
+774,United Kewdale Truck Stop,410-412 Orrong Rd,KEWDALE,South of River
+775,United Kojonup,138 Albany Hwy,KOJONUP,Kojonup
+776,United Leda,2 Feilman Dr,LEDA,South of River
+777,United Lexia Truck Stop,779 Gnangara Rd,LEXIA,North of River
+778,United Maddington Truck Stop,13 Stebbing Rd,MADDINGTON,South of River
+779,United Manjimup,1 Rose St,MANJIMUP,Manjimup
+780,United Mount Barker Roadhouse Truck Stop,31763 Albany Hwy,MOUNT BARKER,Mt Barker
+781,United Mt Lawley,791 Beaufort St,MOUNT LAWLEY,North of River
+782,United Myaree,182 Leach Hwy,MYAREE,South of River
+783,United Naval Base Truck Stop,13 Lionel St,NAVAL BASE,South of River
+784,United Neerabup Truck Stop,2038 Wanneroo Rd,NEERABUP,North of River
+785,United Northbridge,31 Fitzgerald St,NORTHBRIDGE,North of River
+786,United Osborne Park,479 Scarborough Beach Rd,OSBORNE PARK,North of River
+787,United Perth Airport Truck Stop,8 Paltridge Rd,PERTH AIRPORT,South of River
+788,United Pinjarra Truck Stop,1602 Pinjarra Rd,PINJARRA,Murray
+789,United Quinns Rocks,121 Quinns Rd,QUINNS ROCKS,North of River
+790,United Rangeway Truck Stop,50 Rifle Range Rd,RANGEWAY,Geraldton
+791,United Roleystone,11 Wygonda Rd,ROLEYSTONE,East/Hills
+792,United South Lake,49 Berrigan Dr,SOUTH LAKE,South of River
+793,United Southern River,Lot 101 Terrier Pl,SOUTHERN RIVER,South of River
+794,United Swanbourne,2 Servetus St,SWANBOURNE,North of River
+795,United Tapping,1369 Wanneroo Rd,WANNEROO,North of River
+796,United Vasse Truck Stop,210 Northerly St,VASSE,Busselton-Shire
+797,WFG Shell Esperance OPT,205 Harbour Rd,CHADWICK,Esperance
+798,WFG Shell Esperance OPT,209 Harbour Rd (entrance via Fairfield St),CHADWICK,Esperance
+799,Walpole IGA Pioneer Store,10 Nockolds St,WALPOLE,Manjimup
+800,Wanarn Store,Third St,WANARN,Wanarn
+801,Warakurna Roadhouse,Warakurna Rd,WARAKURNA,Warakurna
+802,Warburton Roadhouse,Lot 8 Great Central Rd,WARBURTON,Warburton
+803,Waroona Roadhouse,32 South Western Hwy,WAROONA,Waroona
+804,Watheroo Rural Traders,54 George St,WATHEROO,Watheroo
+805,Wellstead Store,20 Windsor Rd,WELLSTEAD,Albany
+806,Whalley's United Beachway,260 Middleton Rd,MIRA MAR,Albany
+807,Whalley's United Uberwash,225-227 Albany Hwy,MOUNT MELVILLE,Albany
+808,Willare Bridge Roadhouse,Lot 64 Great Northern Hwy,WILLARE,Willare
+809,Wingellina Store,Irrunytju Rd,WINGELLINA,Wingellina
+810,X Convenience Alkimos,58 Montana Cres,ALKIMOS,North of River
+811,Youngs Siding General Store,19 Station St,YOUNGS SIDING,Albany
+812,Yungngora Community Store,Lot 10 Calwynyardah-Noonkanbah Rd,MOUNT HARDMAN,Mount Hardman

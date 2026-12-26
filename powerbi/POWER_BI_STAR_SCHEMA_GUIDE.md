@@ -1,6 +1,6 @@
 # Power BI (PL-300) Kimball Star Schema & DAX Specification
 
-This guide documents the **Kimball Dimensional Model (Star Schema)**, **Power Query parameterised ingestion**, **DAX measure library**, and **4-page executive report layout** exported by [`src/star_schema.py`](../src/star_schema.py) for Microsoft Power BI Desktop.
+This guide documents the **Kimball Dimensional Model (Star Schema)**, **Power Query parameterised ingestion**, **DAX measure library**, and **3-page executive report layout** exported by [`src/star_schema.py`](../src/star_schema.py) for Microsoft Power BI Desktop.
 
 ---
 
@@ -17,6 +17,7 @@ erDiagram
     DIM_DATE ||--o{ FACT_STATION_MONTHLY_PRICING : "date_key"
     DIM_BRAND ||--o{ FACT_STATION_MONTHLY_PRICING : "brand_key"
     DIM_LOCATION ||--o{ FACT_STATION_MONTHLY_PRICING : "location_key"
+    DIM_DATE ||--o{ FACT_DAILY_MACRO_BENCHMARK : "date_key"
 
     DIM_DATE {
         int date_key PK "YYYYMMDD surrogate key"
@@ -103,6 +104,21 @@ erDiagram
         float max_price_cpl "Monthly station max ULP price (cpl)"
         int observation_days "Active reporting days in month"
     }
+
+    FACT_DAILY_MACRO_BENCHMARK {
+        int date_key FK "Links to dim_date.date_key"
+        float brent_usd_per_bbl "Daily Europe Brent spot price (USD/bbl, FRED DCOILBRENTEU)"
+        float usd_to_aud "Daily USD to AUD exchange rate (Frankfurter API)"
+        float brent_aud_per_bbl "Daily Brent spot price in AUD/bbl"
+        float brent_aud_cpl "Daily Brent spot price in AUD cents/litre"
+        float brent_7d_avg_aud_cpl "7-day rolling mean Brent (AUD cpl)"
+        float brent_lag_7d_aud_cpl "7-day lagged Brent (AUD cpl) for pass-through"
+        float brent_lag_14d_aud_cpl "14-day lagged Brent (AUD cpl) for pass-through"
+        float wa_market_avg_cpl "Station-weighted WA daily market avg (cpl)"
+        float focus_brand_avg_cpl "7-Eleven daily avg ULP price (cpl)"
+        float retail_minus_brent_cpl "WA market avg minus Brent crude (AUD cpl)"
+        float focus_minus_brent_cpl "7-Eleven avg minus Brent crude (AUD cpl)"
+    }
 ```
 
 ---
@@ -114,7 +130,7 @@ erDiagram
    - Fact tables (`fact_daily_brand_pricing`, `fact_market_drop_response`, `fact_station_monthly_pricing`) carry only integer surrogate keys (`date_key`, `event_date_key`, `brand_key`, `location_key`) and zero duplicate date/text columns.
 2. **Delete Stray Tables & Rename `_Measures`**:
    - Delete any duplicate/stray table (`fuel-market-competitor-pricing-`) and ensure the measures table is named `_Measures` (not `_Measures (2)`).
-3. **Configure 7 Active `1:*` Single-Direction Relationships**:
+3. **Configure Active `1:*` Single-Direction Relationships**:
    - `dim_date[date_key]` (`1`) -> `fact_daily_brand_pricing[date_key]` (`*`)
    - `dim_brand[brand_key]` (`1`) -> `fact_daily_brand_pricing[brand_key]` (`*`)
    - `dim_date[date_key]` (`1`) -> `fact_market_drop_response[event_date_key]` (`*`)
@@ -122,6 +138,7 @@ erDiagram
    - `dim_date[date_key]` (`1`) -> `fact_station_monthly_pricing[date_key]` (`*`)
    - `dim_brand[brand_key]` (`1`) -> `fact_station_monthly_pricing[brand_key]` (`*`)
    - `dim_location[location_key]` (`1`) -> `fact_station_monthly_pricing[location_key]` (`*`)
+   - `dim_date[date_key]` (`1`) -> `fact_daily_macro_benchmark[date_key]` (`*`)
 4. **Mark `dim_date` as Date Table** using `dim_date[date]`, and sort `month_name`/`month_short` by `month` and `day_name` by `day_of_week`.
 
 ---
@@ -132,6 +149,9 @@ erDiagram
 ```dax
 Avg Retail Price (cpl) = 
 AVERAGE(fact_daily_brand_pricing[avg_price_cpl])
+
+Avg Spread vs Same-Day Market (cpl) = 
+AVERAGE(fact_daily_brand_pricing[spread_vs_market_cpl])
 
 Market Avg Price (cpl) = 
 CALCULATE(
@@ -204,6 +224,20 @@ RETURN
         DATESINPERIOD(dim_date[date], MaxDate, -7, DAY)
     )
 
+This Week Market Avg (cpl) = 
+VAR MaxDate = MAX(dim_date[date])
+RETURN
+    CALCULATE(
+        [Market Avg Price (cpl)],
+        DATESINPERIOD(dim_date[date], MaxDate, -7, DAY)
+    )
+
+This Week vs Market (cpl) = 
+VAR BrandWk = [This Week Price (cpl)]
+VAR MktWk = [This Week Market Avg (cpl)]
+RETURN
+    IF(ISBLANK(BrandWk) || ISBLANK(MktWk), BLANK(), BrandWk - MktWk)
+
 Prior Week Price (cpl) = 
 VAR MaxDate = MAX(dim_date[date])
 RETURN
@@ -250,19 +284,22 @@ RETURN
     SWITCH(
         TRUE(),
         ISBLANK(Dev), "Inactive in Period",
-        Dev > 2.0, "Above Market Baseline (> +2.0 cpl)",
-        Dev < -2.0, "Below Market Baseline (< -2.0 cpl)",
+        Dev > 2.0, "Above Baseline (> +2 cpl)",
+        Dev < -2.0, "Below Baseline (< -2 cpl)",
         "Normal Range"
     )
 ```
 
-### C. Discrete Drop Episode & Weekly Cycle Measures
+### C. Discrete Drop Episode, Discount Timing & Weekly Cycle Measures
 ```dax
 Total Drop Episodes = 
 DISTINCTCOUNT(fact_market_drop_response[event_id])
 
-Median Response Lag (Days) = 
+Median Discount Timing (Days) = 
 MEDIAN(fact_market_drop_response[lag_days])
+
+Mean Discount Timing (Days) = 
+AVERAGE(fact_market_drop_response[lag_days])
 
 Drop Event Follow Rate % = 
 VAR TotalEvents = COUNTROWS(fact_market_drop_response)
@@ -273,8 +310,38 @@ VAR FollowedEvents = CALCULATE(
 RETURN
     DIVIDE(FollowedEvents, TotalEvents, 0)
 
-Avg Day 3 Post-Drop Change (cpl) = 
+7-Eleven Median Discount Timing (Days) = 
+CALCULATE(
+    [Median Discount Timing (Days)],
+    dim_brand[is_focus_brand] = TRUE()
+)
+
+7-Eleven Drop Follow Rate % = 
+CALCULATE(
+    [Drop Event Follow Rate %],
+    dim_brand[is_focus_brand] = TRUE()
+)
+
+7-Eleven Avg Day 3 Post-Drop Change (cpl) = 
+CALCULATE(
+    AVERAGE(fact_market_drop_response[day_3_change_cpl]),
+    dim_brand[is_focus_brand] = TRUE()
+)
+
+Day 0 Change (cpl) = 
+AVERAGE(fact_market_drop_response[day_0_change_cpl])
+
+Day +1 Change (cpl) = 
+AVERAGE(fact_market_drop_response[day_1_change_cpl])
+
+Day +3 Change (cpl) = 
 AVERAGE(fact_market_drop_response[day_3_change_cpl])
+
+Day +5 Change (cpl) = 
+AVERAGE(fact_market_drop_response[day_5_change_cpl])
+
+Day +7 Change (cpl) = 
+AVERAGE(fact_market_drop_response[day_7_change_cpl])
 
 Avg Daily Price Change (cpl) = 
 AVERAGE(fact_daily_brand_pricing[daily_price_change_cpl])
@@ -292,29 +359,96 @@ Executive Takeaway =
     & " of days (mean spread "
     & FORMAT([Price Spread vs Cheapest Competitor (cpl)], "+0.0;-0.0;0.0") & " cpl)."
 
-Response Lag Takeaway = 
+Discount Timing Takeaway = 
 VAR EpCount = [Total Drop Episodes]
-VAR SeLag = CALCULATE([Median Response Lag (Days)], dim_brand[is_focus_brand] = TRUE())
-VAR SeFollow = CALCULATE([Drop Event Follow Rate %], dim_brand[is_focus_brand] = TRUE())
-VAR ShellLag = CALCULATE([Median Response Lag (Days)], dim_brand[brand_name] = "Shell")
+VAR ThuCount = CALCULATE([Total Drop Episodes], dim_date[day_of_week] = 4)
+VAR SeTiming = [7-Eleven Median Discount Timing (Days)]
+VAR SeFollow = [7-Eleven Drop Follow Rate %]
+VAR ShellTiming = CALCULATE([Median Discount Timing (Days)], dim_brand[brand_name] = "Shell")
 VAR MetroFollow = CALCULATE([Drop Event Follow Rate %], dim_brand[brand_name] = "Metro")
 RETURN
     "Key Insight: Across " & FORMAT(EpCount, "#,##0")
-    & " de-clustered price-drop episodes, 7-Eleven moves in same-day lockstep with Ampol, BP, and Coles Express ("
-    & FORMAT(SeLag, "0.0") & "d median lag, " & FORMAT(SeFollow, "0%")
-    & " follow rate), whereas Shell lags by " & FORMAT(ShellLag, "0.0")
-    & "d and independent Metro follows only " & FORMAT(MetroFollow, "0%") & " of episodes."
+    & " de-clustered price-drop episodes (" & FORMAT(ThuCount, "#,##0")
+    & " on Thursdays under WA's 2pm FuelWatch lodgement cycle), 7-Eleven discounts on the same cycle day as Ampol, BP, and Coles Express ("
+    & FORMAT(SeTiming, "0.0") & "d median timing, " & FORMAT(SeFollow, "0%")
+    & " follow rate), whereas Shell discounts " & FORMAT(ShellTiming, "0.0")
+    & "d later and independent Metro follows only " & FORMAT(MetroFollow, "0%") & " of episodes."
 
-Weekly Cycle Takeaway = 
-VAR TueSpread = CALCULATE([Price Spread vs Cheapest Competitor (cpl)], dim_date[day_of_week] = 2)
-VAR WedSpread = CALCULATE([Price Spread vs Cheapest Competitor (cpl)], dim_date[day_of_week] = 3)
-VAR TuePrice = CALCULATE([7-Eleven Avg Price (cpl)], dim_date[day_of_week] = 2)
-VAR WedPrice = CALCULATE([7-Eleven Avg Price (cpl)], dim_date[day_of_week] = 3)
+Brand Positioning Chart Title = 
+VAR FocusSpread = CALCULATE([Avg Spread vs Same-Day Market (cpl)], dim_brand[is_focus_brand] = TRUE())
+VAR VisibleBrands =
+    FILTER(
+        ALLSELECTED(dim_brand[brand_name]),
+        NOT(ISBLANK([Avg Spread vs Same-Day Market (cpl)]))
+    )
+VAR TotalBrands = COUNTROWS(VisibleBrands)
+VAR FocusRank =
+    COUNTROWS(
+        FILTER(VisibleBrands, [Avg Spread vs Same-Day Market (cpl)] < FocusSpread)
+    ) + 1
 RETURN
-    "Key Insight: WA retail fuel follows a sharp weekly cycle: 7-Eleven bottoms on Tuesday at "
-    & FORMAT(TuePrice, "0.0") & " cpl (" & FORMAT(TueSpread, "+0.0;-0.0;0.0")
-    & " cpl vs cheapest major rival) before leading the Wednesday restoration hike to "
-    & FORMAT(WedPrice, "0.0") & " cpl (" & FORMAT(WedSpread, "+0.0;-0.0;0.0") & " cpl spread)."
+    IF(
+        ISBLANK(FocusSpread),
+        "Brand Price Gap vs Same-Day Market Average (cpl)",
+        "Brand Gap vs Same-Day Market Avg (7-Eleven Rank #" & FocusRank & " Cheapest of " & TotalBrands & ")"
+    )
+
+Deviation Bar Colour = 
+VAR Dev = [Deviation from 8-Week Baseline (cpl)]
+RETURN
+    SWITCH(
+        TRUE(),
+        ISBLANK(Dev), "#CBD5E1",
+        Dev < -2.0, "#007041",
+        Dev > 2.0, "#DC2626",
+        "#84B59F"
+    )
+
+### E. Crude Oil Macro Benchmark & Contextual Period Averages
+```dax
+Brent Crude Avg (AUD cpl) =
+AVERAGE(fact_daily_macro_benchmark[brent_aud_cpl])
+
+Brent Crude 14d Lagged (AUD cpl) =
+AVERAGE(fact_daily_macro_benchmark[brent_lag_14d_aud_cpl])
+
+7-Eleven Retail-to-Brent Spread (cpl) =
+AVERAGE(fact_daily_macro_benchmark[focus_minus_brent_cpl])
+
+WA Market Retail-to-Brent Spread (cpl) =
+AVERAGE(fact_daily_macro_benchmark[retail_minus_brent_cpl])
+
+Brent 14d Pass-Through Correlation (r) =
+VAR ValidRows =
+    FILTER(
+        fact_daily_macro_benchmark,
+        NOT(ISBLANK(fact_daily_macro_benchmark[brent_lag_14d_aud_cpl]))
+            && NOT(ISBLANK(fact_daily_macro_benchmark[wa_market_avg_cpl]))
+    )
+VAR MeanX = AVERAGEX(ValidRows, fact_daily_macro_benchmark[brent_lag_14d_aud_cpl])
+VAR MeanY = AVERAGEX(ValidRows, fact_daily_macro_benchmark[wa_market_avg_cpl])
+VAR CovXY =
+    SUMX(
+        ValidRows,
+        (fact_daily_macro_benchmark[brent_lag_14d_aud_cpl] - MeanX)
+            * (fact_daily_macro_benchmark[wa_market_avg_cpl] - MeanY)
+    )
+VAR StdX =
+    SQRT(SUMX(ValidRows, (fact_daily_macro_benchmark[brent_lag_14d_aud_cpl] - MeanX) ^ 2))
+VAR StdY =
+    SQRT(SUMX(ValidRows, (fact_daily_macro_benchmark[wa_market_avg_cpl] - MeanY) ^ 2))
+RETURN
+    DIVIDE(CovXY, StdX * StdY)
+
+7-Eleven All-Period Avg Price (cpl) =
+CALCULATE([7-Eleven Avg Price (cpl)], ALL(dim_date))
+
+7-Eleven Price vs All-Period Avg Label =
+VAR Curr = [7-Eleven Avg Price (cpl)]
+VAR Hist = [7-Eleven All-Period Avg Price (cpl)]
+RETURN
+    "All-Period Avg: " & FORMAT(Hist, "0.0") & " cpl (" & FORMAT(Curr - Hist, "+0.0;-0.0;0.0") & ")"
+```
 
 Watchlist Takeaway = 
 VAR EndDateStr = FORMAT(MAX(dim_date[date]), "dd MMM yyyy")
@@ -332,23 +466,30 @@ RETURN
 
 ---
 
-## 4. Recommended 4-Page PL-300 Executive Dashboard Layout
+## 4. Recommended 4-Page Branded Executive Dashboard Layout (7-Eleven Theme)
 
+Apply [`powerbi/7eleven_theme.json`](7eleven_theme.json) via **View -> Themes -> Browse for themes** to set the 7-Eleven palette (`#007041` primary green, `#E2001A` red accent, `#F58220` orange accent, `#F8FAFC` light canvas) and clean card/table defaults across all pages.
+
+0. **Page 0 (`Executive Landing Page`)**:
+   - Branded 7-Eleven Top Header Bar (`#007041` background, white title `7-Eleven WA Commercial Fuel Pricing Intelligence`, subtle red `#E2001A` and orange `#F58220` accent bar).
+   - 5 Headline KPI Cards (with contextual all-period benchmark sub-labels via `7-Eleven Price vs All-Period Avg Label`): `7-Eleven Avg Price (cpl)`, `7-Eleven vs Market Avg (cpl)`, `Brent Crude Avg (AUD cpl)`, `7-Eleven Retail-to-Brent Spread (cpl)`, and `Brent 14d Pass-Through Correlation (r)`.
+   - Hero Visual: **WA Retail ULP vs Brent Crude (AUD cpl)** dual-series line chart showing how global crude volatility transmits to Perth pump prices (with a 14-day lagged Brent comparison).
+   - 3 Page Navigation Buttons (**Market Positioning & Cycle**, **Cycle Discount Timing**, **Weekly Anomaly Watchlist**) jumping directly to Pages 1 to 3.
 1. **Page 1 (`Executive Overview`)**:
    - Top Banner: `Executive Takeaway`
-   - 4 KPI Cards: `7-Eleven Avg Price (cpl)` (`181.6 cpl`), `7-Eleven vs Market Avg (cpl)` (`-3.2 cpl`), `Price Spread vs Cheapest Competitor (cpl)` (`+3.1 cpl`), `% Days At or Below Cheapest Rival` (`46.2%`)
-   - Visuals: Brand Positioning Horizontal Bar Chart, 7-Day Rolling Price Line Chart, and Daily Spread Area Chart (`1,278` contiguous days with December 2022 restored).
-2. **Page 2 (`Weekly Price Cycle & Hike Leadership`)**:
-   - Top Banner: `Weekly Cycle Takeaway`
-   - Left Visual: Average Price by Day of Week (`dim_date[day_name]` sorted by `day_of_week`) comparing `7-Eleven Avg Price (cpl)` (`169.5 cpl` Tuesday trough -> `199.3 cpl` Wednesday peak) vs `Market Avg Price (cpl)`.
-   - Right Visual: `Price Spread vs Cheapest Competitor (cpl)` by Day of Week (`-3.4 cpl` on Tuesday vs `+16.2 cpl` on Wednesday and `+7.5 cpl` on Thursday).
-3. **Page 3 (`Cycle Drop Response Lag`)**:
-   - Top Banner: `Response Lag Takeaway`
-   - 4 KPI Cards: `Total Drop Episodes` (`146`), 7-Eleven `Median Response Lag (Days)` (`0.0d`), 7-Eleven `Drop Event Follow Rate %` (`100.0%`), 7-Eleven `Avg Day 3 Post-Drop Change (cpl)` (`-16.8 cpl`).
-   - Left Visual: Median & Mean Response Lag by Brand.
-   - Right Visual: Post-Drop Trajectory Matrix (`Day 0` through `Day +7`).
-4. **Page 4 (`Weekly Anomaly Watchlist`)**:
+   - Slicers (clean titles): `Date Range` (`dim_date[date]`), `Brand Tier` (`dim_brand[brand_tier]`).
+   - 4 KPI Cards (full, non-truncated labels): `7-Eleven Avg Price (cpl)` (`181.6 cpl`), `7-Eleven vs Market Avg (cpl)` (`-3.4 cpl`), `7-Eleven Spread vs Cheapest Rival (cpl)` (`+3.1 cpl`), `% Days At or Below Cheapest Rival` (`46.2%`).
+   - Top-Left Visual: **Brand Gap vs Same-Day Market Average** horizontal bar chart plotting `Avg Spread vs Same-Day Market (cpl)` (zero-centred axis from Metro `-5.8` and United `-5.7` to 7-Eleven `-3.3`, Woolworths `-1.0`, and Shell `+2.5`). Using same-day market spread removes truncated-axis exaggeration and ensures Woolworths (2021-2022 only) is compared apples-to-apples against the market on the days it actually operated.
+   - Top-Right Visual: **Weekly Price Cycle by Day of Week** line/column chart (`dim_date[day_name]` sorted by `dim_date[day_of_week]`) showing average daily ULP price by day of week (highlighting 7-Eleven's Tuesday trough at `169.5 cpl` and Wednesday restoration peak at `199.3 cpl`, rather than a 7-day rolling line that smooths out the weekly cycle).
+   - Bottom Visual: Monthly `Price Gap Trend: 7-Eleven vs Cheapest Major Competitor` Area Chart with `year_month` -> `date` drill-down across `1,278` contiguous days. Dashed reference line marks the `+5.0 cpl` pricing threshold (no unsubstantiated "churn-risk" claim).
+2. **Page 2 (`Cycle Discount Timing`)**:
+   - Top Banner: `Discount Timing Takeaway` (attributes same-day drops to WA's 2:00 PM FuelWatch lodgement rule and Thursday post-hike cycle timing, with 88 of 146 episodes falling on Thursdays, rather than claiming same-day competitive "lockstep").
+   - Slicer: `Brand Tier` (`dim_brand[brand_tier]`).
+   - 4 KPI Cards (explicitly labelled for 7-Eleven and non-truncated): `Total Drop Episodes` (`146`), `7-Eleven Median Discount Timing (Days)` (`0.0`), `7-Eleven Drop Follow Rate %` (`100.0%`), `7-Eleven Avg Day 3 Post-Drop Change (cpl)` (`-15.9`).
+   - Left Visual: **Discount Timing Following a Market Cycle Drop** clustered bar chart plotting `Median Discount Timing (Days)` and `Mean Discount Timing (Days)` (replaces raw `Average of lag_days`).
+   - Right Visual: **Post-Drop Price Trajectory (Day 0 to Day +7)** matrix using `Brand Tier` (renamed from `brand_tier`) -> `Brand` rows and explicit measures `Drop Event Follow Rate %`, `Day 0 Change (cpl)`, `Day +1 Change (cpl)`, `Day +3 Change (cpl)`, `Day +5 Change (cpl)`, `Day +7 Change (cpl)` (replaces raw `Average of day_X_change_cpl`).
+3. **Page 3 (`Weekly Anomaly Watchlist`)**:
    - Top Banner: `Watchlist Takeaway`
-   - Slicers: `dim_date[year_month]`, `dim_date[week_of_year]`, `dim_brand[brand_tier]`.
-   - Left Table: Anchored 7-day `This Week Price (cpl)`, `WoW Price Change (cpl)`, `Price Spread vs Market Avg (cpl)`, `Rolling 8-Week Baseline (cpl)`, `Deviation from 8-Week Baseline (cpl)` (blank-guarded so inactive brands never show `-177.67`), and `Anomaly Status Flag`.
-   - Right Visual: Market-Adjusted Deviation Bar Chart with `+/- 2.0 cpl` constant lines.
+   - Slicers (clean titles): `Month` (`dim_date[year_month]`), `ISO Week` (`dim_date[week_of_year]`), `Brand Tier` (`dim_brand[brand_tier]`).
+   - Left Table: Anchored 7-day `This Week Price (cpl)`, `WoW Price Change (cpl)`, `This Week vs Market (cpl)` (computed over the exact same 7-day window as `This Week Price (cpl)` so all columns align, e.g. Coles Express `-0.3 cpl` for 24-30 Nov 2024 instead of the whole-month `-1.5 cpl`), `Rolling 8-Week Baseline (cpl)`, `Deviation from 8-Week Baseline (cpl)`, and widened `Anomaly Status` column (`Above Baseline (> +2 cpl)` / `Below Baseline (< -2 cpl)` / `Normal Range` / `Inactive in Period`).
+   - Right Visual: Market-Adjusted Deviation Bar Chart with `+/- 2.0 cpl` dashed threshold lines and dynamic `Deviation Bar Colour` highlighting. Subtitle describes the `+/- 2.0 cpl` visual watchlist threshold (removes "automated alert" wording).

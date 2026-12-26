@@ -319,10 +319,70 @@ def build_fact_market_drop_response(
     return pd.DataFrame(records)
 
 
+def build_fact_daily_macro_benchmark(
+    daily_avg_df: pd.DataFrame,
+    crude_df: Optional[pd.DataFrame],
+    config: Optional[PipelineConfig] = None,
+) -> pd.DataFrame:
+    """Build daily macro benchmark Fact table joining Brent Crude (AUD cpl) with WA retail ULP averages."""
+    cols = [
+        "date_key",
+        "brent_usd_per_bbl",
+        "usd_to_aud",
+        "brent_aud_per_bbl",
+        "brent_aud_cpl",
+        "brent_7d_avg_aud_cpl",
+        "brent_lag_7d_aud_cpl",
+        "brent_lag_14d_aud_cpl",
+        "brent_daily_change_aud_cpl",
+        "wa_market_avg_cpl",
+        "focus_brand_avg_cpl",
+        "retail_minus_brent_cpl",
+        "focus_minus_brent_cpl",
+    ]
+    if crude_df is None or crude_df.empty:
+        return pd.DataFrame(columns=cols)
+
+    cfg = config or PipelineConfig()
+    df = daily_avg_df.copy()
+    df["date"] = pd.to_datetime(df["date"]).dt.normalize()
+
+    weighted_daily = (
+        df.assign(weighted_px=df["avg_price"] * df["station_count"])
+        .groupby("date", as_index=False)
+        .agg(total_px=("weighted_px", "sum"), total_st=("station_count", "sum"))
+    )
+    weighted_daily["wa_market_avg_cpl"] = (
+        weighted_daily["total_px"] / weighted_daily["total_st"].replace(0, np.nan)
+    ).round(2)
+
+    focus_daily = (
+        df[df["brand_clean"] == cfg.focus_brand][["date", "avg_price"]]
+        .rename(columns={"avg_price": "focus_brand_avg_cpl"})
+    )
+    focus_daily["focus_brand_avg_cpl"] = focus_daily["focus_brand_avg_cpl"].round(2)
+
+    macro = crude_df.copy()
+    macro["date"] = pd.to_datetime(macro["date"]).dt.normalize()
+    merged = (
+        weighted_daily[["date", "wa_market_avg_cpl"]]
+        .merge(focus_daily, on="date", how="left")
+        .merge(macro, on="date", how="inner")
+    )
+    if merged.empty:
+        return pd.DataFrame(columns=cols)
+
+    merged["date_key"] = merged["date"].dt.strftime("%Y%m%d").astype(int)
+    merged["retail_minus_brent_cpl"] = (merged["wa_market_avg_cpl"] - merged["brent_aud_cpl"]).round(2)
+    merged["focus_minus_brent_cpl"] = (merged["focus_brand_avg_cpl"] - merged["brent_aud_cpl"]).round(2)
+    return merged[cols].sort_values("date_key").reset_index(drop=True)
+
+
 def build_star_schema_tables(
     daily_avg_df: pd.DataFrame,
     station_df: Optional[pd.DataFrame] = None,
     config: Optional[PipelineConfig] = None,
+    crude_df: Optional[pd.DataFrame] = None,
 ) -> Dict[str, pd.DataFrame]:
     """Assemble all Kimball Star Schema dimension and fact tables in memory."""
     cfg = config or PipelineConfig()
@@ -332,6 +392,7 @@ def build_star_schema_tables(
     fact_daily_brand_pricing = build_fact_daily_brand_pricing(daily_avg_df, dim_brand, cfg)
     fact_market_drop_response = build_fact_market_drop_response(daily_avg_df, dim_brand, cfg)
     fact_station_monthly_pricing = build_fact_station_monthly_pricing(station_df, dim_brand, dim_location)
+    fact_daily_macro_benchmark = build_fact_daily_macro_benchmark(daily_avg_df, crude_df, cfg)
 
     return {
         "dim_date": dim_date,
@@ -340,6 +401,7 @@ def build_star_schema_tables(
         "fact_daily_brand_pricing": fact_daily_brand_pricing,
         "fact_market_drop_response": fact_market_drop_response,
         "fact_station_monthly_pricing": fact_station_monthly_pricing,
+        "fact_daily_macro_benchmark": fact_daily_macro_benchmark,
     }
 
 
@@ -348,6 +410,7 @@ def export_star_schema(
     station_df: Optional[pd.DataFrame] = None,
     output_dir: Optional[Path] = None,
     config: Optional[PipelineConfig] = None,
+    crude_df: Optional[pd.DataFrame] = None,
 ) -> Dict[str, pd.DataFrame]:
     """Build and persist Kimball Star Schema tables as both Parquet and CSV for Power BI ingestion."""
     cfg = config or PipelineConfig()
@@ -359,9 +422,20 @@ def export_star_schema(
     if st_df is None and cfg.station_parquet_path.exists():
         st_df = load_parquet(cfg.station_parquet_path)
 
-    tables = build_star_schema_tables(daily_df, st_df, cfg)
+    macro_df = crude_df
+    if macro_df is None:
+        if cfg.brent_crude_parquet_path.exists():
+            macro_df = load_parquet(cfg.brent_crude_parquet_path)
+        elif cfg.brent_crude_csv_path.exists():
+            macro_df = pd.read_csv(cfg.brent_crude_csv_path)
+
+    tables = build_star_schema_tables(daily_df, st_df, cfg, crude_df=macro_df)
     for table_name, df in tables.items():
-        if df.empty and table_name in ("dim_location", "fact_station_monthly_pricing"):
+        if df.empty and table_name in (
+            "dim_location",
+            "fact_station_monthly_pricing",
+            "fact_daily_macro_benchmark",
+        ):
             continue
         parquet_path = target_dir / f"{table_name}.parquet"
         csv_path = target_dir / f"{table_name}.csv"

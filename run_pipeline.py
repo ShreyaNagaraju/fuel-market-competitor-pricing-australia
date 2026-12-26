@@ -27,6 +27,7 @@ import pandas as pd
 
 from src.analysis import run_competitor_analysis_pipeline
 from src.config import PipelineConfig, load_parquet
+from src.external_data import run_live_fetch_pipeline
 from src.ingestion import generate_synthetic_fuelwatch_data, run_ingestion_pipeline
 from src.reporting import build_weekly_trend_table, plot_weekly_trend, run_weekly_report
 from src.star_schema import export_star_schema
@@ -55,7 +56,7 @@ def build_parser() -> argparse.ArgumentParser:
         "stage",
         nargs="?",
         default="all",
-        choices=["all", "ingest", "analyse", "report", "export-star-schema"],
+        choices=["all", "fetch-live", "ingest", "analyse", "report", "export-star-schema"],
         help="Pipeline stage to execute (default: all).",
     )
     parser.add_argument(
@@ -143,6 +144,11 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     df_station: Optional[pd.DataFrame] = None
     df_daily: Optional[pd.DataFrame] = None
+
+    if args.stage == "fetch-live" and not args.demo:
+        live_summary = run_live_fetch_pipeline(config=cfg)
+        logger.info("Live fetch completed: %s", live_summary)
+        return 0
 
     if args.stage in ("all", "ingest") or args.demo:
         df_station, df_daily, coverage = run_ingestion_pipeline(config=cfg, raw_df=synthetic_raw)

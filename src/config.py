@@ -156,3 +156,11 @@ class PipelineConfig:
     @property
     def daily_averages_csv_path(self) -> Path:
         return self.processed_dir / "daily_brand_averages.csv"
+
+    @property
+    def brent_crude_parquet_path(self) -> Path:
+        return self.processed_dir / "brent_crude_daily.parquet"
+
+    @property
+    def brent_crude_csv_path(self) -> Path:
+        return self.processed_dir / "brent_crude_daily.csv"

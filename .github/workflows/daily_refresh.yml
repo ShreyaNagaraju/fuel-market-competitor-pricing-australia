@@ -1,0 +1,48 @@
+name: Daily FuelWatch & Brent Crude Refresh
+
+on:
+  schedule:
+    # 07:30 UTC = 3:30 PM AWST (1 hour after FuelWatch WA publishes tomorrow's prices)
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch live FuelWatch RSS, Brent Crude (FRED), and USD/AUD (Frankfurter)
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 run_pipeline.py fetch-live
+
+      - name: Rebuild cleaned datasets and Power BI Star Schema
+        run: |
+          python3 run_pipeline.py ingest
+          python3 run_pipeline.py export-star-schema
+
+      - name: Commit updated Star Schema and macro benchmark tables
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/FuelWatchRetail-live-rss.csv data/processed/ data/star_schema/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(data): daily FuelWatch WA & Brent Crude refresh ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi

@@ -2,18 +2,18 @@
 
 A modular Python ETL, competitor pricing analysis, weekly anomaly reporting, and **Microsoft Power BI (PL-300) Kimball Star Schema** pipeline built on 42 complete months of daily station-level retail fuel data from FuelWatch Western Australia (December 2021 to May 2025, covering **1,278 contiguous trading days** and **640,770 exact Unleaded Petrol (`ULP`) station-day observations** across 9 retail brands).
 
-The project quantifies 7-Eleven's competitive positioning, weekly price-cycle behaviour (Tuesday trough discounting vs Wednesday restoration hikes), daily price spread relative to the cheapest major competitor, and response behaviour across 146 de-clustered market drop episodes.
+The project quantifies 7-Eleven's competitive positioning, weekly price-cycle behaviour (Tuesday trough discounting vs Wednesday restoration hikes), daily price spread relative to the cheapest major competitor, and discount timing across 146 de-clustered market drop episodes.
 
 ---
 
 ## Key Commercial Findings
 
-- **Brand Positioning (`181.6 cpl`, Rank #3 of 9 overall, #2 among major networks)**: Across all 1,278 trading days, 7-Eleven averaged `181.6 cpl` for regular Unleaded Petrol (`ULP`), pricing **`3.2 cpl` below the station-weighted WA market average (`184.8 cpl`)** and sitting behind only value discounters `Metro` (`179.1 cpl`, 2 to 7 stations) and `United` (`179.2 cpl`, ~42 stations).
-- **Daily Spread vs Cheapest Major Competitor (`+3.1 cpl` mean, `0.5 cpl` median)**: Benchmarked against the 7 major multi-station networks (excluding micro-operator `Metro` and exited `Woolworths`), 7-Eleven priced **at or below the cheapest major rival on `46.2%` of all trading days (`591` of `1,278` days)**, and exceeded the `+5.0 cpl` risk threshold on `29.1%` of days (`+5.55 cpl` mean / `37.9%` of days when micro-operator `Metro` is included).
+- **Brand Positioning (`-3.3 cpl` vs same-day market avg, Rank #3 of 9 overall, #2 among major networks)**: Across all 1,278 trading days, 7-Eleven averaged `181.6 cpl` for regular Unleaded Petrol (`ULP`), sitting **`-3.3 cpl` below the same-day station-weighted WA market average (`184.9 cpl`)**. Measured on same-day spread vs market average (so exited `Woolworths`, active in 2021 to 2022 only at `-1.0 cpl`, is compared apples-to-apples), brands range from value discounters `Metro` (`-5.8 cpl`, 2 to 7 stations) and `United` (`-5.7 cpl`, ~37 stations) up to `BP` (`+2.4 cpl`) and `Shell` (`+2.5 cpl`).
+- **Daily Spread vs Cheapest Major Competitor (`+3.1 cpl` mean, `0.5 cpl` median)**: Benchmarked against the 7 major multi-station networks (excluding micro-operator `Metro` and exited `Woolworths`), 7-Eleven priced **at or below the cheapest major rival on `46.2%` of all trading days (`591` of `1,278` days)**, and exceeded the `+5.0 cpl` pricing threshold on `29.1%` of days (`+5.55 cpl` mean / `37.9%` of days when micro-operator `Metro` is included).
 - **Weekly Price Cycle Dynamics (Tuesday Trough vs Wednesday Restoration Hike)**: The 4-year average spread masks a pronounced weekly price cycle:
   - **Tuesday Trough (`169.5 cpl`)**: 7-Eleven undercuts the cheapest major rival by **`-3.4 cpl`** and sits **`-7.3 cpl` below** the station-weighted market average (`176.8 cpl`).
-  - **Wednesday Hike (`199.3 cpl`)**: Across 164 weekly restoration episodes, `Coles Express` (`99%`), `7-Eleven` (`98%`, averaging a `+33.8 cpl` Wednesday jump), `BP` (`98%`), and `Ampol` (`97%`) restore prices in lockstep on Wednesday, while `United` (`73%` same-day, `91%` within 1 day) and `Shell` (`71%`) lag by a day, causing 7-Eleven's spread vs the cheapest major rival to spike to **`+16.2 cpl` on Wednesdays** and **`+7.5 cpl` on Thursdays** before tapering through Monday (`-1.2 cpl`).
-- **Same-Day Lockstep on Cycle Drops (`146` Discrete Drop Episodes)**: Across 146 de-clustered market drop episodes (defined on peer major brands excluding 7-Eleven, with a minimum 5-day gap between episodes), `7-Eleven`, `Ampol`, `BP`, and `Coles Express` all record a **`0.0` day median and mean lag (`100%` follow rate)**, whereas `United` (`95%` follow rate, `0.9d` mean lag), `Puma` (`88%`, `1.3d` mean lag), `Shell` (`85%`, `2.1d` mean lag), and `Metro` (`53%`, `4.5d` mean lag) respond more slowly.
+  - **Wednesday Hike (`199.3 cpl`)**: Across 164 weekly restoration episodes, `Coles Express` (`99%`), `7-Eleven` (`98%`, averaging a `+33.8 cpl` Wednesday jump), `BP` (`98%`), and `Ampol` (`97%`) restore prices on the same Wednesday cycle day, while `United` (`73%` same-day, `91%` within 1 day) and `Shell` (`71%`) typically move a day later, causing 7-Eleven's spread vs the cheapest major rival to spike to **`+16.2 cpl` on Wednesdays** and **`+7.5 cpl` on Thursdays** before tapering through Monday (`-1.2 cpl`).
+- **Cycle Discount Timing (`146` Discrete Drop Episodes)**: Under Western Australia's FuelWatch 24-hour rule, retailers must lodge tomorrow's prices by 2:00 PM and hold them for 24 hours, so same-day price drops reflect shared weekly cycle timing rather than intraday competitive reaction (88 of the 146 drop episodes fall on Thursdays, the day after the Wednesday hike). Across these 146 de-clustered episodes (defined on peer major brands excluding 7-Eleven, with a minimum 5-day gap between episodes), `7-Eleven`, `Ampol`, `BP`, and `Coles Express` all record a **`0.0` day median discount timing (`100%` follow rate)**, whereas `United` (`95%` follow rate, `0.9d` mean), `Puma` (`88%`, `1.3d` mean), `Shell` (`85%`, `2.1d` mean), and `Metro` (`53%`, `4.5d` mean) discount later in the week.
 
 ---
 
@@ -34,7 +34,7 @@ Interactive workbook: [`powerbi/Fuel_pricing_analysis.pbix`](powerbi/Fuel_pricin
 ### Page 1: Executive Market Positioning & Spread Overview
 ![Page 1: Executive Market Positioning & Spread Overview](outputs/powerbi_01_executive_overview.jpg)
 
-### Page 2: Cycle Drop Response & Competitor Lag Analysis
+### Page 2: Cycle Discount Timing Analysis
 ![Page 2: Cycle Drop Response & Competitor Lag Analysis](outputs/powerbi_02_competitor_response_lag.jpg)
 
 ### Page 3: Weekly Commercial Watchlist & Baseline Anomaly Monitor
@@ -56,8 +56,8 @@ fuel-market-competitor-pricing-australia/
 │   ├── __init__.py                      # Public package exports
 │   ├── config.py                        # Typed PipelineConfig dataclass, brand tiers, and chart theme
 │   ├── ingestion.py                     # Raw CSV ingestion, exact ULP filter, outlier checks, Parquet ETL
-│   ├── analysis.py                      # Positioning, weekly cycle profile, spread, and episode response lag
-│   ├── reporting.py                     # Automated weekly briefing generator and market-adjusted anomaly detector
+│   ├── analysis.py                      # Positioning, weekly cycle profile, spread, and episode discount timing
+│   ├── reporting.py                     # Repeatable weekly briefing generator and market-adjusted anomaly detector
 │   └── star_schema.py                   # Kimball Star Schema builder & Parquet/CSV exporter for Power BI
 ├── powerbi/
 │   ├── Fuel_pricing_analysis.pbix       # Interactive Power BI executive dashboard workbook
