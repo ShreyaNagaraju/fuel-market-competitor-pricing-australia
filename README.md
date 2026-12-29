@@ -36,6 +36,9 @@ The 4-page branded Power BI report connects directly to this repository's `data/
 - **Page 2 (`Cycle Discount Timing`)**: 195 de-clustered drop episodes (`118` on Thursdays), Median vs Mean Discount Timing by brand, and Day 0 to Day +7 post-drop trajectory matrix.
 - **Page 3 (`Weekly Anomaly Watchlist`)**: Anchored 7-day pricing scorecard (`This Week Price`, `WoW Change`, `This Week vs Market`, `8-Week Baseline`, `Deviation`) and market-adjusted baseline deviation watchlist (`+/- 2.0 cpl`).
 
+### Page 0: Executive Landing Page (7-Eleven Branded Overview & Brent Crude Pass-Through)
+![Page 0: Executive Landing Page](outputs/powerbi_00_executive_landing.jpg)
+
 ### Page 1: Executive Market Positioning & Spread Overview
 ![Page 1: Executive Market Positioning & Spread Overview](outputs/powerbi_01_executive_overview.jpg)
 
@@ -71,6 +74,7 @@ fuel-market-competitor-pricing-australia/
 │   └── test_pipeline.py                 # Automated unit & integration test suite (8 test cases)
 ├── notebooks/                           # Archived initial exploratory notebooks (superseded by src/)
 ├── outputs/                             # Generated visualisations, briefings, and Power BI dashboard views
+│   ├── powerbi_00_executive_landing.jpg
 │   ├── powerbi_01_executive_overview.jpg
 │   ├── powerbi_02_competitor_response_lag.jpg
 │   ├── powerbi_03_weekly_anomaly_watchlist.jpg
