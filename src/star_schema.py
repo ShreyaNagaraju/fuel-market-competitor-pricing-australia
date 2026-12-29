@@ -378,6 +378,84 @@ def build_fact_daily_macro_benchmark(
     return merged[cols].sort_values("date_key").reset_index(drop=True)
 
 
+def build_fact_macro_brand_correlations(
+    daily_avg_df: pd.DataFrame,
+    crude_df: Optional[pd.DataFrame],
+) -> pd.DataFrame:
+    """Build monthly Pearson correlation matrix between macro drivers and WA fuel brand prices."""
+    cols = [
+        "driver_sort",
+        "macro_driver",
+        "target_sort",
+        "retail_target",
+        "correlation_r",
+        "months_n",
+    ]
+    if crude_df is None or crude_df.empty:
+        return pd.DataFrame(columns=cols)
+
+    df = daily_avg_df.copy()
+    df["date"] = pd.to_datetime(df["date"]).dt.normalize()
+    df["year_month"] = df["date"].dt.strftime("%Y-%m")
+
+    macro = crude_df.copy()
+    macro["date"] = pd.to_datetime(macro["date"]).dt.normalize()
+    macro["year_month"] = macro["date"].dt.strftime("%Y-%m")
+
+    weighted_daily = (
+        df.assign(weighted_px=df["avg_price"] * df["station_count"])
+        .groupby(["year_month", "date"], as_index=False)
+        .agg(total_px=("weighted_px", "sum"), total_st=("station_count", "sum"))
+    )
+    weighted_daily["wa_market_avg_cpl"] = (
+        weighted_daily["total_px"] / weighted_daily["total_st"].replace(0, np.nan)
+    )
+    monthly_mkt = weighted_daily.groupby("year_month")["wa_market_avg_cpl"].mean()
+    monthly_brands = df.pivot_table(index="year_month", columns="brand_clean", values="avg_price", aggfunc="mean")
+    monthly_macro = macro.groupby("year_month")[
+        ["brent_aud_cpl", "brent_lag_7d_aud_cpl", "brent_lag_14d_aud_cpl", "brent_usd_per_bbl", "usd_to_aud"]
+    ].mean()
+
+    drivers = [
+        (1, "Brent Crude (AUD cpl)", "brent_aud_cpl"),
+        (2, "Brent 7d Lag (AUD cpl)", "brent_lag_7d_aud_cpl"),
+        (3, "Brent 14d Lag (AUD cpl)", "brent_lag_14d_aud_cpl"),
+        (4, "Brent Crude (USD/bbl)", "brent_usd_per_bbl"),
+        (5, "USD/AUD Exchange Rate", "usd_to_aud"),
+    ]
+    targets = [
+        (1, "WA Market"),
+        (2, "7-Eleven"),
+        (3, "Ampol"),
+        (4, "BP"),
+        (5, "Shell"),
+        (6, "United"),
+        (7, "Metro"),
+    ]
+
+    rows: List[Dict[str, object]] = []
+    for d_sort, d_label, d_col in drivers:
+        for t_sort, t_label in targets:
+            y_series = monthly_mkt if t_label == "WA Market" else monthly_brands.get(t_label)
+            if y_series is None or d_col not in monthly_macro.columns:
+                continue
+            pair = pd.concat([monthly_macro[d_col].rename("x"), y_series.rename("y")], axis=1).dropna()
+            if len(pair) < 3:
+                continue
+            r_val = float(pair["x"].corr(pair["y"]))
+            rows.append(
+                {
+                    "driver_sort": d_sort,
+                    "macro_driver": d_label,
+                    "target_sort": t_sort,
+                    "retail_target": t_label,
+                    "correlation_r": round(r_val, 2),
+                    "months_n": int(len(pair)),
+                }
+            )
+    return pd.DataFrame(rows, columns=cols)
+
+
 def build_star_schema_tables(
     daily_avg_df: pd.DataFrame,
     station_df: Optional[pd.DataFrame] = None,
@@ -393,6 +471,7 @@ def build_star_schema_tables(
     fact_market_drop_response = build_fact_market_drop_response(daily_avg_df, dim_brand, cfg)
     fact_station_monthly_pricing = build_fact_station_monthly_pricing(station_df, dim_brand, dim_location)
     fact_daily_macro_benchmark = build_fact_daily_macro_benchmark(daily_avg_df, crude_df, cfg)
+    fact_macro_brand_correlations = build_fact_macro_brand_correlations(daily_avg_df, crude_df)
 
     return {
         "dim_date": dim_date,
@@ -402,6 +481,7 @@ def build_star_schema_tables(
         "fact_market_drop_response": fact_market_drop_response,
         "fact_station_monthly_pricing": fact_station_monthly_pricing,
         "fact_daily_macro_benchmark": fact_daily_macro_benchmark,
+        "fact_macro_brand_correlations": fact_macro_brand_correlations,
     }
 
 
@@ -435,6 +515,7 @@ def export_star_schema(
             "dim_location",
             "fact_station_monthly_pricing",
             "fact_daily_macro_benchmark",
+            "fact_macro_brand_correlations",
         ):
             continue
         parquet_path = target_dir / f"{table_name}.parquet"
