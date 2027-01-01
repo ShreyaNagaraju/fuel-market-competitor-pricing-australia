@@ -381,8 +381,13 @@ def build_fact_daily_macro_benchmark(
 def build_fact_macro_brand_correlations(
     daily_avg_df: pd.DataFrame,
     crude_df: Optional[pd.DataFrame],
+    min_days_per_month: int = 15,
 ) -> pd.DataFrame:
-    """Build monthly Pearson correlation matrix between macro drivers and WA fuel brand prices."""
+    """Build monthly Pearson correlation matrix between macro drivers and WA fuel brand prices.
+
+    Excludes incomplete months with fewer than ``min_days_per_month`` active trading days so
+    partial-month RSS snapshots do not distort monthly correlations.
+    """
     cols = [
         "driver_sort",
         "macro_driver",
@@ -398,9 +403,17 @@ def build_fact_macro_brand_correlations(
     df["date"] = pd.to_datetime(df["date"]).dt.normalize()
     df["year_month"] = df["date"].dt.strftime("%Y-%m")
 
+    # Exclude partial months (e.g. a 1-day live RSS snapshot) from monthly correlations
+    days_per_month = df.groupby("year_month")["date"].nunique()
+    complete_months = set(days_per_month[days_per_month >= min_days_per_month].index)
+    if complete_months:
+        df = df[df["year_month"].isin(complete_months)].copy()
+
     macro = crude_df.copy()
     macro["date"] = pd.to_datetime(macro["date"]).dt.normalize()
     macro["year_month"] = macro["date"].dt.strftime("%Y-%m")
+    if complete_months:
+        macro = macro[macro["year_month"].isin(complete_months)].copy()
 
     weighted_daily = (
         df.assign(weighted_px=df["avg_price"] * df["station_count"])

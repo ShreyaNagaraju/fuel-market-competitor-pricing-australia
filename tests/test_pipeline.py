@@ -23,6 +23,7 @@ from src.analysis import (
     run_competitor_analysis_pipeline,
 )
 from src.config import PipelineConfig
+from src.external_data import build_crude_benchmark_dataset
 from src.ingestion import (
     aggregate_daily_brand_averages,
     clean_station_dataframe,
@@ -164,6 +165,8 @@ class TestFuelWatchPipeline(unittest.TestCase):
                 "fact_daily_brand_pricing",
                 "fact_market_drop_response",
                 "fact_station_monthly_pricing",
+                "fact_daily_macro_benchmark",
+                "fact_macro_brand_correlations",
             },
         )
 
@@ -196,6 +199,46 @@ class TestFuelWatchPipeline(unittest.TestCase):
         self.assertTrue(set(fact_station_monthly["date_key"]).issubset(set(dim_date["date_key"])))
         self.assertTrue(set(fact_station_monthly["brand_key"]).issubset(set(dim_brand["brand_key"])))
         self.assertTrue(set(fact_station_monthly["location_key"]).issubset(set(dim_location["location_key"])))
+
+    def test_macro_benchmark_and_correlation_incomplete_month_guard(self) -> None:
+        dates = pd.date_range("2024-01-01", periods=120, freq="D")
+        brent_df = pd.DataFrame({"date": dates, "brent_usd_per_bbl": np.linspace(75.0, 90.0, len(dates))})
+        fx_df = pd.DataFrame({"date": dates, "usd_to_aud": np.full(len(dates), 1.52)})
+        crude_df = build_crude_benchmark_dataset(
+            start_date="2024-01-01",
+            end_date="2024-04-29",
+            config=self.config,
+            brent_df=brent_df,
+            fx_df=fx_df,
+            save_outputs=False,
+        )
+        self.assertEqual(len(crude_df), 120)
+        self.assertIn("brent_aud_cpl", crude_df.columns)
+        self.assertIn("brent_lag_14d_aud_cpl", crude_df.columns)
+
+        # Add a single partial-month row in May 2024 (1 day) and confirm min_days_per_month=15 excludes it
+        partial_row = self.daily_avg[self.daily_avg["date"] == self.daily_avg["date"].max()].copy()
+        partial_row["date"] = pd.Timestamp("2024-05-01")
+        daily_with_partial = pd.concat([self.daily_avg, partial_row], ignore_index=True)
+
+        crude_with_partial = pd.concat(
+            [crude_df, crude_df.tail(1).assign(date=pd.Timestamp("2024-05-01"))],
+            ignore_index=True,
+        )
+        tables = build_star_schema_tables(
+            daily_with_partial,
+            self.cleaned_station,
+            self.config,
+            crude_df=crude_with_partial,
+        )
+        fact_macro = tables["fact_daily_macro_benchmark"]
+        fact_corr = tables["fact_macro_brand_correlations"]
+
+        self.assertFalse(fact_macro.empty)
+        self.assertTrue(set(fact_macro["date_key"]).issubset(set(tables["dim_date"]["date_key"])))
+        self.assertFalse(fact_corr.empty)
+        # Only the 4 complete months (Jan..Apr 2024) should be included; 1-day May 2024 must be excluded
+        self.assertTrue((fact_corr["months_n"] == 4).all())
 
     def test_end_to_end_pipeline_and_cli_execution(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
