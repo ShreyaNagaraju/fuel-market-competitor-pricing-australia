@@ -1,0 +1,31 @@
+WEEKLY FUEL MARKET BRIEFING: Week ending 30 November 2026
+=================================================================
+
+MARKET OVERVIEW
+------------------------------
+The WA unleaded petrol market averaged 209.8 cpl this week, with a 59.8 cpl spread between the cheapest brand (Metro, 188.7 cpl) and the most expensive (Puma, 248.5 cpl). Prices fell across the market on average by 7.8 cpl week on week.
+
+7-ELEVEN POSITION
+------------------------------
+7-Eleven averaged 195.0 cpl this week, ranking 3 out of 7 active brands from cheapest to most expensive. This is 14.8 cpl below the market average. Week on week, 7-Eleven's price moved down by 6.6 cpl.
+
+ANOMALY FLAGS
+------------------------------
+  ABOVE BASELINE: BP is pricing +3.4 cpl above its 8-week average, which may indicate a margin push or delayed price response.
+  ABOVE BASELINE: Puma is pricing +15.1 cpl above its 8-week average, which may indicate a margin push or delayed price response.
+  BELOW BASELINE: Metro is pricing -6.7 cpl below its 8-week average, which may indicate an aggressive promotional move or early cycle drop.
+  BELOW BASELINE: United is pricing -6.0 cpl below its 8-week average, which may indicate an aggressive promotional move or early cycle drop.
+  BELOW BASELINE: 7-Eleven is pricing -5.6 cpl below its 8-week average, which may indicate an aggressive promotional move or early cycle drop.
+
+FULL MARKET SNAPSHOT
+------------------------------
+brand        price_this_week  wow_change  vs_market  price_8wk_avg  deviation_from_baseline  anomaly_flag
+Metro                  188.7        -6.7      -21.1          221.9                     -6.7          True
+United                 193.3        -9.6      -16.5          225.8                     -6.0          True
+7-Eleven               195.0        -6.6      -14.8          227.1                     -5.6          True
+Ampol                  208.8        -7.8       -1.0          236.0                     -0.7         False
+Shell                  214.9        -6.2        5.1          239.6                      1.8         False
+BP                     218.5        -6.5        8.7          241.6                      3.4          True
+Puma                   248.5       -11.4       38.7          259.9                     15.1          True
+
+All prices in cents per litre (cpl). Source: FuelWatch WA.

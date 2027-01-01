@@ -112,8 +112,10 @@ def generate_briefing_text(
         f"({most_exp}, {snapshot.loc[most_exp, 'price_this_week']} cpl). "
     )
 
-    avg_wow = float(snapshot["wow_change"].mean())
-    if avg_wow > 1.0:
+    avg_wow = float(snapshot["wow_change"].mean()) if snapshot["wow_change"].notna().any() else float("nan")
+    if pd.isna(avg_wow):
+        overview += "Week-on-week comparison is unavailable due to missing prior-week observations."
+    elif avg_wow > 1.0:
         overview += f"Prices rose across the market on average by {round(avg_wow, 1)} cpl week on week."
     elif avg_wow < -1.0:
         overview += f"Prices fell across the market on average by {abs(round(avg_wow, 1))} cpl week on week."
@@ -126,13 +128,17 @@ def generate_briefing_text(
         lines.append(f"{focus_brand.upper()} POSITION")
         lines.append("-" * 30)
         direction = "above" if se["vs_market"] > 0 else "below"
-        wow_dir = "up" if se["wow_change"] > 0 else "down"
         active_brand_count = int(snapshot["price_this_week"].notna().sum())
+        if pd.isna(se["wow_change"]):
+            wow_sentence = "Week-on-week movement is unavailable due to missing prior-week observations."
+        else:
+            wow_dir = "up" if se["wow_change"] > 0 else "down"
+            wow_sentence = f"Week on week, {focus_brand}'s price moved {wow_dir} by {abs(se['wow_change'])} cpl."
         se_line = (
             f"{focus_brand} averaged {se['price_this_week']} cpl this week, ranking "
             f"{se['market_rank']} out of {active_brand_count} active brands from cheapest to most expensive. "
             f"This is {abs(se['vs_market'])} cpl {direction} the market average. "
-            f"Week on week, {focus_brand}'s price moved {wow_dir} by {abs(se['wow_change'])} cpl."
+            f"{wow_sentence}"
         )
         lines.append(se_line)
         lines.append("")

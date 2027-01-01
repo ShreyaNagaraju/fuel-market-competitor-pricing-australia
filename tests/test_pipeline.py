@@ -145,9 +145,17 @@ class TestFuelWatchPipeline(unittest.TestCase):
         self.assertIn("MARKET OVERVIEW", briefing)
         self.assertIn("7-ELEVEN POSITION", briefing)
         self.assertIn("ANOMALY FLAGS", briefing)
-        # Ensure no em-dashes or en-dashes appear in generated briefing prose
+        # Ensure no em-dashes, en-dashes, or raw 'nan cpl' appear in generated briefing prose
         self.assertNotIn("—", briefing)
         self.assertNotIn("–", briefing)
+        self.assertNotIn("nan cpl", briefing.lower())
+
+        # Verify missing prior-week observations never produce 'nan cpl'
+        nan_snap = snapshot.copy()
+        nan_snap["wow_change"] = np.nan
+        nan_briefing = generate_briefing_text(nan_snap, market_avg, report_date)
+        self.assertNotIn("nan cpl", nan_briefing.lower())
+        self.assertIn("unavailable", nan_briefing.lower())
 
         trend_df = build_weekly_trend_table(self.daily_avg, self.config)
         self.assertFalse(trend_df.empty)
