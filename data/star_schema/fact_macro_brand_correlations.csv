@@ -13,19 +13,19 @@ driver_sort,macro_driver,target_sort,retail_target,correlation_r,months_n
 2,Brent 7d Lag (AUD cpl),5,Shell,0.7,61
 2,Brent 7d Lag (AUD cpl),6,United,0.67,61
 2,Brent 7d Lag (AUD cpl),7,Metro,0.74,61
-3,Brent 14d Lag (AUD cpl),1,WA Market,0.63,61
-3,Brent 14d Lag (AUD cpl),2,7-Eleven,0.61,61
-3,Brent 14d Lag (AUD cpl),3,Ampol,0.64,61
-3,Brent 14d Lag (AUD cpl),4,BP,0.64,61
-3,Brent 14d Lag (AUD cpl),5,Shell,0.65,61
-3,Brent 14d Lag (AUD cpl),6,United,0.6,61
+3,Brent 14d Lag (AUD cpl),1,WA Market,0.64,61
+3,Brent 14d Lag (AUD cpl),2,7-Eleven,0.62,61
+3,Brent 14d Lag (AUD cpl),3,Ampol,0.65,61
+3,Brent 14d Lag (AUD cpl),4,BP,0.65,61
+3,Brent 14d Lag (AUD cpl),5,Shell,0.66,61
+3,Brent 14d Lag (AUD cpl),6,United,0.61,61
 3,Brent 14d Lag (AUD cpl),7,Metro,0.68,61
-4,Brent Crude (USD/bbl),1,WA Market,0.69,61
+4,Brent Crude (USD/bbl),1,WA Market,0.68,61
 4,Brent Crude (USD/bbl),2,7-Eleven,0.66,61
 4,Brent Crude (USD/bbl),3,Ampol,0.69,61
 4,Brent Crude (USD/bbl),4,BP,0.69,61
-4,Brent Crude (USD/bbl),5,Shell,0.68,61
-4,Brent Crude (USD/bbl),6,United,0.67,61
+4,Brent Crude (USD/bbl),5,Shell,0.67,61
+4,Brent Crude (USD/bbl),6,United,0.66,61
 4,Brent Crude (USD/bbl),7,Metro,0.73,61
 5,USD/AUD Exchange Rate,1,WA Market,-0.17,61
 5,USD/AUD Exchange Rate,2,7-Eleven,-0.12,61
