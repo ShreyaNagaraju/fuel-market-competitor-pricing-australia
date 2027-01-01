@@ -17,7 +17,8 @@ from typing import Dict, List, Optional
 import numpy as np
 import pandas as pd
 
-from src.config import PipelineConfig, save_parquet
+from src.config import PipelineConfig, load_parquet, save_parquet
+from src.ingestion import aggregate_daily_brand_averages, clean_station_dataframe
 
 logger = logging.getLogger(__name__)
 
@@ -254,6 +255,58 @@ def build_crude_benchmark_dataset(
     return merged
 
 
+def merge_live_rss_into_daily_averages(
+    live_frames: List[pd.DataFrame],
+    config: Optional[PipelineConfig] = None,
+) -> int:
+    """Incrementally merge live FuelWatch RSS observations into processed daily brand averages.
+
+    This preserves full multi-year history in CI environments where gitignored `data/raw/`
+    monthly CSVs are not present.
+    """
+    cfg = config or PipelineConfig()
+    if not live_frames:
+        return 0
+
+    raw_live = pd.concat(live_frames, ignore_index=True)
+    cleaned_live = clean_station_dataframe(raw_live, cfg)
+    if cleaned_live.empty:
+        return 0
+
+    new_daily = aggregate_daily_brand_averages(cleaned_live)
+    new_daily["date"] = pd.to_datetime(new_daily["date"]).dt.normalize()
+
+    if cfg.daily_averages_parquet_path.exists():
+        existing = load_parquet(cfg.daily_averages_parquet_path)
+    elif cfg.daily_averages_csv_path.exists():
+        existing = pd.read_csv(cfg.daily_averages_csv_path)
+    else:
+        existing = pd.DataFrame(columns=new_daily.columns)
+
+    if not existing.empty:
+        existing["date"] = pd.to_datetime(existing["date"]).dt.normalize()
+        combined = pd.concat([existing, new_daily], ignore_index=True)
+        combined = (
+            combined.drop_duplicates(subset=["date", "brand_clean"], keep="last")
+            .sort_values(["date", "brand_clean"])
+            .reset_index(drop=True)
+        )
+    else:
+        combined = new_daily.sort_values(["date", "brand_clean"]).reset_index(drop=True)
+
+    cfg.processed_dir.mkdir(parents=True, exist_ok=True)
+    save_parquet(combined, cfg.daily_averages_parquet_path)
+    combined.to_csv(cfg.daily_averages_csv_path, index=False)
+    logger.info(
+        "Incrementally merged %d live brand-day rows into %s (total %d rows through %s)",
+        len(new_daily),
+        cfg.daily_averages_csv_path,
+        len(combined),
+        combined["date"].max().date(),
+    )
+    return len(new_daily)
+
+
 def run_live_fetch_pipeline(
     config: Optional[PipelineConfig] = None,
     start_date: str = "2021-12-01",
@@ -261,10 +314,24 @@ def run_live_fetch_pipeline(
 ) -> Dict[str, object]:
     """Fetch live FuelWatch WA RSS prices and daily Brent Crude + USD/AUD benchmarks."""
     cfg = config or PipelineConfig()
+    days_to_fetch = ["today", "tomorrow"] if include_tomorrow else ["today"]
+    live_frames: List[pd.DataFrame] = []
+    for day in days_to_fetch:
+        try:
+            df_day = fetch_fuelwatch_live_rss(day=day, product=1)
+            if not df_day.empty:
+                live_frames.append(df_day)
+        except Exception as exc:
+            logger.warning("FuelWatch RSS fetch skipped for day='%s': %s", day, exc)
+
+    # Save raw snapshot locally if raw_dir is writable, and incrementally merge into processed history
     live_csv = append_live_fuelwatch_snapshot(cfg.raw_dir, include_tomorrow=include_tomorrow)
+    merged_rows = merge_live_rss_into_daily_averages(live_frames, cfg)
+
     crude_df = build_crude_benchmark_dataset(start_date=start_date, config=cfg, save_outputs=True)
     return {
         "live_fuelwatch_csv": live_csv,
+        "live_brand_day_rows_merged": merged_rows,
         "crude_rows": len(crude_df),
         "crude_latest_date": str(crude_df["date"].max().date()) if not crude_df.empty else None,
         "crude_latest_aud_cpl": float(crude_df["brent_aud_cpl"].iloc[-1]) if not crude_df.empty else None,

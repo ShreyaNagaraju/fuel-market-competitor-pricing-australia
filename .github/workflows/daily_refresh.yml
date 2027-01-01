@@ -30,16 +30,14 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python3 run_pipeline.py fetch-live
 
-      - name: Rebuild cleaned datasets and Power BI Star Schema
-        run: |
-          python3 run_pipeline.py ingest
-          python3 run_pipeline.py export-star-schema
+      - name: Rebuild Power BI Star Schema from incrementally updated history
+        run: python3 run_pipeline.py export-star-schema
 
       - name: Commit updated Star Schema and macro benchmark tables
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/raw/FuelWatchRetail-live-rss.csv data/processed/ data/star_schema/
+          git add data/processed/ data/star_schema/
           if git diff --cached --quiet; then
             echo "No data changes to commit."
           else
