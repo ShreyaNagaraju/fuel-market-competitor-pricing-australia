@@ -71,7 +71,7 @@ fuel-market-competitor-pricing-australia/
 │   ├── Fuel_pricing_analysis.pbix       # Interactive Power BI executive dashboard workbook
 │   └── POWER_BI_STAR_SCHEMA_GUIDE.md    # Kimball ER diagram, DAX measure library, and PL-300 report layout
 ├── tests/
-│   └── test_pipeline.py                 # Automated unit & integration test suite (8 test cases)
+│   └── test_pipeline.py                 # Automated unit & integration test suite (9 test cases)
 ├── notebooks/                           # Archived initial exploratory notebooks (superseded by src/)
 ├── outputs/                             # Generated visualisations, briefings, and Power BI dashboard views
 │   ├── powerbi_00_executive_landing.jpg
@@ -119,7 +119,7 @@ python3 run_pipeline.py report --report-date 2025-05-31 --historical-date 2023-0
 python3 run_pipeline.py export-star-schema
 ```
 
-### 3. Run Unit & Integration Tests (8 Tests)
+### 3. Run Unit & Integration Tests (9 Tests)
 ```bash
 python3 -m unittest discover -s tests -p "test_*.py" -v
 ```
@@ -127,6 +127,8 @@ python3 -m unittest discover -s tests -p "test_*.py" -v
 ---
 
 ## Data Source & Notes
+
+**Disclaimer**: This is an independent project built using publicly available data and is not affiliated with, endorsed by, or prepared on behalf of 7-Eleven.
 
 **FuelWatch Western Australia**  
 Department of Energy, Mines, Industry Regulation and Safety  
