@@ -1,4 +1,4 @@
-# Australian Fuel Market: Competitor Pricing & BI Pipeline
+# WA Retail Fuel Pricing Analytics
 
 A modular Python ETL, competitor pricing analysis, live macro benchmark integration, and **Microsoft Power BI (PL-300) Kimball Star Schema** pipeline built on 5 years of daily station-level retail fuel data from FuelWatch Western Australia (December 2021 to December 2026, covering **1,827 active trading days** across **1,852 calendar days** and 9 retail brands), enriched with daily **Europe Brent Crude (FRED `DCOILBRENTEU`)** and **USD/AUD exchange rates (Frankfurter API)**.
 
